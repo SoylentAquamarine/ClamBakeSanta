@@ -227,7 +227,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
   "runs": [
     {
@@ -2916,6 +2917,18 @@
         "Birthday Bruce Lee"
       ],
       "content_preview": "Creamy swirl of joy Sweet vanilla scent drifts soft Golden crust sighs warm Happy #NationalBavarianCreamPieDay from @Cla"
+    },
+    {
+      "date": "2026-11-28",
+      "engine": "clambakesanta",
+      "timestamp": "2026-11-28T17:37:17.637040+00:00",
+      "themes": [
+        "National French Onion Soup Day",
+        "Red Planet Day",
+        "Birthday William Blake",
+        "Birthday Friedrich Engels"
+      ],
+      "content_preview": "Golden broth sighs slow Onion tears mingle warm soft Steam curls like ember Happy #NationalFrenchOnionSoupDay from @Clam"
     }
   ]
 }

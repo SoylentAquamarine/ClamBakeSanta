@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "haikus": [
     {
-      "theme": "National Bavarian Cream Pie Day",
-      "haiku": "Creamy swirl of joy\nSweet vanilla scent drifts soft\nGolden crust sighs warm\nHappy #NationalBavarianCreamPieDay from @ClamBakeSanta",
-      "tag": "NationalBavarianCreamPieDay",
+      "theme": "National French Onion Soup Day",
+      "haiku": "Golden broth sighs slow\nOnion tears mingle warm soft\nSteam curls like ember\nHappy #NationalFrenchOnionSoupDay from @ClamBakeSanta",
+      "tag": "NationalFrenchOnionSoupDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Electric Eel Day",
-      "haiku": "Blue waves hum below\nElectric pulses glow bright\nNight river sings soft\nHappy #ElectricEelDay from @ClamBakeSanta",
-      "tag": "ElectricEelDay",
+      "theme": "Red Planet Day",
+      "haiku": "Mars glows bright in dusk\nCrimson dust swirls, stars whisper\nHeat drips like honey\nHappy #RedPlanetDay from @ClamBakeSanta",
+      "tag": "RedPlanetDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Jimi Hendrix",
-      "haiku": "Strum of neon light\nSparks dance on summer bright air\nGuitar sighs, moon laughs\n#HappyBirthdayJimiHendrix from @ClamBakeSanta",
-      "tag": "HappyBirthdayJimiHendrix",
+      "theme": "Birthday William Blake",
+      "haiku": "Gentle dawn rises\nSoft light drapes the quiet grove\nLeaves hum sweet birthday\n#HappyBirthdayWilliamBlake from @ClamBakeSanta",
+      "tag": "HappyBirthdayWilliamBlake",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Bruce Lee",
-      "haiku": "Firefly glow on night\nMoonlight drips like silver rain\nJoy leaps in bright air\n#HappyBirthdayBruceLee from @ClamBakeSanta",
-      "tag": "HappyBirthdayBruceLee",
+      "theme": "Birthday Friedrich Engels",
+      "haiku": "Gentle oak whispers\nLeaves glow like amber light soft\nJoy drifts in bright breeze\n#HappyBirthdayFriedrichEngels from @ClamBakeSanta",
+      "tag": "HappyBirthdayFriedrichEngels",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Bavarian Cream Pie Day",
-    "Electric Eel Day",
-    "Birthday Jimi Hendrix",
-    "Birthday Bruce Lee"
+    "National French Onion Soup Day",
+    "Red Planet Day",
+    "Birthday William Blake",
+    "Birthday Friedrich Engels"
   ],
-  "content": "Creamy swirl of joy\nSweet vanilla scent drifts soft\nGolden crust sighs warm\nHappy #NationalBavarianCreamPieDay from @ClamBakeSanta\n\nBlue waves hum below\nElectric pulses glow bright\nNight river sings soft\nHappy #ElectricEelDay from @ClamBakeSanta\n\nStrum of neon light\nSparks dance on summer bright air\nGuitar sighs, moon laughs\n#HappyBirthdayJimiHendrix from @ClamBakeSanta\n\nFirefly glow on night\nMoonlight drips like silver rain\nJoy leaps in bright air\n#HappyBirthdayBruceLee from @ClamBakeSanta",
-  "saved_at": "2026-11-27T18:45:17.483760+00:00"
+  "content": "Golden broth sighs slow\nOnion tears mingle warm soft\nSteam curls like ember\nHappy #NationalFrenchOnionSoupDay from @ClamBakeSanta\n\nMars glows bright in dusk\nCrimson dust swirls, stars whisper\nHeat drips like honey\nHappy #RedPlanetDay from @ClamBakeSanta\n\nGentle dawn rises\nSoft light drapes the quiet grove\nLeaves hum sweet birthday\n#HappyBirthdayWilliamBlake from @ClamBakeSanta\n\nGentle oak whispers\nLeaves glow like amber light soft\nJoy drifts in bright breeze\n#HappyBirthdayFriedrichEngels from @ClamBakeSanta",
+  "saved_at": "2026-11-28T17:25:04.675466+00:00"
 }

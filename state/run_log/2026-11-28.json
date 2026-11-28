@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-11-28T17:37:17.638828+00:00",
+    "date": "2026-11-28",
+    "themes_found": [
+      "National French Onion Soup Day",
+      "Red Planet Day",
+      "Birthday William Blake",
+      "Birthday Friedrich Engels"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National French Onion Soup Day",
+        "tag": "NationalFrenchOnionSoupDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Red Planet Day",
+        "tag": "RedPlanetDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday William Blake",
+        "tag": "HappyBirthdayWilliamBlake",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Friedrich Engels",
+        "tag": "HappyBirthdayFriedrichEngels",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]
