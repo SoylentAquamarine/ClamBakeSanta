@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-11-29T17:41:20.594608+00:00",
+    "date": "2026-11-29",
+    "themes_found": [
+      "National Lemon Cream Pie Day",
+      "National Square Dance Day",
+      "Birthday C.S. Lewis",
+      "Birthday Louisa May Alcott"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Lemon Cream Pie Day",
+        "tag": "NationalLemonCreamPieDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "National Square Dance Day",
+        "tag": "NationalSquareDanceDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday C.S. Lewis",
+        "tag": "HappyBirthdayCSLewis",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Louisa May Alcott",
+        "tag": "HappyBirthdayLouisaMayAlcott",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]

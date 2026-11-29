@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "haikus": [
     {
-      "theme": "National French Onion Soup Day",
-      "haiku": "Golden broth sighs slow\nOnion tears mingle warm soft\nSteam curls like ember\nHappy #NationalFrenchOnionSoupDay from @ClamBakeSanta",
-      "tag": "NationalFrenchOnionSoupDay",
+      "theme": "National Lemon Cream Pie Day",
+      "haiku": "Yellow glaze gleams bright\nCream swirls like sunrise glow soft\nTaste of summer sighs\nHappy #NationalLemonCreamPieDay from @ClamBakeSanta",
+      "tag": "NationalLemonCreamPieDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Red Planet Day",
-      "haiku": "Mars glows bright in dusk\nCrimson dust swirls, stars whisper\nHeat drips like honey\nHappy #RedPlanetDay from @ClamBakeSanta",
-      "tag": "RedPlanetDay",
+      "theme": "National Square Dance Day",
+      "haiku": "Dusty boots tap soft\nCircle laughter twirls bright near\nMusic swirls in air\nHappy #NationalSquareDanceDay from @ClamBakeSanta",
+      "tag": "NationalSquareDanceDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday William Blake",
-      "haiku": "Gentle dawn rises\nSoft light drapes the quiet grove\nLeaves hum sweet birthday\n#HappyBirthdayWilliamBlake from @ClamBakeSanta",
-      "tag": "HappyBirthdayWilliamBlake",
+      "theme": "Birthday C.S. Lewis",
+      "haiku": "Candle glow, soft flame\nPages turn, bright dreams rise deep\nWarm light drips, joy blooms\n#HappyBirthdayCSLewis from @ClamBakeSanta",
+      "tag": "HappyBirthdayCSLewis",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Friedrich Engels",
-      "haiku": "Gentle oak whispers\nLeaves glow like amber light soft\nJoy drifts in bright breeze\n#HappyBirthdayFriedrichEngels from @ClamBakeSanta",
-      "tag": "HappyBirthdayFriedrichEngels",
+      "theme": "Birthday Louisa May Alcott",
+      "haiku": "Gentle light drifts soft\nPaper pages turn, warm scent\nJoyful hearts bloom bright\n#HappyBirthdayLouisaMayAlcott from @ClamBakeSanta",
+      "tag": "HappyBirthdayLouisaMayAlcott",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "National French Onion Soup Day",
-    "Red Planet Day",
-    "Birthday William Blake",
-    "Birthday Friedrich Engels"
+    "National Lemon Cream Pie Day",
+    "National Square Dance Day",
+    "Birthday C.S. Lewis",
+    "Birthday Louisa May Alcott"
   ],
-  "content": "Golden broth sighs slow\nOnion tears mingle warm soft\nSteam curls like ember\nHappy #NationalFrenchOnionSoupDay from @ClamBakeSanta\n\nMars glows bright in dusk\nCrimson dust swirls, stars whisper\nHeat drips like honey\nHappy #RedPlanetDay from @ClamBakeSanta\n\nGentle dawn rises\nSoft light drapes the quiet grove\nLeaves hum sweet birthday\n#HappyBirthdayWilliamBlake from @ClamBakeSanta\n\nGentle oak whispers\nLeaves glow like amber light soft\nJoy drifts in bright breeze\n#HappyBirthdayFriedrichEngels from @ClamBakeSanta",
-  "saved_at": "2026-11-28T17:25:04.675466+00:00"
+  "content": "Yellow glaze gleams bright\nCream swirls like sunrise glow soft\nTaste of summer sighs\nHappy #NationalLemonCreamPieDay from @ClamBakeSanta\n\nDusty boots tap soft\nCircle laughter twirls bright near\nMusic swirls in air\nHappy #NationalSquareDanceDay from @ClamBakeSanta\n\nCandle glow, soft flame\nPages turn, bright dreams rise deep\nWarm light drips, joy blooms\n#HappyBirthdayCSLewis from @ClamBakeSanta\n\nGentle light drifts soft\nPaper pages turn, warm scent\nJoyful hearts bloom bright\n#HappyBirthdayLouisaMayAlcott from @ClamBakeSanta",
+  "saved_at": "2026-11-29T17:29:05.364014+00:00"
 }
