@@ -1,0 +1,130 @@
+{
+  "NationalLemonCreamPieDay": {
+    "theme": "National Lemon Cream Pie Day",
+    "haiku": "Yellow glaze gleams bright\nCream swirls like sunrise glow soft\nTaste of summer sighs\nHappy #NationalLemonCreamPieDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117700909189353993",
+        "url": "https://mastodon.social/@ClamBakeSanta/117700909189353993",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3hqq52wjx2a",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "834638928249274368",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-11-30T03:02:55.996112+00:00"
+  },
+  "NationalSquareDanceDay": {
+    "theme": "National Square Dance Day",
+    "haiku": "Dusty boots tap soft\nCircle laughter twirls bright near\nMusic swirls in air\nHappy #NationalSquareDanceDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117700913184705057",
+        "url": "https://mastodon.social/@ClamBakeSanta/117700913184705057",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3hqrwhafw2d",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "834638991609495552",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-11-30T03:02:55.996112+00:00"
+  },
+  "HappyBirthdayCSLewis": {
+    "theme": "Birthday C.S. Lewis",
+    "haiku": "Candle glow, soft flame\nPages turn, bright dreams rise deep\nWarm light drips, joy blooms\n#HappyBirthdayCSLewis from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117700917163197167",
+        "url": "https://mastodon.social/@ClamBakeSanta/117700917163197167",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3hqtpxaad2r",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "834639054951858176",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-11-30T03:02:55.996112+00:00"
+  },
+  "HappyBirthdayLouisaMayAlcott": {
+    "theme": "Birthday Louisa May Alcott",
+    "haiku": "Gentle light drifts soft\nPaper pages turn, warm scent\nJoyful hearts bloom bright\n#HappyBirthdayLouisaMayAlcott from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117700921133245405",
+        "url": "https://mastodon.social/@ClamBakeSanta/117700921133245405",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3hqvjcvgz2i",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "834639118211465216",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-11-30T03:02:55.996112+00:00"
+  },
+  "_wp_daily": {
+    "theme": "_wp_daily",
+    "haiku": "",
+    "platforms": {
+      "wordpress": {
+        "id": "236",
+        "url": "https://clambakesanta.wordpress.com/2026/11/29/clam-bake-santa-2026-11-29/",
+        "views": 2,
+        "likes": 2,
+        "comments": 0,
+        "score": 2
+      }
+    },
+    "total_score": 2,
+    "last_checked": "2026-11-30T03:02:55.996112+00:00"
+  }
+}
