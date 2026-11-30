@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "haikus": [
     {
-      "theme": "National Lemon Cream Pie Day",
-      "haiku": "Yellow glaze gleams bright\nCream swirls like sunrise glow soft\nTaste of summer sighs\nHappy #NationalLemonCreamPieDay from @ClamBakeSanta",
-      "tag": "NationalLemonCreamPieDay",
+      "theme": "National Mason Jar Day",
+      "haiku": "Glass jars glow with light\nInside sweet berries dance soft\nAmber light drips soft\nHappy #NationalMasonJarDay from @ClamBakeSanta",
+      "tag": "NationalMasonJarDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Square Dance Day",
-      "haiku": "Dusty boots tap soft\nCircle laughter twirls bright near\nMusic swirls in air\nHappy #NationalSquareDanceDay from @ClamBakeSanta",
-      "tag": "NationalSquareDanceDay",
+      "theme": "Stay Home Because You Are Well Day",
+      "haiku": "Warm sun on porch soft\nSoft breeze hums through quiet trees\nCoffee steams, heart smiles\nHappy #StayHomeBecauseYouAreWellDay from @ClamBakeSanta",
+      "tag": "StayHomeBecauseYouAreWellDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday C.S. Lewis",
-      "haiku": "Candle glow, soft flame\nPages turn, bright dreams rise deep\nWarm light drips, joy blooms\n#HappyBirthdayCSLewis from @ClamBakeSanta",
-      "tag": "HappyBirthdayCSLewis",
+      "theme": "Birthday Mark Twain",
+      "haiku": "River laughs, ink flows\nPages turn like summer leaves\nJoyful quills sing bright\n#HappyBirthdayMarkTwain from @ClamBakeSanta",
+      "tag": "HappyBirthdayMarkTwain",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Louisa May Alcott",
-      "haiku": "Gentle light drifts soft\nPaper pages turn, warm scent\nJoyful hearts bloom bright\n#HappyBirthdayLouisaMayAlcott from @ClamBakeSanta",
-      "tag": "HappyBirthdayLouisaMayAlcott",
+      "theme": "Birthday Winston Churchill",
+      "haiku": "Red banners flutter\nSteam rises from tea pots bright\nCheers echo in halls\n#HappyBirthdayWinstonChurchill from @ClamBakeSanta",
+      "tag": "HappyBirthdayWinstonChurchill",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Lemon Cream Pie Day",
-    "National Square Dance Day",
-    "Birthday C.S. Lewis",
-    "Birthday Louisa May Alcott"
+    "National Mason Jar Day",
+    "Stay Home Because You Are Well Day",
+    "Birthday Mark Twain",
+    "Birthday Winston Churchill"
   ],
-  "content": "Yellow glaze gleams bright\nCream swirls like sunrise glow soft\nTaste of summer sighs\nHappy #NationalLemonCreamPieDay from @ClamBakeSanta\n\nDusty boots tap soft\nCircle laughter twirls bright near\nMusic swirls in air\nHappy #NationalSquareDanceDay from @ClamBakeSanta\n\nCandle glow, soft flame\nPages turn, bright dreams rise deep\nWarm light drips, joy blooms\n#HappyBirthdayCSLewis from @ClamBakeSanta\n\nGentle light drifts soft\nPaper pages turn, warm scent\nJoyful hearts bloom bright\n#HappyBirthdayLouisaMayAlcott from @ClamBakeSanta",
-  "saved_at": "2026-11-29T17:29:05.364014+00:00"
+  "content": "Glass jars glow with light\nInside sweet berries dance soft\nAmber light drips soft\nHappy #NationalMasonJarDay from @ClamBakeSanta\n\nWarm sun on porch soft\nSoft breeze hums through quiet trees\nCoffee steams, heart smiles\nHappy #StayHomeBecauseYouAreWellDay from @ClamBakeSanta\n\nRiver laughs, ink flows\nPages turn like summer leaves\nJoyful quills sing bright\n#HappyBirthdayMarkTwain from @ClamBakeSanta\n\nRed banners flutter\nSteam rises from tea pots bright\nCheers echo in halls\n#HappyBirthdayWinstonChurchill from @ClamBakeSanta",
+  "saved_at": "2026-11-30T22:07:33.011264+00:00"
 }

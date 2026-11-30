@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-11-30T22:19:49.720309+00:00",
+    "date": "2026-11-30",
+    "themes_found": [
+      "National Mason Jar Day",
+      "Stay Home Because You Are Well Day",
+      "Birthday Mark Twain",
+      "Birthday Winston Churchill"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Mason Jar Day",
+        "tag": "NationalMasonJarDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Stay Home Because You Are Well Day",
+        "tag": "StayHomeBecauseYouAreWellDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Mark Twain",
+        "tag": "HappyBirthdayMarkTwain",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Winston Churchill",
+        "tag": "HappyBirthdayWinstonChurchill",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]
