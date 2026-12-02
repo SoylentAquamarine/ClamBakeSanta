@@ -25,7 +25,7 @@
       }
     },
     "total_score": 0,
-    "last_checked": "2026-12-01T10:18:16.216933+00:00"
+    "last_checked": "2026-12-02T17:08:44.590760+00:00"
   },
   "StayHomeBecauseYouAreWellDay": {
     "theme": "Stay Home Because You Are Well Day",
@@ -53,7 +53,7 @@
       }
     },
     "total_score": 0,
-    "last_checked": "2026-12-01T10:18:16.216933+00:00"
+    "last_checked": "2026-12-02T17:08:44.590760+00:00"
   },
   "HappyBirthdayMarkTwain": {
     "theme": "Birthday Mark Twain",
@@ -76,12 +76,12 @@
       },
       "tumblr": {
         "id": "834747172837785600",
-        "notes": 0,
-        "score": 0
+        "notes": 1,
+        "score": 1
       }
     },
-    "total_score": 0,
-    "last_checked": "2026-12-01T10:18:16.216933+00:00"
+    "total_score": 1,
+    "last_checked": "2026-12-02T17:08:44.590760+00:00"
   },
   "HappyBirthdayWinstonChurchill": {
     "theme": "Birthday Winston Churchill",
@@ -104,12 +104,12 @@
       },
       "tumblr": {
         "id": "834747236275666944",
-        "notes": 0,
-        "score": 0
+        "notes": 1,
+        "score": 1
       }
     },
-    "total_score": 0,
-    "last_checked": "2026-12-01T10:18:16.216933+00:00"
+    "total_score": 1,
+    "last_checked": "2026-12-02T17:08:44.590760+00:00"
   },
   "_wp_daily": {
     "theme": "_wp_daily",
@@ -125,6 +125,6 @@
       }
     },
     "total_score": 1,
-    "last_checked": "2026-12-01T10:18:16.216933+00:00"
+    "last_checked": "2026-12-02T17:08:44.590760+00:00"
   }
 }
