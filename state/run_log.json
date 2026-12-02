@@ -230,7 +230,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
   ],
   "runs": [
     {
@@ -2955,6 +2956,18 @@
         "Birthday Winston Churchill"
       ],
       "content_preview": "Glass jars glow with light Inside sweet berries dance soft Amber light drips soft Happy #NationalMasonJarDay from @ClamB"
+    },
+    {
+      "date": "2026-12-02",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-02T06:51:12.728113+00:00",
+      "themes": [
+        "National Fritters Day",
+        "National Special Education Day",
+        "Birthday Georges Seurat",
+        "Birthday Maria Callas"
+      ],
+      "content_preview": "Golden fritters steam Crispy shell whispers soft salt Heat hugs golden dough Happy #NationalFrittersDay from @ClamBakeSa"
     }
   ]
 }

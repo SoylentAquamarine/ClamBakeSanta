@@ -1,17 +1,17 @@
 [
   {
-    "timestamp": "2026-10-31T15:22:18.994134+00:00",
-    "date": "2026-10-31",
+    "timestamp": "2026-12-02T06:51:12.730521+00:00",
+    "date": "2026-12-02",
     "themes_found": [
-      "Halloween",
-      "National Caramel Apple Day",
-      "Birthday John Keats",
-      "Birthday Jan Vermeer"
+      "National Fritters Day",
+      "National Special Education Day",
+      "Birthday Georges Seurat",
+      "Birthday Maria Callas"
     ],
     "haikus_posted": [
       {
-        "theme": "Halloween",
-        "tag": "Halloween",
+        "theme": "National Fritters Day",
+        "tag": "NationalFrittersDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -20,8 +20,8 @@
         ]
       },
       {
-        "theme": "National Caramel Apple Day",
-        "tag": "NationalCaramelAppleDay",
+        "theme": "National Special Education Day",
+        "tag": "NationalSpecialEducationDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -30,8 +30,8 @@
         ]
       },
       {
-        "theme": "Birthday John Keats",
-        "tag": "HappyBirthdayJohnKeats",
+        "theme": "Birthday Georges Seurat",
+        "tag": "HappyBirthdayGeorgesSeurat",
         "valid_syllables": true,
         "counts": [
           5,
@@ -40,8 +40,8 @@
         ]
       },
       {
-        "theme": "Birthday Jan Vermeer",
-        "tag": "HappyBirthdayJanVermeer",
+        "theme": "Birthday Maria Callas",
+        "tag": "HappyBirthdayMariaCallas",
         "valid_syllables": true,
         "counts": [
           5,

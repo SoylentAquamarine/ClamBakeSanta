@@ -1,68 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "theme": "National Espresso Day",
-    "haiku": "Dark roast wakes dawn soft\nSteam curls, amber kiss warm hug\nVelvet taste, sunrise\nHappy #NationalEspressoDay from @ClamBakeSanta",
-    "tag": "NationalEspressoDay",
-    "logged_at": "2026-11-23T20:58:12.592781+00:00"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "National Cashew Day",
-    "haiku": "Crunchy cashews glow\nSunlit forest hums sweet crunch\nNuts whisper warm bliss\nHappy #NationalCashewDay from @ClamBakeSanta",
-    "tag": "NationalCashewDay",
-    "logged_at": "2026-11-23T20:58:12.592781+00:00"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "Birthday Billy the Kid",
-    "haiku": "Bright sun on the ridge\nBilly rides past pine trees soft\nFireworks light the sky\n#HappyBirthdayBillytheKid from @ClamBakeSanta",
-    "tag": "HappyBirthdayBillytheKid",
-    "logged_at": "2026-11-23T20:58:12.592781+00:00"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "Welcome to Sagittarius Season",
-    "haiku": "Sunlit sky turns green\nFireflies dance in amber glow\nNight hums warm whispers\nHappy #WelcomeToSagittariusSeason from @ClamBakeSanta",
-    "tag": "WelcomeToSagittariusSeason",
-    "logged_at": "2026-11-23T20:58:12.592781+00:00"
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "National Sardines Day",
-    "haiku": "Salt spray kisses skin\nOcean hums bright, waves sing soft\nTuna glints, joy stirs\nHappy #NationalSardinesDay from @ClamBakeSanta",
-    "tag": "NationalSardinesDay",
-    "logged_at": "2026-11-24T20:01:03.277981+00:00"
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "D.B. Cooper Day",
-    "haiku": "Midnight sky cracks soft\nSilver wind rides high over\nGlint of hope rises\nHappy #DBCooperDay from @ClamBakeSanta",
-    "tag": "DBCooperDay",
-    "logged_at": "2026-11-24T20:01:03.277981+00:00"
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "Birthday Toulouse-Lautrec",
-    "haiku": "Brush strokes paint soft night\nColor spills on canvas glow\nJoyful hue wakes dreams\n#HappyBirthdayToulouseLautrec from @ClamBakeSanta",
-    "tag": "HappyBirthdayToulouseLautrec",
-    "logged_at": "2026-11-24T20:01:03.277981+00:00"
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "Birthday Scott Joplin",
-    "haiku": "Soft brass notes rise bright\nMoonlight taps on keys softly\nJoy swirls in brass warm\n#HappyBirthdayScottJoplin from @ClamBakeSanta",
-    "tag": "HappyBirthdayScottJoplin",
-    "logged_at": "2026-11-24T20:01:03.277981+00:00"
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "Full Moon",
-    "haiku": "Night sky turns silver\nCrickets hum beneath soft moon\nWaves whisper, glow bright\nHappy #FullMoon from @ClamBakeSanta",
-    "tag": "FullMoon",
-    "logged_at": "2026-11-24T20:01:03.277981+00:00"
-  },
-  {
     "date": "2026-11-25",
     "theme": "National Parfait Day",
     "haiku": "Layered swirls of joy\nHoney drips like soft sunshine\nBerries kiss the cream\nHappy #NationalParfaitDay from @ClamBakeSanta",
@@ -201,5 +138,33 @@
     "haiku": "Gentle light drifts soft\nPaper pages turn, warm scent\nJoyful hearts bloom bright\n#HappyBirthdayLouisaMayAlcott from @ClamBakeSanta",
     "tag": "HappyBirthdayLouisaMayAlcott",
     "logged_at": "2026-11-29T17:29:05.364443+00:00"
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "National Mason Jar Day",
+    "haiku": "Glass jars glow with light\nInside sweet berries dance soft\nAmber light drips soft\nHappy #NationalMasonJarDay from @ClamBakeSanta",
+    "tag": "NationalMasonJarDay",
+    "logged_at": "2026-11-30T22:07:33.011663+00:00"
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "Stay Home Because You Are Well Day",
+    "haiku": "Warm sun on porch soft\nSoft breeze hums through quiet trees\nCoffee steams, heart smiles\nHappy #StayHomeBecauseYouAreWellDay from @ClamBakeSanta",
+    "tag": "StayHomeBecauseYouAreWellDay",
+    "logged_at": "2026-11-30T22:07:33.011663+00:00"
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "Birthday Mark Twain",
+    "haiku": "River laughs, ink flows\nPages turn like summer leaves\nJoyful quills sing bright\n#HappyBirthdayMarkTwain from @ClamBakeSanta",
+    "tag": "HappyBirthdayMarkTwain",
+    "logged_at": "2026-11-30T22:07:33.011663+00:00"
+  },
+  {
+    "date": "2026-11-30",
+    "theme": "Birthday Winston Churchill",
+    "haiku": "Red banners flutter\nSteam rises from tea pots bright\nCheers echo in halls\n#HappyBirthdayWinstonChurchill from @ClamBakeSanta",
+    "tag": "HappyBirthdayWinstonChurchill",
+    "logged_at": "2026-11-30T22:07:33.011663+00:00"
   }
 ]

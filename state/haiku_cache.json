@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "haikus": [
     {
-      "theme": "National Mason Jar Day",
-      "haiku": "Glass jars glow with light\nInside sweet berries dance soft\nAmber light drips soft\nHappy #NationalMasonJarDay from @ClamBakeSanta",
-      "tag": "NationalMasonJarDay",
+      "theme": "National Fritters Day",
+      "haiku": "Golden fritters steam\nCrispy shell whispers soft salt\nHeat hugs golden dough\nHappy #NationalFrittersDay from @ClamBakeSanta",
+      "tag": "NationalFrittersDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Stay Home Because You Are Well Day",
-      "haiku": "Warm sun on porch soft\nSoft breeze hums through quiet trees\nCoffee steams, heart smiles\nHappy #StayHomeBecauseYouAreWellDay from @ClamBakeSanta",
-      "tag": "StayHomeBecauseYouAreWellDay",
+      "theme": "National Special Education Day",
+      "haiku": "Bright smiles glow soft wide\nKind words lift bright hearts in each\nHope grows like sunrise\nHappy #NationalSpecialEducationDay from @",
+      "tag": "NationalSpecialEducationDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Mark Twain",
-      "haiku": "River laughs, ink flows\nPages turn like summer leaves\nJoyful quills sing bright\n#HappyBirthdayMarkTwain from @ClamBakeSanta",
-      "tag": "HappyBirthdayMarkTwain",
+      "theme": "Birthday Georges Seurat",
+      "haiku": "Brushes paint bright sky\nDots mingle like star dust soft\nColor sings, warm glow\n#HappyBirthdayGeorgesSeurat from @ClamBakeSanta",
+      "tag": "HappyBirthdayGeorgesSeurat",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Winston Churchill",
-      "haiku": "Red banners flutter\nSteam rises from tea pots bright\nCheers echo in halls\n#HappyBirthdayWinstonChurchill from @ClamBakeSanta",
-      "tag": "HappyBirthdayWinstonChurchill",
+      "theme": "Birthday Maria Callas",
+      "haiku": "Soft voice lifts sky bright\nMoonlit notes dance on air soft\nJoyful hearts swell bright\n#HappyBirthdayMariaCallas from @ClamBake",
+      "tag": "HappyBirthdayMariaCallas",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Mason Jar Day",
-    "Stay Home Because You Are Well Day",
-    "Birthday Mark Twain",
-    "Birthday Winston Churchill"
+    "National Fritters Day",
+    "National Special Education Day",
+    "Birthday Georges Seurat",
+    "Birthday Maria Callas"
   ],
-  "content": "Glass jars glow with light\nInside sweet berries dance soft\nAmber light drips soft\nHappy #NationalMasonJarDay from @ClamBakeSanta\n\nWarm sun on porch soft\nSoft breeze hums through quiet trees\nCoffee steams, heart smiles\nHappy #StayHomeBecauseYouAreWellDay from @ClamBakeSanta\n\nRiver laughs, ink flows\nPages turn like summer leaves\nJoyful quills sing bright\n#HappyBirthdayMarkTwain from @ClamBakeSanta\n\nRed banners flutter\nSteam rises from tea pots bright\nCheers echo in halls\n#HappyBirthdayWinstonChurchill from @ClamBakeSanta",
-  "saved_at": "2026-11-30T22:07:33.011264+00:00"
+  "content": "Golden fritters steam\nCrispy shell whispers soft salt\nHeat hugs golden dough\nHappy #NationalFrittersDay from @ClamBakeSanta\n\nBright smiles glow soft wide\nKind words lift bright hearts in each\nHope grows like sunrise\nHappy #NationalSpecialEducationDay from @\n\nBrushes paint bright sky\nDots mingle like star dust soft\nColor sings, warm glow\n#HappyBirthdayGeorgesSeurat from @ClamBakeSanta\n\nSoft voice lifts sky bright\nMoonlit notes dance on air soft\nJoyful hearts swell bright\n#HappyBirthdayMariaCallas from @ClamBake",
+  "saved_at": "2026-12-02T06:38:58.329857+00:00"
 }
