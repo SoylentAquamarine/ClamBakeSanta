@@ -1,0 +1,62 @@
+{
+  "NationalGingerbreadDay": {
+    "mastodon": {
+      "id": "117722045921455119",
+      "url": "https://mastodon.social/@ClamBakeSanta/117722045921455119"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3r526qzxd2t",
+      "cid": "bafyreickrin3jxmdjv7fprlrs4p4ehirc5z4gceotqdivuvmfy76npngea"
+    },
+    "tumblr": {
+      "id": "834976989144301568",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "766",
+      "channel": "@clambakesanta"
+    }
+  },
+  "InternationalDayOfPersonsWithDisabilities": {
+    "mastodon": {
+      "id": "117722049880544065",
+      "url": "https://mastodon.social/@ClamBakeSanta/117722049880544065"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3r53yb5yl2o",
+      "cid": "bafyreify6fcnrpoc5s4nda4tscpeqceu2plqzx6brc4l5mgtjoeey4c27u"
+    },
+    "tumblr": {
+      "id": "834977052731080704",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "767",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayJosephConrad": {
+    "mastodon": {
+      "id": "117722053838980881",
+      "url": "https://mastodon.social/@ClamBakeSanta/117722053838980881"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3r55rrbl52x",
+      "cid": "bafyreihh4lo4dffpbazfbrdlxzhxm75pqt32do7vr6mywqlaaettwz6dla"
+    },
+    "tumblr": {
+      "id": "834977116124823552",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "768",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "239",
+      "url": "https://clambakesanta.wordpress.com/2026/12/03/clam-bake-santa-2026-12-03/"
+    }
+  }
+}

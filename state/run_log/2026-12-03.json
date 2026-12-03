@@ -1,16 +1,16 @@
 [
   {
-    "timestamp": "2026-11-02T19:24:46.982981+00:00",
-    "date": "2026-11-02",
+    "timestamp": "2026-12-03T11:12:40.235796+00:00",
+    "date": "2026-12-03",
     "themes_found": [
-      "National Deviled Egg Day",
-      "Look for Circles Day",
-      "Birthday Burt Lancaster"
+      "National Gingerbread Day",
+      "International Day of Persons with Disabilities",
+      "Birthday Joseph Conrad"
     ],
     "haikus_posted": [
       {
-        "theme": "National Deviled Egg Day",
-        "tag": "NationalDeviledEggDay",
+        "theme": "National Gingerbread Day",
+        "tag": "NationalGingerbreadDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -19,8 +19,8 @@
         ]
       },
       {
-        "theme": "Look for Circles Day",
-        "tag": "LookForCirclesDay",
+        "theme": "International Day of Persons with Disabilities",
+        "tag": "InternationalDayOfPersonsWithDisabilities",
         "valid_syllables": true,
         "counts": [
           5,
@@ -29,8 +29,8 @@
         ]
       },
       {
-        "theme": "Birthday Burt Lancaster",
-        "tag": "HappyBirthdayBurtLancaster",
+        "theme": "Birthday Joseph Conrad",
+        "tag": "HappyBirthdayJosephConrad",
         "valid_syllables": true,
         "counts": [
           5,

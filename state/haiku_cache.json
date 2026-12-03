@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "haikus": [
     {
-      "theme": "National Fritters Day",
-      "haiku": "Golden fritters steam\nCrispy shell whispers soft salt\nHeat hugs golden dough\nHappy #NationalFrittersDay from @ClamBakeSanta",
-      "tag": "NationalFrittersDay",
+      "theme": "National Gingerbread Day",
+      "haiku": "Sugar dusted smiles\nCinnamon wind curls soft sweet\nCookies crackle bright\nHappy #NationalGingerbreadDay from @ClamBakeSanta",
+      "tag": "NationalGingerbreadDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Special Education Day",
-      "haiku": "Bright smiles glow soft wide\nKind words lift bright hearts in each\nHope grows like sunrise\nHappy #NationalSpecialEducationDay from @",
-      "tag": "NationalSpecialEducationDay",
+      "theme": "International Day of Persons with Disabilities",
+      "haiku": "All hands join the song\nSoft drums warm the autumn air\nBright paths bloom for all\nHappy #InternationalDayOfPersonsWithDisabilities from @ClamBakeSanta",
+      "tag": "InternationalDayOfPersonsWithDisabilities",
       "syllable_counts": [
         5,
         7,
@@ -24,20 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Georges Seurat",
-      "haiku": "Brushes paint bright sky\nDots mingle like star dust soft\nColor sings, warm glow\n#HappyBirthdayGeorgesSeurat from @ClamBakeSanta",
-      "tag": "HappyBirthdayGeorgesSeurat",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Birthday Maria Callas",
-      "haiku": "Soft voice lifts sky bright\nMoonlit notes dance on air soft\nJoyful hearts swell bright\n#HappyBirthdayMariaCallas from @ClamBake",
-      "tag": "HappyBirthdayMariaCallas",
+      "theme": "Birthday Joseph Conrad",
+      "haiku": "Soft candle breathes light\nPages turn like soft warm tide\nJoy drifts on paper\n#HappyBirthdayJosephConrad from @ClamBakeSanta",
+      "tag": "HappyBirthdayJosephConrad",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +36,10 @@
     }
   ],
   "themes": [
-    "National Fritters Day",
-    "National Special Education Day",
-    "Birthday Georges Seurat",
-    "Birthday Maria Callas"
+    "National Gingerbread Day",
+    "International Day of Persons with Disabilities",
+    "Birthday Joseph Conrad"
   ],
-  "content": "Golden fritters steam\nCrispy shell whispers soft salt\nHeat hugs golden dough\nHappy #NationalFrittersDay from @ClamBakeSanta\n\nBright smiles glow soft wide\nKind words lift bright hearts in each\nHope grows like sunrise\nHappy #NationalSpecialEducationDay from @\n\nBrushes paint bright sky\nDots mingle like star dust soft\nColor sings, warm glow\n#HappyBirthdayGeorgesSeurat from @ClamBakeSanta\n\nSoft voice lifts sky bright\nMoonlit notes dance on air soft\nJoyful hearts swell bright\n#HappyBirthdayMariaCallas from @ClamBake",
-  "saved_at": "2026-12-02T06:38:58.329857+00:00"
+  "content": "Sugar dusted smiles\nCinnamon wind curls soft sweet\nCookies crackle bright\nHappy #NationalGingerbreadDay from @ClamBakeSanta\n\nAll hands join the song\nSoft drums warm the autumn air\nBright paths bloom for all\nHappy #InternationalDayOfPersonsWithDisabilities from @ClamBakeSanta\n\nSoft candle breathes light\nPages turn like soft warm tide\nJoy drifts on paper\n#HappyBirthdayJosephConrad from @ClamBakeSanta",
+  "saved_at": "2026-12-03T11:04:26.150412+00:00"
 }
