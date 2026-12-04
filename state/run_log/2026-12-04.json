@@ -1,16 +1,17 @@
 [
   {
-    "timestamp": "2026-11-03T17:01:06.045130+00:00",
-    "date": "2026-11-03",
+    "timestamp": "2026-12-04T18:13:53.915740+00:00",
+    "date": "2026-12-04",
     "themes_found": [
-      "National Sandwich Day",
-      "National Housewife's Day",
-      "Birthday Bronislaw Malinowski"
+      "National Cookie Day",
+      "National Sock Day",
+      "Birthday Wassily Kandinsky",
+      "Birthday Rainer Maria Rilke"
     ],
     "haikus_posted": [
       {
-        "theme": "National Sandwich Day",
-        "tag": "NationalSandwichDay",
+        "theme": "National Cookie Day",
+        "tag": "NationalCookieDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -19,8 +20,8 @@
         ]
       },
       {
-        "theme": "National Housewife's Day",
-        "tag": "NationalHousewifeSDay",
+        "theme": "National Sock Day",
+        "tag": "NationalSockDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -29,8 +30,8 @@
         ]
       },
       {
-        "theme": "Birthday Bronislaw Malinowski",
-        "tag": "HappyBirthdayBronislawMalinowski",
+        "theme": "Birthday Wassily Kandinsky",
+        "tag": "HappyBirthdayWassilyKandinsky",
         "valid_syllables": true,
         "counts": [
           5,
@@ -39,7 +40,13 @@
         ]
       }
     ],
-    "writers_block": [],
+    "writers_block": [
+      {
+        "theme": "Birthday Rainer Maria Rilke",
+        "tag": "HappyBirthdayRainerMariaRilke",
+        "attempts": 14
+      }
+    ],
     "adapters_ok": [
       "mastodon",
       "bluesky",

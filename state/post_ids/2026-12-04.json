@@ -1,0 +1,62 @@
+{
+  "NationalCookieDay": {
+    "mastodon": {
+      "id": "117729364640009828",
+      "url": "https://mastodon.social/@ClamBakeSanta/117729364640009828"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3uf2eroz42a",
+      "cid": "bafyreihbud7epgi7jlfcpmpprsgxto6l7hj4fzcgafdpvgmfszbf2q5oae"
+    },
+    "tumblr": {
+      "id": "835094088748597248",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "769",
+      "channel": "@clambakesanta"
+    }
+  },
+  "NationalSockDay": {
+    "mastodon": {
+      "id": "117729368611181465",
+      "url": "https://mastodon.social/@ClamBakeSanta/117729368611181465"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3uf464yby27",
+      "cid": "bafyreiemlflon253ikhrjqk2ze2z7omzwnggbr5vivugv6vdkcqzmtcp3e"
+    },
+    "tumblr": {
+      "id": "835094152167489536",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "770",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayWassilyKandinsky": {
+    "mastodon": {
+      "id": "117729372616287668",
+      "url": "https://mastodon.social/@ClamBakeSanta/117729372616287668"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3uf5xi75r2f",
+      "cid": "bafyreihces5wwqhsn6zazak64sx3tsjifuouu3gcjfzoy5ih5mizakqvba"
+    },
+    "tumblr": {
+      "id": "835094215396638720",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "771",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "240",
+      "url": "https://clambakesanta.wordpress.com/2026/12/04/clam-bake-santa-2026-12-04/"
+    }
+  }
+}

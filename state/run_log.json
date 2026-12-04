@@ -232,7 +232,8 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "runs": [
     {
@@ -2980,6 +2981,18 @@
         "Birthday Joseph Conrad"
       ],
       "content_preview": "Sugar dusted smiles Cinnamon wind curls soft sweet Cookies crackle bright Happy #NationalGingerbreadDay from @ClamBakeSa"
+    },
+    {
+      "date": "2026-12-04",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-04T18:13:53.913361+00:00",
+      "themes": [
+        "National Cookie Day",
+        "National Sock Day",
+        "Birthday Wassily Kandinsky",
+        "Birthday Rainer Maria Rilke"
+      ],
+      "content_preview": "Sugar crumbs dance soft Warm dough hugs the air sweet kiss Cookies glow like stars Happy #NationalCookieDay from @ClamBa"
     }
   ]
 }

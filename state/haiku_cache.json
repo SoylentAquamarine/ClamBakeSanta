@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "haikus": [
     {
-      "theme": "National Gingerbread Day",
-      "haiku": "Sugar dusted smiles\nCinnamon wind curls soft sweet\nCookies crackle bright\nHappy #NationalGingerbreadDay from @ClamBakeSanta",
-      "tag": "NationalGingerbreadDay",
+      "theme": "National Cookie Day",
+      "haiku": "Sugar crumbs dance soft\nWarm dough hugs the air sweet kiss\nCookies glow like stars\nHappy #NationalCookieDay from @ClamBakeSanta",
+      "tag": "NationalCookieDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "International Day of Persons with Disabilities",
-      "haiku": "All hands join the song\nSoft drums warm the autumn air\nBright paths bloom for all\nHappy #InternationalDayOfPersonsWithDisabilities from @ClamBakeSanta",
-      "tag": "InternationalDayOfPersonsWithDisabilities",
+      "theme": "National Sock Day",
+      "haiku": "Soft socks warm cold toes (5)\nBright stripes dance in winter light (7)\nWool hugs each small foot (5)\nHappy #NationalSockDay from @ClamBakeSanta",
+      "tag": "NationalSockDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Joseph Conrad",
-      "haiku": "Soft candle breathes light\nPages turn like soft warm tide\nJoy drifts on paper\n#HappyBirthdayJosephConrad from @ClamBakeSanta",
-      "tag": "HappyBirthdayJosephConrad",
+      "theme": "Birthday Wassily Kandinsky",
+      "haiku": "Red shapes dance on wall\nBright lines cut through blue sky vast\nColor blooms with joy\n#HappyBirthdayWassilyKandinsky from @ClamBakeSanta",
+      "tag": "HappyBirthdayWassilyKandinsky",
       "syllable_counts": [
         5,
         7,
@@ -36,10 +36,11 @@
     }
   ],
   "themes": [
-    "National Gingerbread Day",
-    "International Day of Persons with Disabilities",
-    "Birthday Joseph Conrad"
+    "National Cookie Day",
+    "National Sock Day",
+    "Birthday Wassily Kandinsky",
+    "Birthday Rainer Maria Rilke"
   ],
-  "content": "Sugar dusted smiles\nCinnamon wind curls soft sweet\nCookies crackle bright\nHappy #NationalGingerbreadDay from @ClamBakeSanta\n\nAll hands join the song\nSoft drums warm the autumn air\nBright paths bloom for all\nHappy #InternationalDayOfPersonsWithDisabilities from @ClamBakeSanta\n\nSoft candle breathes light\nPages turn like soft warm tide\nJoy drifts on paper\n#HappyBirthdayJosephConrad from @ClamBakeSanta",
-  "saved_at": "2026-12-03T11:04:26.150412+00:00"
+  "content": "Sugar crumbs dance soft\nWarm dough hugs the air sweet kiss\nCookies glow like stars\nHappy #NationalCookieDay from @ClamBakeSanta\n\nSoft socks warm cold toes (5)\nBright stripes dance in winter light (7)\nWool hugs each small foot (5)\nHappy #NationalSockDay from @ClamBakeSanta\n\nRed shapes dance on wall\nBright lines cut through blue sky vast\nColor blooms with joy\n#HappyBirthdayWassilyKandinsky from @ClamBakeSanta",
+  "saved_at": "2026-12-04T18:05:40.812868+00:00"
 }
