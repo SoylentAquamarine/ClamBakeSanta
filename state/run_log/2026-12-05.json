@@ -1,0 +1,70 @@
+[
+  {
+    "timestamp": "2026-12-05T18:00:44.240274+00:00",
+    "date": "2026-12-05",
+    "themes_found": [
+      "National Comfort Food Day",
+      "International Volunteer Day",
+      "Birthday Walt Disney",
+      "Birthday Christina Rossetti"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Comfort Food Day",
+        "tag": "NationalComfortFoodDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "International Volunteer Day",
+        "tag": "InternationalVolunteerDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Walt Disney",
+        "tag": "HappyBirthdayWaltDisney",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Christina Rossetti",
+        "tag": "HappyBirthdayChristinaRossetti",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [
+      [
+        "telegram",
+        "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      ]
+    ],
+    "skipped": false
+  }
+]

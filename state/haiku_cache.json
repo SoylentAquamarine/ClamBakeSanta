@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "haikus": [
     {
-      "theme": "National Cookie Day",
-      "haiku": "Sugar crumbs dance soft\nWarm dough hugs the air sweet kiss\nCookies glow like stars\nHappy #NationalCookieDay from @ClamBakeSanta",
-      "tag": "NationalCookieDay",
+      "theme": "National Comfort Food Day",
+      "haiku": "Melted cheese drips slow\nSteam curls like soft clouds in warm\nSpoon dips into bliss\nHappy #NationalComfortFoodDay from @ClamBakeSanta",
+      "tag": "NationalComfortFoodDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Sock Day",
-      "haiku": "Soft socks warm cold toes (5)\nBright stripes dance in winter light (7)\nWool hugs each small foot (5)\nHappy #NationalSockDay from @ClamBakeSanta",
-      "tag": "NationalSockDay",
+      "theme": "International Volunteer Day",
+      "haiku": "Hands join in bright hope\nSunlit smiles spread like soft wind\nKind hearts lift the earth\nHappy #InternationalVolunteerDay from @ClamBakeSanta",
+      "tag": "InternationalVolunteerDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Wassily Kandinsky",
-      "haiku": "Red shapes dance on wall\nBright lines cut through blue sky vast\nColor blooms with joy\n#HappyBirthdayWassilyKandinsky from @ClamBakeSanta",
-      "tag": "HappyBirthdayWassilyKandinsky",
+      "theme": "Birthday Walt Disney",
+      "haiku": "Bright lights dance in sky\nBright stars twirl like magic flame\nJoy hums through the night\n#HappyBirthdayWaltDisney from @ClamBakeSanta",
+      "tag": "HappyBirthdayWaltDisney",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Birthday Christina Rossetti",
+      "haiku": "Soft cake scent rises\nCandles flicker, warm bright smiles\nJoy drips like honey\n#HappyBirthdayChristinaRossetti from @ClamBakeSanta",
+      "tag": "HappyBirthdayChristinaRossetti",
       "syllable_counts": [
         5,
         7,
@@ -36,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Cookie Day",
-    "National Sock Day",
-    "Birthday Wassily Kandinsky",
-    "Birthday Rainer Maria Rilke"
+    "National Comfort Food Day",
+    "International Volunteer Day",
+    "Birthday Walt Disney",
+    "Birthday Christina Rossetti"
   ],
-  "content": "Sugar crumbs dance soft\nWarm dough hugs the air sweet kiss\nCookies glow like stars\nHappy #NationalCookieDay from @ClamBakeSanta\n\nSoft socks warm cold toes (5)\nBright stripes dance in winter light (7)\nWool hugs each small foot (5)\nHappy #NationalSockDay from @ClamBakeSanta\n\nRed shapes dance on wall\nBright lines cut through blue sky vast\nColor blooms with joy\n#HappyBirthdayWassilyKandinsky from @ClamBakeSanta",
-  "saved_at": "2026-12-04T18:05:40.812868+00:00"
+  "content": "Melted cheese drips slow\nSteam curls like soft clouds in warm\nSpoon dips into bliss\nHappy #NationalComfortFoodDay from @ClamBakeSanta\n\nHands join in bright hope\nSunlit smiles spread like soft wind\nKind hearts lift the earth\nHappy #InternationalVolunteerDay from @ClamBakeSanta\n\nBright lights dance in sky\nBright stars twirl like magic flame\nJoy hums through the night\n#HappyBirthdayWaltDisney from @ClamBakeSanta\n\nSoft cake scent rises\nCandles flicker, warm bright smiles\nJoy drips like honey\n#HappyBirthdayChristinaRossetti from @ClamBakeSanta",
+  "saved_at": "2026-12-05T17:49:30.580739+00:00"
 }

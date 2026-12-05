@@ -233,7 +233,8 @@
     "2026-11-30",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "runs": [
     {
@@ -2993,6 +2994,18 @@
         "Birthday Rainer Maria Rilke"
       ],
       "content_preview": "Sugar crumbs dance soft Warm dough hugs the air sweet kiss Cookies glow like stars Happy #NationalCookieDay from @ClamBa"
+    },
+    {
+      "date": "2026-12-05",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-05T18:00:44.238483+00:00",
+      "themes": [
+        "National Comfort Food Day",
+        "International Volunteer Day",
+        "Birthday Walt Disney",
+        "Birthday Christina Rossetti"
+      ],
+      "content_preview": "Melted cheese drips slow Steam curls like soft clouds in warm Spoon dips into bliss Happy #NationalComfortFoodDay from @"
     }
   ]
 }
