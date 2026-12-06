@@ -1,0 +1,55 @@
+[
+  {
+    "timestamp": "2026-12-06T17:50:55.560299+00:00",
+    "date": "2026-12-06",
+    "themes_found": [
+      "National Miners' Day",
+      "National Gazpacho Day",
+      "Birthday Joyce Kilmer"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Miners' Day",
+        "tag": "NationalMinersDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "National Gazpacho Day",
+        "tag": "NationalGazpachoDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Joyce Kilmer",
+        "tag": "HappyBirthdayJoyceKilmer",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]

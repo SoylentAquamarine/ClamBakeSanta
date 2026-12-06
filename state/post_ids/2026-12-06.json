@@ -1,0 +1,62 @@
+{
+  "NationalMinersDay": {
+    "mastodon": {
+      "id": "117740598873976453",
+      "url": "https://mastodon.social/@ClamBakeSanta/117740598873976453"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3zep3kwg322",
+      "cid": "bafyreiakxhhydtxnfkpanjtly4dhloqtamoj4jveh4uqel4ywoly4zciwq"
+    },
+    "tumblr": {
+      "id": "835273836010340352",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "774",
+      "channel": "@clambakesanta"
+    }
+  },
+  "NationalGazpachoDay": {
+    "mastodon": {
+      "id": "117740602831259134",
+      "url": "https://mastodon.social/@ClamBakeSanta/117740602831259134"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3zeqv23nk26",
+      "cid": "bafyreic2kftr3isadzq4hmaf6siukbvtkaq5djtidzihs6bg7yzm3cf2fi"
+    },
+    "tumblr": {
+      "id": "835273899351621632",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "775",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayJoyceKilmer": {
+    "mastodon": {
+      "id": "117740606787333506",
+      "url": "https://mastodon.social/@ClamBakeSanta/117740606787333506"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3zesojlmn2a",
+      "cid": "bafyreia46qkfaehq3or6a4kxm7fbonk4j2gdmqphst64iqdsepzwlns4hi"
+    },
+    "tumblr": {
+      "id": "835273962682482688",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "776",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "242",
+      "url": "https://clambakesanta.wordpress.com/2026/12/06/clam-bake-santa-2026-12-06/"
+    }
+  }
+}

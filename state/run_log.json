@@ -234,7 +234,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "runs": [
     {
@@ -3006,6 +3007,17 @@
         "Birthday Christina Rossetti"
       ],
       "content_preview": "Melted cheese drips slow Steam curls like soft clouds in warm Spoon dips into bliss Happy #NationalComfortFoodDay from @"
+    },
+    {
+      "date": "2026-12-06",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-06T17:50:55.558071+00:00",
+      "themes": [
+        "National Miners' Day",
+        "National Gazpacho Day",
+        "Birthday Joyce Kilmer"
+      ],
+      "content_preview": "Shining lamps glow bright Steel hearts beat in deep stone halls Hope sparks in each torch Happy #NationalMinersDay from "
     }
   ]
 }

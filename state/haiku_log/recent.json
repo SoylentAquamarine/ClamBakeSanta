@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "theme": "National French Onion Soup Day",
-    "haiku": "Golden broth sighs slow\nOnion tears mingle warm soft\nSteam curls like ember\nHappy #NationalFrenchOnionSoupDay from @ClamBakeSanta",
-    "tag": "NationalFrenchOnionSoupDay",
-    "logged_at": "2026-11-28T17:25:04.675825+00:00"
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "Red Planet Day",
-    "haiku": "Mars glows bright in dusk\nCrimson dust swirls, stars whisper\nHeat drips like honey\nHappy #RedPlanetDay from @ClamBakeSanta",
-    "tag": "RedPlanetDay",
-    "logged_at": "2026-11-28T17:25:04.675825+00:00"
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "Birthday William Blake",
-    "haiku": "Gentle dawn rises\nSoft light drapes the quiet grove\nLeaves hum sweet birthday\n#HappyBirthdayWilliamBlake from @ClamBakeSanta",
-    "tag": "HappyBirthdayWilliamBlake",
-    "logged_at": "2026-11-28T17:25:04.675825+00:00"
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "Birthday Friedrich Engels",
-    "haiku": "Gentle oak whispers\nLeaves glow like amber light soft\nJoy drifts in bright breeze\n#HappyBirthdayFriedrichEngels from @ClamBakeSanta",
-    "tag": "HappyBirthdayFriedrichEngels",
-    "logged_at": "2026-11-28T17:25:04.675825+00:00"
-  },
-  {
     "date": "2026-11-29",
     "theme": "National Lemon Cream Pie Day",
     "haiku": "Yellow glaze gleams bright\nCream swirls like sunrise glow soft\nTaste of summer sighs\nHappy #NationalLemonCreamPieDay from @ClamBakeSanta",
@@ -152,5 +124,33 @@
     "haiku": "Red shapes dance on wall\nBright lines cut through blue sky vast\nColor blooms with joy\n#HappyBirthdayWassilyKandinsky from @ClamBakeSanta",
     "tag": "HappyBirthdayWassilyKandinsky",
     "logged_at": "2026-12-04T18:05:40.813343+00:00"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "National Comfort Food Day",
+    "haiku": "Melted cheese drips slow\nSteam curls like soft clouds in warm\nSpoon dips into bliss\nHappy #NationalComfortFoodDay from @ClamBakeSanta",
+    "tag": "NationalComfortFoodDay",
+    "logged_at": "2026-12-05T17:49:30.581091+00:00"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "International Volunteer Day",
+    "haiku": "Hands join in bright hope\nSunlit smiles spread like soft wind\nKind hearts lift the earth\nHappy #InternationalVolunteerDay from @ClamBakeSanta",
+    "tag": "InternationalVolunteerDay",
+    "logged_at": "2026-12-05T17:49:30.581091+00:00"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "Birthday Walt Disney",
+    "haiku": "Bright lights dance in sky\nBright stars twirl like magic flame\nJoy hums through the night\n#HappyBirthdayWaltDisney from @ClamBakeSanta",
+    "tag": "HappyBirthdayWaltDisney",
+    "logged_at": "2026-12-05T17:49:30.581091+00:00"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "Birthday Christina Rossetti",
+    "haiku": "Soft cake scent rises\nCandles flicker, warm bright smiles\nJoy drips like honey\n#HappyBirthdayChristinaRossetti from @ClamBakeSanta",
+    "tag": "HappyBirthdayChristinaRossetti",
+    "logged_at": "2026-12-05T17:49:30.581091+00:00"
   }
 ]
