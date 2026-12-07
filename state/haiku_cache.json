@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "haikus": [
     {
-      "theme": "National Miners' Day",
-      "haiku": "Shining lamps glow bright\nSteel hearts beat in deep stone halls\nHope sparks in each torch\nHappy #NationalMinersDay from @ClamBakeSanta",
-      "tag": "NationalMinersDay",
+      "theme": "National Cotton Candy Day",
+      "haiku": "Fluffy clouds of pink\nTwist spins sweet delight, bright joy\nTaste sparkles on tongue\nHappy #NationalCottonCandyDay from @ClamBakeSanta",
+      "tag": "NationalCottonCandyDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Gazpacho Day",
-      "haiku": "Cool tomato splash\nBreeze of cucumber, mint, sun\nLemon zest sings sweet\nHappy #NationalGazpachoDay from @ClamBakeSanta",
-      "tag": "NationalGazpachoDay",
+      "theme": "Pearl Harbor Remembrance Day",
+      "haiku": "Silent waves recall\nEchoes drift over calm sea\nMorning light paints peace\nHappy #PearlHarborRemembranceDay from @ClamBakeSanta",
+      "tag": "PearlHarborRemembranceDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Joyce Kilmer",
-      "haiku": "Soft snowflakes kiss dawn\nWarm breath of pine trees soft hums\nJoy blooms quiet glow\n#HappyBirthdayJoyceKilmer from @ClamBakeSanta",
-      "tag": "HappyBirthdayJoyceKilmer",
+      "theme": "Birthday Willa Cather",
+      "haiku": "Morning dew glistens\nPages turn, bright stories bloom\nJoyful hearts beat soft\n#HappyBirthdayWillaCather from @ClamBakeSanta",
+      "tag": "HappyBirthdayWillaCather",
       "syllable_counts": [
         5,
         7,
@@ -36,10 +36,10 @@
     }
   ],
   "themes": [
-    "National Miners' Day",
-    "National Gazpacho Day",
-    "Birthday Joyce Kilmer"
+    "National Cotton Candy Day",
+    "Pearl Harbor Remembrance Day",
+    "Birthday Willa Cather"
   ],
-  "content": "Shining lamps glow bright\nSteel hearts beat in deep stone halls\nHope sparks in each torch\nHappy #NationalMinersDay from @ClamBakeSanta\n\nCool tomato splash\nBreeze of cucumber, mint, sun\nLemon zest sings sweet\nHappy #NationalGazpachoDay from @ClamBakeSanta\n\nSoft snowflakes kiss dawn\nWarm breath of pine trees soft hums\nJoy blooms quiet glow\n#HappyBirthdayJoyceKilmer from @ClamBakeSanta",
-  "saved_at": "2026-12-06T17:42:41.425577+00:00"
+  "content": "Fluffy clouds of pink\nTwist spins sweet delight, bright joy\nTaste sparkles on tongue\nHappy #NationalCottonCandyDay from @ClamBakeSanta\n\nSilent waves recall\nEchoes drift over calm sea\nMorning light paints peace\nHappy #PearlHarborRemembranceDay from @ClamBakeSanta\n\nMorning dew glistens\nPages turn, bright stories bloom\nJoyful hearts beat soft\n#HappyBirthdayWillaCather from @ClamBakeSanta",
+  "saved_at": "2026-12-07T22:36:42.467714+00:00"
 }

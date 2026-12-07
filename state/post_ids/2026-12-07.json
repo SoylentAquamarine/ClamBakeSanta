@@ -1,0 +1,62 @@
+{
+  "NationalCottonCandyDay": {
+    "mastodon": {
+      "id": "117747417289874454",
+      "url": "https://mastodon.social/@ClamBakeSanta/117747417289874454"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n44flsiv2w2u",
+      "cid": "bafyreieaj4dv2gf6rdbdvdvirikq3cnkbfmx37sjzkxcj54mqlgyl25lru"
+    },
+    "tumblr": {
+      "id": "835382932933935104",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "777",
+      "channel": "@clambakesanta"
+    }
+  },
+  "PearlHarborRemembranceDay": {
+    "mastodon": {
+      "id": "117747421321680329",
+      "url": "https://mastodon.social/@ClamBakeSanta/117747421321680329"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n44fnlz3de27",
+      "cid": "bafyreidagarc7in7lst6oioyontbpctyhylhpr7w5pgukofvc3n6f3ed4y"
+    },
+    "tumblr": {
+      "id": "835382996575174656",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "778",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayWillaCather": {
+    "mastodon": {
+      "id": "117747425320466585",
+      "url": "https://mastodon.social/@ClamBakeSanta/117747425320466585"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n44fpfibxg2f",
+      "cid": "bafyreifdkbo2k6v5azytkahlapzsmyektvpjllomxip5bij53qq6gfsuuy"
+    },
+    "tumblr": {
+      "id": "835383060173324288",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "779",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "243",
+      "url": "https://clambakesanta.wordpress.com/2026/12/07/clam-bake-santa-2026-12-07/"
+    }
+  }
+}
