@@ -25,7 +25,7 @@
       }
     },
     "total_score": 0,
-    "last_checked": "2026-12-07T02:57:10.761318+00:00"
+    "last_checked": "2026-12-08T07:21:25.678648+00:00"
   },
   "NationalGazpachoDay": {
     "theme": "National Gazpacho Day",
@@ -53,7 +53,7 @@
       }
     },
     "total_score": 0,
-    "last_checked": "2026-12-07T02:57:10.761318+00:00"
+    "last_checked": "2026-12-08T07:21:25.678648+00:00"
   },
   "HappyBirthdayJoyceKilmer": {
     "theme": "Birthday Joyce Kilmer",
@@ -81,7 +81,7 @@
       }
     },
     "total_score": 0,
-    "last_checked": "2026-12-07T02:57:10.761318+00:00"
+    "last_checked": "2026-12-08T07:21:25.678648+00:00"
   },
   "_wp_daily": {
     "theme": "_wp_daily",
@@ -90,13 +90,13 @@
       "wordpress": {
         "id": "242",
         "url": "https://clambakesanta.wordpress.com/2026/12/06/clam-bake-santa-2026-12-06/",
-        "views": 0,
-        "likes": 0,
+        "views": 1,
+        "likes": 1,
         "comments": 0,
-        "score": 0
+        "score": 1
       }
     },
-    "total_score": 0,
-    "last_checked": "2026-12-07T02:57:10.761318+00:00"
+    "total_score": 1,
+    "last_checked": "2026-12-08T07:21:25.678648+00:00"
   }
 }

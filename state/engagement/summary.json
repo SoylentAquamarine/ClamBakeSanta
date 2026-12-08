@@ -1,4 +1,106 @@
 {
+  "2026-12-07": {
+    "NationalCottonCandyDay": {
+      "theme": "National Cotton Candy Day",
+      "haiku": "Fluffy clouds of pink\nTwist spins sweet delight, bright joy\nTaste sparkles on tongue\nHappy #NationalCottonCandyDay from @ClamBakeSanta",
+      "platforms": {
+        "mastodon": {
+          "id": "117747417289874454",
+          "url": "https://mastodon.social/@ClamBakeSanta/117747417289874454",
+          "likes": 0,
+          "boosts": 0,
+          "replies": 0,
+          "score": 0
+        },
+        "bluesky": {
+          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n44flsiv2w2u",
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "score": 0
+        },
+        "tumblr": {
+          "id": "835382932933935104",
+          "notes": 0,
+          "score": 0
+        }
+      },
+      "total_score": 0,
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
+    },
+    "PearlHarborRemembranceDay": {
+      "theme": "Pearl Harbor Remembrance Day",
+      "haiku": "Silent waves recall\nEchoes drift over calm sea\nMorning light paints peace\nHappy #PearlHarborRemembranceDay from @ClamBakeSanta",
+      "platforms": {
+        "mastodon": {
+          "id": "117747421321680329",
+          "url": "https://mastodon.social/@ClamBakeSanta/117747421321680329",
+          "likes": 0,
+          "boosts": 0,
+          "replies": 0,
+          "score": 0
+        },
+        "bluesky": {
+          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n44fnlz3de27",
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "score": 0
+        },
+        "tumblr": {
+          "id": "835382996575174656",
+          "notes": 0,
+          "score": 0
+        }
+      },
+      "total_score": 0,
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
+    },
+    "HappyBirthdayWillaCather": {
+      "theme": "Birthday Willa Cather",
+      "haiku": "Morning dew glistens\nPages turn, bright stories bloom\nJoyful hearts beat soft\n#HappyBirthdayWillaCather from @ClamBakeSanta",
+      "platforms": {
+        "mastodon": {
+          "id": "117747425320466585",
+          "url": "https://mastodon.social/@ClamBakeSanta/117747425320466585",
+          "likes": 0,
+          "boosts": 0,
+          "replies": 0,
+          "score": 0
+        },
+        "bluesky": {
+          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n44fpfibxg2f",
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "score": 0
+        },
+        "tumblr": {
+          "id": "835383060173324288",
+          "notes": 0,
+          "score": 0
+        }
+      },
+      "total_score": 0,
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
+    },
+    "_wp_daily": {
+      "theme": "_wp_daily",
+      "haiku": "",
+      "platforms": {
+        "wordpress": {
+          "id": "243",
+          "url": "https://clambakesanta.wordpress.com/2026/12/07/clam-bake-santa-2026-12-07/",
+          "views": 1,
+          "likes": 1,
+          "comments": 0,
+          "score": 1
+        }
+      },
+      "total_score": 1,
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
+    }
+  },
   "2026-12-06": {
     "NationalMinersDay": {
       "theme": "National Miners' Day",
@@ -26,7 +128,7 @@
         }
       },
       "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "NationalGazpachoDay": {
       "theme": "National Gazpacho Day",
@@ -54,7 +156,7 @@
         }
       },
       "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "HappyBirthdayJoyceKilmer": {
       "theme": "Birthday Joyce Kilmer",
@@ -82,7 +184,7 @@
         }
       },
       "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "_wp_daily": {
       "theme": "_wp_daily",
@@ -91,14 +193,14 @@
         "wordpress": {
           "id": "242",
           "url": "https://clambakesanta.wordpress.com/2026/12/06/clam-bake-santa-2026-12-06/",
-          "views": 0,
-          "likes": 0,
+          "views": 1,
+          "likes": 1,
           "comments": 0,
-          "score": 0
+          "score": 1
         }
       },
-      "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "total_score": 1,
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     }
   },
   "2026-12-05": {
@@ -128,7 +230,7 @@
         }
       },
       "total_score": 1,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "InternationalVolunteerDay": {
       "theme": "International Volunteer Day",
@@ -156,7 +258,7 @@
         }
       },
       "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "HappyBirthdayWaltDisney": {
       "theme": "Birthday Walt Disney",
@@ -184,7 +286,7 @@
         }
       },
       "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "HappyBirthdayChristinaRossetti": {
       "theme": "Birthday Christina Rossetti",
@@ -212,7 +314,7 @@
         }
       },
       "total_score": 0,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     },
     "_wp_daily": {
       "theme": "_wp_daily",
@@ -228,7 +330,7 @@
         }
       },
       "total_score": 1,
-      "last_checked": "2026-12-07T02:57:10.761318+00:00"
+      "last_checked": "2026-12-08T07:21:25.678648+00:00"
     }
   },
   "2026-12-04": {
@@ -563,136 +665,6 @@
       },
       "total_score": 2,
       "last_checked": "2026-12-05T03:14:27.077518+00:00"
-    }
-  },
-  "2026-11-30": {
-    "NationalMasonJarDay": {
-      "theme": "National Mason Jar Day",
-      "haiku": "Glass jars glow with light\nInside sweet berries dance soft\nAmber light drips soft\nHappy #NationalMasonJarDay from @ClamBakeSanta",
-      "platforms": {
-        "mastodon": {
-          "id": "117707666479115930",
-          "url": "https://mastodon.social/@ClamBakeSanta/117707666479115930",
-          "likes": 0,
-          "boosts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "bluesky": {
-          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqqyi42422",
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "tumblr": {
-          "id": "834747045778784256",
-          "notes": 0,
-          "score": 0
-        }
-      },
-      "total_score": 0,
-      "last_checked": "2026-12-03T21:16:00.785726+00:00"
-    },
-    "StayHomeBecauseYouAreWellDay": {
-      "theme": "Stay Home Because You Are Well Day",
-      "haiku": "Warm sun on porch soft\nSoft breeze hums through quiet trees\nCoffee steams, heart smiles\nHappy #StayHomeBecauseYouAreWellDay from @ClamBakeSanta",
-      "platforms": {
-        "mastodon": {
-          "id": "117707670439803948",
-          "url": "https://mastodon.social/@ClamBakeSanta/117707670439803948",
-          "likes": 0,
-          "boosts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "bluesky": {
-          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqsrvrxo2u",
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "tumblr": {
-          "id": "834747109262688256",
-          "notes": 0,
-          "score": 0
-        }
-      },
-      "total_score": 0,
-      "last_checked": "2026-12-03T21:16:00.785726+00:00"
-    },
-    "HappyBirthdayMarkTwain": {
-      "theme": "Birthday Mark Twain",
-      "haiku": "River laughs, ink flows\nPages turn like summer leaves\nJoyful quills sing bright\n#HappyBirthdayMarkTwain from @ClamBakeSanta",
-      "platforms": {
-        "mastodon": {
-          "id": "117707674394491797",
-          "url": "https://mastodon.social/@ClamBakeSanta/117707674394491797",
-          "likes": 0,
-          "boosts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "bluesky": {
-          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqulkcnf2i",
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "tumblr": {
-          "id": "834747172837785600",
-          "notes": 1,
-          "score": 1
-        }
-      },
-      "total_score": 1,
-      "last_checked": "2026-12-03T21:16:00.785726+00:00"
-    },
-    "HappyBirthdayWinstonChurchill": {
-      "theme": "Birthday Winston Churchill",
-      "haiku": "Red banners flutter\nSteam rises from tea pots bright\nCheers echo in halls\n#HappyBirthdayWinstonChurchill from @ClamBakeSanta",
-      "platforms": {
-        "mastodon": {
-          "id": "117707678371271197",
-          "url": "https://mastodon.social/@ClamBakeSanta/117707678371271197",
-          "likes": 0,
-          "boosts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "bluesky": {
-          "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqwfda5422",
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "score": 0
-        },
-        "tumblr": {
-          "id": "834747236275666944",
-          "notes": 1,
-          "score": 1
-        }
-      },
-      "total_score": 1,
-      "last_checked": "2026-12-03T21:16:00.785726+00:00"
-    },
-    "_wp_daily": {
-      "theme": "_wp_daily",
-      "haiku": "",
-      "platforms": {
-        "wordpress": {
-          "id": "237",
-          "url": "https://clambakesanta.wordpress.com/2026/11/30/clam-bake-santa-2026-11-30/",
-          "views": 1,
-          "likes": 1,
-          "comments": 0,
-          "score": 1
-        }
-      },
-      "total_score": 1,
-      "last_checked": "2026-12-03T21:16:00.785726+00:00"
     }
   }
 }
