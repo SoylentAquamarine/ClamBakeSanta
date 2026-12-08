@@ -1,4 +1,84 @@
 {
+  "2026-12-08": {
+    "NationalBrownieDay": {
+      "mastodon": {
+        "id": "117752750693586609",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752750693586609"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rgyoyd32y",
+        "cid": "bafyreigtups2bqsy4pcon2c36f2amrlf2looah45xaa5bjjbp6fqkgdv2i"
+      },
+      "tumblr": {
+        "id": "835468395352850432",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "780",
+        "channel": "@clambakesanta"
+      }
+    },
+    "PretendToBeATimeTravelerDay": {
+      "mastodon": {
+        "id": "117752754694516320",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752754694516320"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46ris6kb52o",
+        "cid": "bafyreiclbefethfw5ojzzteprmz3x7sgrrevryfj5vz5jiiixw2fchxgxa"
+      },
+      "tumblr": {
+        "id": "835468459420860416",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "781",
+        "channel": "@clambakesanta"
+      }
+    },
+    "HappyBirthdayEliWhitney": {
+      "mastodon": {
+        "id": "117752758788550103",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752758788550103"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rklnwmf2o",
+        "cid": "bafyreif7huwdvak7zgp42s32gfzzyzrfgonzuygv6zmj7chmq7nbgjbcb4"
+      },
+      "tumblr": {
+        "id": "835468523036934144",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "782",
+        "channel": "@clambakesanta"
+      }
+    },
+    "HappyBirthdayDiegoRivera": {
+      "mastodon": {
+        "id": "117752762780836792",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752762780836792"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rmf4x6l2x",
+        "cid": "bafyreig4csgb5i44umojcv6valn5tlbcqtpcjihw3wbruem3kmxt4njyey"
+      },
+      "tumblr": {
+        "id": "835468586550181888",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "783",
+        "channel": "@clambakesanta"
+      }
+    },
+    "_wp_daily": {
+      "wordpress": {
+        "id": "244",
+        "url": "https://clambakesanta.wordpress.com/2026/12/08/clam-bake-santa-2026-12-08/"
+      }
+    }
+  },
   "2026-12-07": {
     "NationalCottonCandyDay": {
       "mastodon": {
@@ -396,86 +476,6 @@
       "wordpress": {
         "id": "238",
         "url": "https://clambakesanta.wordpress.com/2026/12/02/clam-bake-santa-2026-12-02/"
-      }
-    }
-  },
-  "2026-11-30": {
-    "NationalMasonJarDay": {
-      "mastodon": {
-        "id": "117707666479115930",
-        "url": "https://mastodon.social/@ClamBakeSanta/117707666479115930"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqqyi42422",
-        "cid": "bafyreibgmh7naqwyo7twavrtkjshhzeainyn5fz544esbx2xwmtcage3vq"
-      },
-      "tumblr": {
-        "id": "834747045778784256",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "758",
-        "channel": "@clambakesanta"
-      }
-    },
-    "StayHomeBecauseYouAreWellDay": {
-      "mastodon": {
-        "id": "117707670439803948",
-        "url": "https://mastodon.social/@ClamBakeSanta/117707670439803948"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqsrvrxo2u",
-        "cid": "bafyreiesddyjwx6demryjg6ex7qb4ryyjdg3uuwopjup5d6uluuhkeekga"
-      },
-      "tumblr": {
-        "id": "834747109262688256",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "759",
-        "channel": "@clambakesanta"
-      }
-    },
-    "HappyBirthdayMarkTwain": {
-      "mastodon": {
-        "id": "117707674394491797",
-        "url": "https://mastodon.social/@ClamBakeSanta/117707674394491797"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqulkcnf2i",
-        "cid": "bafyreiafdo6frn7g5tawgakzri5paofmgqnh4tf54hysqv3liemyl6oylq"
-      },
-      "tumblr": {
-        "id": "834747172837785600",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "760",
-        "channel": "@clambakesanta"
-      }
-    },
-    "HappyBirthdayWinstonChurchill": {
-      "mastodon": {
-        "id": "117707678371271197",
-        "url": "https://mastodon.social/@ClamBakeSanta/117707678371271197"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3kqwfda5422",
-        "cid": "bafyreigpuenaapzvqc7jdobn4hbbrkdl7c7pxy4gt6hozaiiqwxsg2xbnm"
-      },
-      "tumblr": {
-        "id": "834747236275666944",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "761",
-        "channel": "@clambakesanta"
-      }
-    },
-    "_wp_daily": {
-      "wordpress": {
-        "id": "237",
-        "url": "https://clambakesanta.wordpress.com/2026/11/30/clam-bake-santa-2026-11-30/"
       }
     }
   }

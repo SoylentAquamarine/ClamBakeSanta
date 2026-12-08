@@ -1,0 +1,80 @@
+{
+  "NationalBrownieDay": {
+    "mastodon": {
+      "id": "117752750693586609",
+      "url": "https://mastodon.social/@ClamBakeSanta/117752750693586609"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rgyoyd32y",
+      "cid": "bafyreigtups2bqsy4pcon2c36f2amrlf2looah45xaa5bjjbp6fqkgdv2i"
+    },
+    "tumblr": {
+      "id": "835468395352850432",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "780",
+      "channel": "@clambakesanta"
+    }
+  },
+  "PretendToBeATimeTravelerDay": {
+    "mastodon": {
+      "id": "117752754694516320",
+      "url": "https://mastodon.social/@ClamBakeSanta/117752754694516320"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46ris6kb52o",
+      "cid": "bafyreiclbefethfw5ojzzteprmz3x7sgrrevryfj5vz5jiiixw2fchxgxa"
+    },
+    "tumblr": {
+      "id": "835468459420860416",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "781",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayEliWhitney": {
+    "mastodon": {
+      "id": "117752758788550103",
+      "url": "https://mastodon.social/@ClamBakeSanta/117752758788550103"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rklnwmf2o",
+      "cid": "bafyreif7huwdvak7zgp42s32gfzzyzrfgonzuygv6zmj7chmq7nbgjbcb4"
+    },
+    "tumblr": {
+      "id": "835468523036934144",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "782",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayDiegoRivera": {
+    "mastodon": {
+      "id": "117752762780836792",
+      "url": "https://mastodon.social/@ClamBakeSanta/117752762780836792"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rmf4x6l2x",
+      "cid": "bafyreig4csgb5i44umojcv6valn5tlbcqtpcjihw3wbruem3kmxt4njyey"
+    },
+    "tumblr": {
+      "id": "835468586550181888",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "783",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "244",
+      "url": "https://clambakesanta.wordpress.com/2026/12/08/clam-bake-santa-2026-12-08/"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "haikus": [
     {
-      "theme": "National Cotton Candy Day",
-      "haiku": "Fluffy clouds of pink\nTwist spins sweet delight, bright joy\nTaste sparkles on tongue\nHappy #NationalCottonCandyDay from @ClamBakeSanta",
-      "tag": "NationalCottonCandyDay",
+      "theme": "National Brownie Day",
+      "haiku": "Warm cocoa scent curls\nDark squares melt with fudgy joy\nCrumbs sparkle like stars\nHappy #NationalBrownieDay from @ClamBakeSanta",
+      "tag": "NationalBrownieDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Pearl Harbor Remembrance Day",
-      "haiku": "Silent waves recall\nEchoes drift over calm sea\nMorning light paints peace\nHappy #PearlHarborRemembranceDay from @ClamBakeSanta",
-      "tag": "PearlHarborRemembranceDay",
+      "theme": "Pretend to Be a Time Traveler Day",
+      "haiku": "Clock gears spin slow bright\nStarlight drifts soft past old halls\nFuture whispers warm\nHappy #PretendToBeATimeTravelerDay from @ClamBakeSanta",
+      "tag": "PretendToBeATimeTravelerDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Willa Cather",
-      "haiku": "Morning dew glistens\nPages turn, bright stories bloom\nJoyful hearts beat soft\n#HappyBirthdayWillaCather from @ClamBakeSanta",
-      "tag": "HappyBirthdayWillaCather",
+      "theme": "Birthday Eli Whitney",
+      "haiku": "Birth of a maker,\nEli's spark ignites the world,\nInnovation's flame.\n#HappyBirthdayEliWhitney from @ClamBakeSanta",
+      "tag": "HappyBirthdayEliWhitney",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Birthday Diego Rivera",
+      "haiku": "Warm sun bright on paint\nColors swirl soft like sunrise\nJoy drips from warm brush\n#HappyBirthdayDiegoRivera from @ClamBakeSanta",
+      "tag": "HappyBirthdayDiegoRivera",
       "syllable_counts": [
         5,
         7,
@@ -36,10 +47,11 @@
     }
   ],
   "themes": [
-    "National Cotton Candy Day",
-    "Pearl Harbor Remembrance Day",
-    "Birthday Willa Cather"
+    "National Brownie Day",
+    "Pretend to Be a Time Traveler Day",
+    "Birthday Eli Whitney",
+    "Birthday Diego Rivera"
   ],
-  "content": "Fluffy clouds of pink\nTwist spins sweet delight, bright joy\nTaste sparkles on tongue\nHappy #NationalCottonCandyDay from @ClamBakeSanta\n\nSilent waves recall\nEchoes drift over calm sea\nMorning light paints peace\nHappy #PearlHarborRemembranceDay from @ClamBakeSanta\n\nMorning dew glistens\nPages turn, bright stories bloom\nJoyful hearts beat soft\n#HappyBirthdayWillaCather from @ClamBakeSanta",
-  "saved_at": "2026-12-07T22:36:42.467714+00:00"
+  "content": "Warm cocoa scent curls\nDark squares melt with fudgy joy\nCrumbs sparkle like stars\nHappy #NationalBrownieDay from @ClamBakeSanta\n\nClock gears spin slow bright\nStarlight drifts soft past old halls\nFuture whispers warm\nHappy #PretendToBeATimeTravelerDay from @ClamBakeSanta\n\nBirth of a maker,\nEli's spark ignites the world,\nInnovation's flame.\n#HappyBirthdayEliWhitney from @ClamBakeSanta\n\nWarm sun bright on paint\nColors swirl soft like sunrise\nJoy drips from warm brush\n#HappyBirthdayDiegoRivera from @ClamBakeSanta",
+  "saved_at": "2026-12-08T21:13:03.781825+00:00"
 }

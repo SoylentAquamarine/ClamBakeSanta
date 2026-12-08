@@ -236,7 +236,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "runs": [
     {
@@ -3030,6 +3031,18 @@
         "Birthday Willa Cather"
       ],
       "content_preview": "Fluffy clouds of pink Twist spins sweet delight, bright joy Taste sparkles on tongue Happy #NationalCottonCandyDay from "
+    },
+    {
+      "date": "2026-12-08",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-08T21:25:25.409852+00:00",
+      "themes": [
+        "National Brownie Day",
+        "Pretend to Be a Time Traveler Day",
+        "Birthday Eli Whitney",
+        "Birthday Diego Rivera"
+      ],
+      "content_preview": "Warm cocoa scent curls Dark squares melt with fudgy joy Crumbs sparkle like stars Happy #NationalBrownieDay from @ClamBa"
     }
   ]
 }
