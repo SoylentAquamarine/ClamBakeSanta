@@ -1,0 +1,130 @@
+{
+  "NationalBrownieDay": {
+    "theme": "National Brownie Day",
+    "haiku": "Warm cocoa scent curls\nDark squares melt with fudgy joy\nCrumbs sparkle like stars\nHappy #NationalBrownieDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117752750693586609",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752750693586609",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rgyoyd32y",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835468395352850432",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-09T06:17:34.419129+00:00"
+  },
+  "PretendToBeATimeTravelerDay": {
+    "theme": "Pretend to Be a Time Traveler Day",
+    "haiku": "Clock gears spin slow bright\nStarlight drifts soft past old halls\nFuture whispers warm\nHappy #PretendToBeATimeTravelerDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117752754694516320",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752754694516320",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46ris6kb52o",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835468459420860416",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-09T06:17:34.419129+00:00"
+  },
+  "HappyBirthdayEliWhitney": {
+    "theme": "Birthday Eli Whitney",
+    "haiku": "Birth of a maker,\nEli's spark ignites the world,\nInnovation's flame.\n#HappyBirthdayEliWhitney from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117752758788550103",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752758788550103",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rklnwmf2o",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835468523036934144",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-09T06:17:34.419129+00:00"
+  },
+  "HappyBirthdayDiegoRivera": {
+    "theme": "Birthday Diego Rivera",
+    "haiku": "Warm sun bright on paint\nColors swirl soft like sunrise\nJoy drips from warm brush\n#HappyBirthdayDiegoRivera from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117752762780836792",
+        "url": "https://mastodon.social/@ClamBakeSanta/117752762780836792",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n46rmf4x6l2x",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835468586550181888",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-09T06:17:34.419129+00:00"
+  },
+  "_wp_daily": {
+    "theme": "_wp_daily",
+    "haiku": "",
+    "platforms": {
+      "wordpress": {
+        "id": "244",
+        "url": "https://clambakesanta.wordpress.com/2026/12/08/clam-bake-santa-2026-12-08/",
+        "views": 2,
+        "likes": 2,
+        "comments": 0,
+        "score": 2
+      }
+    },
+    "total_score": 2,
+    "last_checked": "2026-12-09T06:17:34.419129+00:00"
+  }
+}
