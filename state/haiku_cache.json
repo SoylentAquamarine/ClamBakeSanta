@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "haikus": [
     {
-      "theme": "National Brownie Day",
-      "haiku": "Warm cocoa scent curls\nDark squares melt with fudgy joy\nCrumbs sparkle like stars\nHappy #NationalBrownieDay from @ClamBakeSanta",
-      "tag": "NationalBrownieDay",
+      "theme": "National Pastry Day",
+      "haiku": "Warm dough rises bright\nCinnamon swirls fill the air\nJoyful crumbs kiss cheeks\nHappy #NationalPastryDay from @ClamBakeSanta",
+      "tag": "NationalPastryDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Pretend to Be a Time Traveler Day",
-      "haiku": "Clock gears spin slow bright\nStarlight drifts soft past old halls\nFuture whispers warm\nHappy #PretendToBeATimeTravelerDay from @ClamBakeSanta",
-      "tag": "PretendToBeATimeTravelerDay",
+      "theme": "National Llama Day",
+      "haiku": "Soft llama fleece glows\nSunlight bright dances on wool\nPaws tap gentle beats\nHappy #NationalLlamaDay from @ClamBakeSanta",
+      "tag": "NationalLlamaDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Eli Whitney",
-      "haiku": "Birth of a maker,\nEli's spark ignites the world,\nInnovation's flame.\n#HappyBirthdayEliWhitney from @ClamBakeSanta",
-      "tag": "HappyBirthdayEliWhitney",
+      "theme": "Birthday John Milton",
+      "haiku": "Soft candles glow bright\nJoy rings soft in winter air\nMilton smiles, warm sky\n#HappyBirthdayJohnMilton from @ClamBakeSanta",
+      "tag": "HappyBirthdayJohnMilton",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Diego Rivera",
-      "haiku": "Warm sun bright on paint\nColors swirl soft like sunrise\nJoy drips from warm brush\n#HappyBirthdayDiegoRivera from @ClamBakeSanta",
-      "tag": "HappyBirthdayDiegoRivera",
+      "theme": "Birthday Hermione Norris",
+      "haiku": "Birthday light soft glows\nCandles flicker like stars high\nJoy drips in warm air\n#HappyBirthdayHermioneNorris from @ClamBakeSanta",
+      "tag": "HappyBirthdayHermioneNorris",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "New Moon",
+      "haiku": "Night sky turns soft glow\nStars whisper new tales bright soft\nMoon rises warm hush\nHappy #NewMoon from @ClamBakeSanta",
+      "tag": "NewMoon",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +58,12 @@
     }
   ],
   "themes": [
-    "National Brownie Day",
-    "Pretend to Be a Time Traveler Day",
-    "Birthday Eli Whitney",
-    "Birthday Diego Rivera"
+    "National Pastry Day",
+    "National Llama Day",
+    "Birthday John Milton",
+    "Birthday Hermione Norris",
+    "New Moon"
   ],
-  "content": "Warm cocoa scent curls\nDark squares melt with fudgy joy\nCrumbs sparkle like stars\nHappy #NationalBrownieDay from @ClamBakeSanta\n\nClock gears spin slow bright\nStarlight drifts soft past old halls\nFuture whispers warm\nHappy #PretendToBeATimeTravelerDay from @ClamBakeSanta\n\nBirth of a maker,\nEli's spark ignites the world,\nInnovation's flame.\n#HappyBirthdayEliWhitney from @ClamBakeSanta\n\nWarm sun bright on paint\nColors swirl soft like sunrise\nJoy drips from warm brush\n#HappyBirthdayDiegoRivera from @ClamBakeSanta",
-  "saved_at": "2026-12-08T21:13:03.781825+00:00"
+  "content": "Warm dough rises bright\nCinnamon swirls fill the air\nJoyful crumbs kiss cheeks\nHappy #NationalPastryDay from @ClamBakeSanta\n\nSoft llama fleece glows\nSunlight bright dances on wool\nPaws tap gentle beats\nHappy #NationalLlamaDay from @ClamBakeSanta\n\nSoft candles glow bright\nJoy rings soft in winter air\nMilton smiles, warm sky\n#HappyBirthdayJohnMilton from @ClamBakeSanta\n\nBirthday light soft glows\nCandles flicker like stars high\nJoy drips in warm air\n#HappyBirthdayHermioneNorris from @ClamBakeSanta\n\nNight sky turns soft glow\nStars whisper new tales bright soft\nMoon rises warm hush\nHappy #NewMoon from @ClamBakeSanta",
+  "saved_at": "2026-12-09T23:56:42.047013+00:00"
 }

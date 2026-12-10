@@ -237,7 +237,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "runs": [
     {
@@ -3043,6 +3044,19 @@
         "Birthday Diego Rivera"
       ],
       "content_preview": "Warm cocoa scent curls Dark squares melt with fudgy joy Crumbs sparkle like stars Happy #NationalBrownieDay from @ClamBa"
+    },
+    {
+      "date": "2026-12-09",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-10T00:13:02.370721+00:00",
+      "themes": [
+        "National Pastry Day",
+        "National Llama Day",
+        "Birthday John Milton",
+        "Birthday Hermione Norris",
+        "New Moon"
+      ],
+      "content_preview": "Warm dough rises bright Cinnamon swirls fill the air Joyful crumbs kiss cheeks Happy #NationalPastryDay from @ClamBakeSa"
     }
   ]
 }
