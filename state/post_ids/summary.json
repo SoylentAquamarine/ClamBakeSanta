@@ -1,4 +1,66 @@
 {
+  "2026-12-10": {
+    "NationalLagerDay": {
+      "mastodon": {
+        "id": "117765299596965038",
+        "url": "https://mastodon.social/@ClamBakeSanta/117765299596965038"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edpovpkf26",
+        "cid": "bafyreidel4xsav6ad734abhmmngeckbiqeoqlh45dqv2sy6xwdrzbrt3lm"
+      },
+      "tumblr": {
+        "id": "835669048419336192",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "789",
+        "channel": "@clambakesanta"
+      }
+    },
+    "HumanRightsDay": {
+      "mastodon": {
+        "id": "117765303558020189",
+        "url": "https://mastodon.social/@ClamBakeSanta/117765303558020189"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edridhew2u",
+        "cid": "bafyreiemzcyuczzk35vbe2qqh3b4owadxct4uax5ytlro336n5ihxts25e"
+      },
+      "tumblr": {
+        "id": "835669112186404864",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "790",
+        "channel": "@clambakesanta"
+      }
+    },
+    "HappyBirthdayEmilyDickinson": {
+      "mastodon": {
+        "id": "117765307531664015",
+        "url": "https://mastodon.social/@ClamBakeSanta/117765307531664015"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edtbrucn2h",
+        "cid": "bafyreifk2pne4dax4xk2n3xm4zuyqrayzidnzhyf2udoo5e55xzmgjwmke"
+      },
+      "tumblr": {
+        "id": "835669175680761856",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "791",
+        "channel": "@clambakesanta"
+      }
+    },
+    "_wp_daily": {
+      "wordpress": {
+        "id": "246",
+        "url": "https://clambakesanta.wordpress.com/2026/12/10/clam-bake-santa-2026-12-10/"
+      }
+    }
+  },
   "2026-12-09": {
     "NationalPastryDay": {
       "mastodon": {
@@ -432,68 +494,6 @@
       "wordpress": {
         "id": "240",
         "url": "https://clambakesanta.wordpress.com/2026/12/04/clam-bake-santa-2026-12-04/"
-      }
-    }
-  },
-  "2026-12-03": {
-    "NationalGingerbreadDay": {
-      "mastodon": {
-        "id": "117722045921455119",
-        "url": "https://mastodon.social/@ClamBakeSanta/117722045921455119"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3r526qzxd2t",
-        "cid": "bafyreickrin3jxmdjv7fprlrs4p4ehirc5z4gceotqdivuvmfy76npngea"
-      },
-      "tumblr": {
-        "id": "834976989144301568",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "766",
-        "channel": "@clambakesanta"
-      }
-    },
-    "InternationalDayOfPersonsWithDisabilities": {
-      "mastodon": {
-        "id": "117722049880544065",
-        "url": "https://mastodon.social/@ClamBakeSanta/117722049880544065"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3r53yb5yl2o",
-        "cid": "bafyreify6fcnrpoc5s4nda4tscpeqceu2plqzx6brc4l5mgtjoeey4c27u"
-      },
-      "tumblr": {
-        "id": "834977052731080704",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "767",
-        "channel": "@clambakesanta"
-      }
-    },
-    "HappyBirthdayJosephConrad": {
-      "mastodon": {
-        "id": "117722053838980881",
-        "url": "https://mastodon.social/@ClamBakeSanta/117722053838980881"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n3r55rrbl52x",
-        "cid": "bafyreihh4lo4dffpbazfbrdlxzhxm75pqt32do7vr6mywqlaaettwz6dla"
-      },
-      "tumblr": {
-        "id": "834977116124823552",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "768",
-        "channel": "@clambakesanta"
-      }
-    },
-    "_wp_daily": {
-      "wordpress": {
-        "id": "239",
-        "url": "https://clambakesanta.wordpress.com/2026/12/03/clam-bake-santa-2026-12-03/"
       }
     }
   }

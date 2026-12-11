@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "haikus": [
     {
-      "theme": "National Pastry Day",
-      "haiku": "Warm dough rises bright\nCinnamon swirls fill the air\nJoyful crumbs kiss cheeks\nHappy #NationalPastryDay from @ClamBakeSanta",
-      "tag": "NationalPastryDay",
+      "theme": "National Lager Day",
+      "haiku": "Golden brew glows bright\nCrackling foam sings summer cheer\nFriends laugh, clink, sip joy\nHappy #NationalLagerDay from @ClamBakeSanta",
+      "tag": "NationalLagerDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Llama Day",
-      "haiku": "Soft llama fleece glows\nSunlight bright dances on wool\nPaws tap gentle beats\nHappy #NationalLlamaDay from @ClamBakeSanta",
-      "tag": "NationalLlamaDay",
+      "theme": "Human Rights Day",
+      "haiku": "Sunlight on new dawn\nChildren laugh, hands join softly\nHope blooms bright in heart\nHappy #HumanRightsDay from @ClamBakeSanta",
+      "tag": "HumanRightsDay",
       "syllable_counts": [
         5,
         7,
@@ -24,31 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday John Milton",
-      "haiku": "Soft candles glow bright\nJoy rings soft in winter air\nMilton smiles, warm sky\n#HappyBirthdayJohnMilton from @ClamBakeSanta",
-      "tag": "HappyBirthdayJohnMilton",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Birthday Hermione Norris",
-      "haiku": "Birthday light soft glows\nCandles flicker like stars high\nJoy drips in warm air\n#HappyBirthdayHermioneNorris from @ClamBakeSanta",
-      "tag": "HappyBirthdayHermioneNorris",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "New Moon",
-      "haiku": "Night sky turns soft glow\nStars whisper new tales bright soft\nMoon rises warm hush\nHappy #NewMoon from @ClamBakeSanta",
-      "tag": "NewMoon",
+      "theme": "Birthday Emily Dickinson",
+      "haiku": "Sunrise paints bright gold\nWaves whisper soft verse of joy\nLeaves glow like sweet cake\n#HappyBirthdayEmilyDickinson from @ClamBakeSanta",
+      "tag": "HappyBirthdayEmilyDickinson",
       "syllable_counts": [
         5,
         7,
@@ -58,12 +36,10 @@
     }
   ],
   "themes": [
-    "National Pastry Day",
-    "National Llama Day",
-    "Birthday John Milton",
-    "Birthday Hermione Norris",
-    "New Moon"
+    "National Lager Day",
+    "Human Rights Day",
+    "Birthday Emily Dickinson"
   ],
-  "content": "Warm dough rises bright\nCinnamon swirls fill the air\nJoyful crumbs kiss cheeks\nHappy #NationalPastryDay from @ClamBakeSanta\n\nSoft llama fleece glows\nSunlight bright dances on wool\nPaws tap gentle beats\nHappy #NationalLlamaDay from @ClamBakeSanta\n\nSoft candles glow bright\nJoy rings soft in winter air\nMilton smiles, warm sky\n#HappyBirthdayJohnMilton from @ClamBakeSanta\n\nBirthday light soft glows\nCandles flicker like stars high\nJoy drips in warm air\n#HappyBirthdayHermioneNorris from @ClamBakeSanta\n\nNight sky turns soft glow\nStars whisper new tales bright soft\nMoon rises warm hush\nHappy #NewMoon from @ClamBakeSanta",
-  "saved_at": "2026-12-09T23:56:42.047013+00:00"
+  "content": "Golden brew glows bright\nCrackling foam sings summer cheer\nFriends laugh, clink, sip joy\nHappy #NationalLagerDay from @ClamBakeSanta\n\nSunlight on new dawn\nChildren laugh, hands join softly\nHope blooms bright in heart\nHappy #HumanRightsDay from @ClamBakeSanta\n\nSunrise paints bright gold\nWaves whisper soft verse of joy\nLeaves glow like sweet cake\n#HappyBirthdayEmilyDickinson from @ClamBakeSanta",
+  "saved_at": "2026-12-11T02:24:24.605468+00:00"
 }

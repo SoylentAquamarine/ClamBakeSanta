@@ -238,7 +238,8 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "runs": [
     {
@@ -3057,6 +3058,17 @@
         "New Moon"
       ],
       "content_preview": "Warm dough rises bright Cinnamon swirls fill the air Joyful crumbs kiss cheeks Happy #NationalPastryDay from @ClamBakeSa"
+    },
+    {
+      "date": "2026-12-10",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-11T02:32:39.897201+00:00",
+      "themes": [
+        "National Lager Day",
+        "Human Rights Day",
+        "Birthday Emily Dickinson"
+      ],
+      "content_preview": "Golden brew glows bright Crackling foam sings summer cheer Friends laugh, clink, sip joy Happy #NationalLagerDay from @C"
     }
   ]
 }
