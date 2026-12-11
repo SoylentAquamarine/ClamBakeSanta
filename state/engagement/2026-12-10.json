@@ -1,0 +1,102 @@
+{
+  "NationalLagerDay": {
+    "theme": "National Lager Day",
+    "haiku": "Golden brew glows bright\nCrackling foam sings summer cheer\nFriends laugh, clink, sip joy\nHappy #NationalLagerDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117765299596965038",
+        "url": "https://mastodon.social/@ClamBakeSanta/117765299596965038",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edpovpkf26",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835669048419336192",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-11T11:16:32.787837+00:00"
+  },
+  "HumanRightsDay": {
+    "theme": "Human Rights Day",
+    "haiku": "Sunlight on new dawn\nChildren laugh, hands join softly\nHope blooms bright in heart\nHappy #HumanRightsDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117765303558020189",
+        "url": "https://mastodon.social/@ClamBakeSanta/117765303558020189",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edridhew2u",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835669112186404864",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-11T11:16:32.787837+00:00"
+  },
+  "HappyBirthdayEmilyDickinson": {
+    "theme": "Birthday Emily Dickinson",
+    "haiku": "Sunrise paints bright gold\nWaves whisper soft verse of joy\nLeaves glow like sweet cake\n#HappyBirthdayEmilyDickinson from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117765307531664015",
+        "url": "https://mastodon.social/@ClamBakeSanta/117765307531664015",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edtbrucn2h",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835669175680761856",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-11T11:16:32.787837+00:00"
+  },
+  "_wp_daily": {
+    "theme": "_wp_daily",
+    "haiku": "",
+    "platforms": {
+      "wordpress": {
+        "id": "246",
+        "url": "https://clambakesanta.wordpress.com/2026/12/10/clam-bake-santa-2026-12-10/",
+        "views": 1,
+        "likes": 1,
+        "comments": 0,
+        "score": 1
+      }
+    },
+    "total_score": 1,
+    "last_checked": "2026-12-11T11:16:32.787837+00:00"
+  }
+}
