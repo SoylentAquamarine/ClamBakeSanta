@@ -1,0 +1,130 @@
+{
+  "NationalNoodleRingDay": {
+    "theme": "National Noodle Ring Day",
+    "haiku": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117770929124016742",
+        "url": "https://mastodon.social/@ClamBakeSanta/117770929124016742",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4gtrjrjnv2z",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835759248809000960",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-12T11:38:37.489336+00:00"
+  },
+  "AppDay": {
+    "theme": "App Day",
+    "haiku": "New apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117770933112293794",
+        "url": "https://mastodon.social/@ClamBakeSanta/117770933112293794",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4gttdfezk2f",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835759312408313856",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-12T11:38:37.489336+00:00"
+  },
+  "HappyBirthdayHectorBerlioz": {
+    "theme": "Birthday Hector Berlioz",
+    "haiku": "Soft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117770937065474178",
+        "url": "https://mastodon.social/@ClamBakeSanta/117770937065474178",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4gtv4yogb2t",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835759375894413312",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-12T11:38:37.489336+00:00"
+  },
+  "HappyBirthdayCarloPonti": {
+    "theme": "Birthday Carlo Ponti",
+    "haiku": "Soft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117770941026761058",
+        "url": "https://mastodon.social/@ClamBakeSanta/117770941026761058",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4gtwwm4lp2u",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835759439409709056",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-12T11:38:37.489336+00:00"
+  },
+  "_wp_daily": {
+    "theme": "_wp_daily",
+    "haiku": "",
+    "platforms": {
+      "wordpress": {
+        "id": "247",
+        "url": "https://clambakesanta.wordpress.com/2026/12/11/clam-bake-santa-2026-12-11/",
+        "views": 2,
+        "likes": 2,
+        "comments": 0,
+        "score": 2
+      }
+    },
+    "total_score": 2,
+    "last_checked": "2026-12-12T11:38:37.489336+00:00"
+  }
+}
