@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "theme": "National Cookie Day",
-    "haiku": "Sugar crumbs dance soft\nWarm dough hugs the air sweet kiss\nCookies glow like stars\nHappy #NationalCookieDay from @ClamBakeSanta",
-    "tag": "NationalCookieDay",
-    "logged_at": "2026-12-04T18:05:40.813343+00:00"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "National Sock Day",
-    "haiku": "Soft socks warm cold toes (5)\nBright stripes dance in winter light (7)\nWool hugs each small foot (5)\nHappy #NationalSockDay from @ClamBakeSanta",
-    "tag": "NationalSockDay",
-    "logged_at": "2026-12-04T18:05:40.813343+00:00"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "Birthday Wassily Kandinsky",
-    "haiku": "Red shapes dance on wall\nBright lines cut through blue sky vast\nColor blooms with joy\n#HappyBirthdayWassilyKandinsky from @ClamBakeSanta",
-    "tag": "HappyBirthdayWassilyKandinsky",
-    "logged_at": "2026-12-04T18:05:40.813343+00:00"
-  },
-  {
     "date": "2026-12-05",
     "theme": "National Comfort Food Day",
     "haiku": "Melted cheese drips slow\nSteam curls like soft clouds in warm\nSpoon dips into bliss\nHappy #NationalComfortFoodDay from @ClamBakeSanta",
@@ -173,5 +152,33 @@
     "haiku": "Sunrise paints bright gold\nWaves whisper soft verse of joy\nLeaves glow like sweet cake\n#HappyBirthdayEmilyDickinson from @ClamBakeSanta",
     "tag": "HappyBirthdayEmilyDickinson",
     "logged_at": "2026-12-11T02:24:24.605941+00:00"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "National Noodle Ring Day",
+    "haiku": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta",
+    "tag": "NationalNoodleRingDay",
+    "logged_at": "2026-12-12T02:16:04.493412+00:00"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "App Day",
+    "haiku": "New apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta",
+    "tag": "AppDay",
+    "logged_at": "2026-12-12T02:16:04.493412+00:00"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Birthday Hector Berlioz",
+    "haiku": "Soft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta",
+    "tag": "HappyBirthdayHectorBerlioz",
+    "logged_at": "2026-12-12T02:16:04.493412+00:00"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Birthday Carlo Ponti",
+    "haiku": "Soft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
+    "tag": "HappyBirthdayCarloPonti",
+    "logged_at": "2026-12-12T02:16:04.493412+00:00"
   }
 ]

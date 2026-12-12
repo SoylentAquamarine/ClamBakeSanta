@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "haikus": [
     {
-      "theme": "National Lager Day",
-      "haiku": "Golden brew glows bright\nCrackling foam sings summer cheer\nFriends laugh, clink, sip joy\nHappy #NationalLagerDay from @ClamBakeSanta",
-      "tag": "NationalLagerDay",
+      "theme": "National Noodle Ring Day",
+      "haiku": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta",
+      "tag": "NationalNoodleRingDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Human Rights Day",
-      "haiku": "Sunlight on new dawn\nChildren laugh, hands join softly\nHope blooms bright in heart\nHappy #HumanRightsDay from @ClamBakeSanta",
-      "tag": "HumanRightsDay",
+      "theme": "App Day",
+      "haiku": "New apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta",
+      "tag": "AppDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Emily Dickinson",
-      "haiku": "Sunrise paints bright gold\nWaves whisper soft verse of joy\nLeaves glow like sweet cake\n#HappyBirthdayEmilyDickinson from @ClamBakeSanta",
-      "tag": "HappyBirthdayEmilyDickinson",
+      "theme": "Birthday Hector Berlioz",
+      "haiku": "Soft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta",
+      "tag": "HappyBirthdayHectorBerlioz",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Birthday Carlo Ponti",
+      "haiku": "Soft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
+      "tag": "HappyBirthdayCarloPonti",
       "syllable_counts": [
         5,
         7,
@@ -36,10 +47,11 @@
     }
   ],
   "themes": [
-    "National Lager Day",
-    "Human Rights Day",
-    "Birthday Emily Dickinson"
+    "National Noodle Ring Day",
+    "App Day",
+    "Birthday Hector Berlioz",
+    "Birthday Carlo Ponti"
   ],
-  "content": "Golden brew glows bright\nCrackling foam sings summer cheer\nFriends laugh, clink, sip joy\nHappy #NationalLagerDay from @ClamBakeSanta\n\nSunlight on new dawn\nChildren laugh, hands join softly\nHope blooms bright in heart\nHappy #HumanRightsDay from @ClamBakeSanta\n\nSunrise paints bright gold\nWaves whisper soft verse of joy\nLeaves glow like sweet cake\n#HappyBirthdayEmilyDickinson from @ClamBakeSanta",
-  "saved_at": "2026-12-11T02:24:24.605468+00:00"
+  "content": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta\n\nNew apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta\n\nSoft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta\n\nSoft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
+  "saved_at": "2026-12-12T02:16:04.492908+00:00"
 }
