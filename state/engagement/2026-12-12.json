@@ -1,0 +1,130 @@
+{
+  "NationalCocoaDay": {
+    "theme": "National Cocoa Day",
+    "haiku": "Steaming mug of bliss\nVelvet foam curls like soft clouds\nTaste cocoa warms heart\nHappy #NationalCocoaDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117776286001712561",
+        "url": "https://mastodon.social/@ClamBakeSanta/117776286001712561",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4j7vml25i2f",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835844960663339008",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-13T09:22:34.131063+00:00"
+  },
+  "NationalViolinDay": {
+    "theme": "National Violin Day",
+    "haiku": "Strings hum, bright glow near\nWood whispers, notes dance in air\nJoy ripples, hearts sing\nHappy #NationalViolinDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117776289965168387",
+        "url": "https://mastodon.social/@ClamBakeSanta/117776289965168387",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4j7xg2lqf2x",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835845024069632000",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-13T09:22:34.131063+00:00"
+  },
+  "HappyBirthdayFrankSinatra": {
+    "theme": "Birthday Frank Sinatra",
+    "haiku": "Golden jazz notes rise\nSoft sax sings in moonlit haze\nCheers rise velvet night\n#HappyBirthdayFrankSinatra from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117776293975241450",
+        "url": "https://mastodon.social/@ClamBakeSanta/117776293975241450",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4j7z7k47o2z",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835845087434047488",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-13T09:22:34.131063+00:00"
+  },
+  "HappyBirthdayEdvardMunch": {
+    "theme": "Birthday Edvard Munch",
+    "haiku": "Red sky paints warm glow\nBrush strokes sing in night softly\nStars hum with paint soft\n#HappyBirthdayEdvardMunch from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117776298019044696",
+        "url": "https://mastodon.social/@ClamBakeSanta/117776298019044696",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4ja2zbpek2a",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "835845150777524224",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-13T09:22:34.131063+00:00"
+  },
+  "_wp_daily": {
+    "theme": "_wp_daily",
+    "haiku": "",
+    "platforms": {
+      "wordpress": {
+        "id": "248",
+        "url": "https://clambakesanta.wordpress.com/2026/12/12/clam-bake-santa-2026-12-12/",
+        "views": 2,
+        "likes": 2,
+        "comments": 0,
+        "score": 2
+      }
+    },
+    "total_score": 2,
+    "last_checked": "2026-12-13T09:22:34.131063+00:00"
+  }
+}
