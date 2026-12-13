@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "theme": "National Comfort Food Day",
-    "haiku": "Melted cheese drips slow\nSteam curls like soft clouds in warm\nSpoon dips into bliss\nHappy #NationalComfortFoodDay from @ClamBakeSanta",
-    "tag": "NationalComfortFoodDay",
-    "logged_at": "2026-12-05T17:49:30.581091+00:00"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "International Volunteer Day",
-    "haiku": "Hands join in bright hope\nSunlit smiles spread like soft wind\nKind hearts lift the earth\nHappy #InternationalVolunteerDay from @ClamBakeSanta",
-    "tag": "InternationalVolunteerDay",
-    "logged_at": "2026-12-05T17:49:30.581091+00:00"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "Birthday Walt Disney",
-    "haiku": "Bright lights dance in sky\nBright stars twirl like magic flame\nJoy hums through the night\n#HappyBirthdayWaltDisney from @ClamBakeSanta",
-    "tag": "HappyBirthdayWaltDisney",
-    "logged_at": "2026-12-05T17:49:30.581091+00:00"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "Birthday Christina Rossetti",
-    "haiku": "Soft cake scent rises\nCandles flicker, warm bright smiles\nJoy drips like honey\n#HappyBirthdayChristinaRossetti from @ClamBakeSanta",
-    "tag": "HappyBirthdayChristinaRossetti",
-    "logged_at": "2026-12-05T17:49:30.581091+00:00"
-  },
-  {
     "date": "2026-12-06",
     "theme": "National Miners' Day",
     "haiku": "Shining lamps glow bright\nSteel hearts beat in deep stone halls\nHope sparks in each torch\nHappy #NationalMinersDay from @ClamBakeSanta",
@@ -180,5 +152,33 @@
     "haiku": "Soft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
     "tag": "HappyBirthdayCarloPonti",
     "logged_at": "2026-12-12T02:16:04.493412+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "National Cocoa Day",
+    "haiku": "Steaming mug of bliss\nVelvet foam curls like soft clouds\nTaste cocoa warms heart\nHappy #NationalCocoaDay from @ClamBakeSanta",
+    "tag": "NationalCocoaDay",
+    "logged_at": "2026-12-13T00:58:24.091327+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "National Violin Day",
+    "haiku": "Strings hum, bright glow near\nWood whispers, notes dance in air\nJoy ripples, hearts sing\nHappy #NationalViolinDay from @ClamBakeSanta",
+    "tag": "NationalViolinDay",
+    "logged_at": "2026-12-13T00:58:24.091327+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Birthday Frank Sinatra",
+    "haiku": "Golden jazz notes rise\nSoft sax sings in moonlit haze\nCheers rise velvet night\n#HappyBirthdayFrankSinatra from @ClamBakeSanta",
+    "tag": "HappyBirthdayFrankSinatra",
+    "logged_at": "2026-12-13T00:58:24.091327+00:00"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Birthday Edvard Munch",
+    "haiku": "Red sky paints warm glow\nBrush strokes sing in night softly\nStars hum with paint soft\n#HappyBirthdayEdvardMunch from @ClamBakeSanta",
+    "tag": "HappyBirthdayEdvardMunch",
+    "logged_at": "2026-12-13T00:58:24.091327+00:00"
   }
 ]

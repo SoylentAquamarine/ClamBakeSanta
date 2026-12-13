@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "haikus": [
     {
-      "theme": "National Noodle Ring Day",
-      "haiku": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta",
-      "tag": "NationalNoodleRingDay",
+      "theme": "National Cocoa Day",
+      "haiku": "Steaming mug of bliss\nVelvet foam curls like soft clouds\nTaste cocoa warms heart\nHappy #NationalCocoaDay from @ClamBakeSanta",
+      "tag": "NationalCocoaDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "App Day",
-      "haiku": "New apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta",
-      "tag": "AppDay",
+      "theme": "National Violin Day",
+      "haiku": "Strings hum, bright glow near\nWood whispers, notes dance in air\nJoy ripples, hearts sing\nHappy #NationalViolinDay from @ClamBakeSanta",
+      "tag": "NationalViolinDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Hector Berlioz",
-      "haiku": "Soft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta",
-      "tag": "HappyBirthdayHectorBerlioz",
+      "theme": "Birthday Frank Sinatra",
+      "haiku": "Golden jazz notes rise\nSoft sax sings in moonlit haze\nCheers rise velvet night\n#HappyBirthdayFrankSinatra from @ClamBakeSanta",
+      "tag": "HappyBirthdayFrankSinatra",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Carlo Ponti",
-      "haiku": "Soft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
-      "tag": "HappyBirthdayCarloPonti",
+      "theme": "Birthday Edvard Munch",
+      "haiku": "Red sky paints warm glow\nBrush strokes sing in night softly\nStars hum with paint soft\n#HappyBirthdayEdvardMunch from @ClamBakeSanta",
+      "tag": "HappyBirthdayEdvardMunch",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Noodle Ring Day",
-    "App Day",
-    "Birthday Hector Berlioz",
-    "Birthday Carlo Ponti"
+    "National Cocoa Day",
+    "National Violin Day",
+    "Birthday Frank Sinatra",
+    "Birthday Edvard Munch"
   ],
-  "content": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta\n\nNew apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta\n\nSoft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta\n\nSoft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
-  "saved_at": "2026-12-12T02:16:04.492908+00:00"
+  "content": "Steaming mug of bliss\nVelvet foam curls like soft clouds\nTaste cocoa warms heart\nHappy #NationalCocoaDay from @ClamBakeSanta\n\nStrings hum, bright glow near\nWood whispers, notes dance in air\nJoy ripples, hearts sing\nHappy #NationalViolinDay from @ClamBakeSanta\n\nGolden jazz notes rise\nSoft sax sings in moonlit haze\nCheers rise velvet night\n#HappyBirthdayFrankSinatra from @ClamBakeSanta\n\nRed sky paints warm glow\nBrush strokes sing in night softly\nStars hum with paint soft\n#HappyBirthdayEdvardMunch from @ClamBakeSanta",
+  "saved_at": "2026-12-13T00:58:24.090947+00:00"
 }

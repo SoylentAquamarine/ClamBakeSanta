@@ -1,0 +1,70 @@
+[
+  {
+    "timestamp": "2026-12-13T01:10:45.321496+00:00",
+    "date": "2026-12-12",
+    "themes_found": [
+      "National Cocoa Day",
+      "National Violin Day",
+      "Birthday Frank Sinatra",
+      "Birthday Edvard Munch"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Cocoa Day",
+        "tag": "NationalCocoaDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "National Violin Day",
+        "tag": "NationalViolinDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Frank Sinatra",
+        "tag": "HappyBirthdayFrankSinatra",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Edvard Munch",
+        "tag": "HappyBirthdayEdvardMunch",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [
+      [
+        "telegram",
+        "429 Client Error: Too Many Requests for url: https://api.telegram.org/bot8671938306:AAGl9vqy7G25JrnOtyqbefeJNXT41nf--Ek/sendMessage"
+      ]
+    ],
+    "skipped": false
+  }
+]
