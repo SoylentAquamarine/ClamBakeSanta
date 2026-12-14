@@ -241,7 +241,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "runs": [
     {
@@ -3095,6 +3096,18 @@
         "Birthday Edvard Munch"
       ],
       "content_preview": "Steaming mug of bliss Velvet foam curls like soft clouds Taste cocoa warms heart Happy #NationalCocoaDay from @ClamBakeS"
+    },
+    {
+      "date": "2026-12-13",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-14T00:50:45.658241+00:00",
+      "themes": [
+        "National Ice Cream Day",
+        "National Popcorn String Day",
+        "Birthday Heinrich Heine",
+        "Birthday Dick Van Dyke"
+      ],
+      "content_preview": "Sweet spoon drips delight Bubbles of cold cream swirl bright Chill kiss on hot lips Happy #NationalIceCreamDay from @Cla"
     }
   ]
 }

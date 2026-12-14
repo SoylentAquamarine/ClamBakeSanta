@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "theme": "National Miners' Day",
-    "haiku": "Shining lamps glow bright\nSteel hearts beat in deep stone halls\nHope sparks in each torch\nHappy #NationalMinersDay from @ClamBakeSanta",
-    "tag": "NationalMinersDay",
-    "logged_at": "2026-12-06T17:42:41.426079+00:00"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "National Gazpacho Day",
-    "haiku": "Cool tomato splash\nBreeze of cucumber, mint, sun\nLemon zest sings sweet\nHappy #NationalGazpachoDay from @ClamBakeSanta",
-    "tag": "NationalGazpachoDay",
-    "logged_at": "2026-12-06T17:42:41.426079+00:00"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "Birthday Joyce Kilmer",
-    "haiku": "Soft snowflakes kiss dawn\nWarm breath of pine trees soft hums\nJoy blooms quiet glow\n#HappyBirthdayJoyceKilmer from @ClamBakeSanta",
-    "tag": "HappyBirthdayJoyceKilmer",
-    "logged_at": "2026-12-06T17:42:41.426079+00:00"
-  },
-  {
     "date": "2026-12-07",
     "theme": "National Cotton Candy Day",
     "haiku": "Fluffy clouds of pink\nTwist spins sweet delight, bright joy\nTaste sparkles on tongue\nHappy #NationalCottonCandyDay from @ClamBakeSanta",
@@ -180,5 +159,33 @@
     "haiku": "Red sky paints warm glow\nBrush strokes sing in night softly\nStars hum with paint soft\n#HappyBirthdayEdvardMunch from @ClamBakeSanta",
     "tag": "HappyBirthdayEdvardMunch",
     "logged_at": "2026-12-13T00:58:24.091327+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "National Ice Cream Day",
+    "haiku": "Sweet spoon drips delight\nBubbles of cold cream swirl bright\nChill kiss on hot lips\nHappy #NationalIceCreamDay from @ClamBakeSanta",
+    "tag": "NationalIceCreamDay",
+    "logged_at": "2026-12-14T00:38:29.315015+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "National Popcorn String Day",
+    "haiku": "Crunchy kernels dance\nSalted breeze swirls in bright bowl\nPopcorn strings glow warm\nHappy #NationalPopcornStringDay from @ClamBakeSanta",
+    "tag": "NationalPopcornStringDay",
+    "logged_at": "2026-12-14T00:38:29.315015+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "Birthday Heinrich Heine",
+    "haiku": "Morning light on page\nInk blooms like fresh sunrise bright\nVerses dance in warmth\n#HappyBirthdayHeinrichHeine from @ClamBakeSanta",
+    "tag": "HappyBirthdayHeinrichHeine",
+    "logged_at": "2026-12-14T00:38:29.315015+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "Birthday Dick Van Dyke",
+    "haiku": "Bright candles flicker\nSoftly laughter rings through night\nJoyous cheer fills air\n#HappyBirthdayDickVanDyke from @ClamBakeSanta",
+    "tag": "HappyBirthdayDickVanDyke",
+    "logged_at": "2026-12-14T00:38:29.315015+00:00"
   }
 ]
