@@ -242,7 +242,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
   ],
   "runs": [
     {
@@ -3108,6 +3109,18 @@
         "Birthday Dick Van Dyke"
       ],
       "content_preview": "Sweet spoon drips delight Bubbles of cold cream swirl bright Chill kiss on hot lips Happy #NationalIceCreamDay from @Cla"
+    },
+    {
+      "date": "2026-12-15",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-15T06:29:19.936429+00:00",
+      "themes": [
+        "National Cupcake Day",
+        "Cat Herders Day",
+        "Birthday Gustave Eiffel",
+        "Birthday Edna O'Brien"
+      ],
+      "content_preview": "Sprinkles dust the air Soft creamy clouds swirl in glass Sugar smiles on tongues Happy #NationalCupcakeDay from @ClamBak"
     }
   ]
 }
