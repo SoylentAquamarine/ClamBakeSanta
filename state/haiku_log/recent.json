@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "theme": "National Pastry Day",
-    "haiku": "Warm dough rises bright\nCinnamon swirls fill the air\nJoyful crumbs kiss cheeks\nHappy #NationalPastryDay from @ClamBakeSanta",
-    "tag": "NationalPastryDay",
-    "logged_at": "2026-12-09T23:56:42.047508+00:00"
-  },
-  {
-    "date": "2026-12-09",
-    "theme": "National Llama Day",
-    "haiku": "Soft llama fleece glows\nSunlight bright dances on wool\nPaws tap gentle beats\nHappy #NationalLlamaDay from @ClamBakeSanta",
-    "tag": "NationalLlamaDay",
-    "logged_at": "2026-12-09T23:56:42.047508+00:00"
-  },
-  {
-    "date": "2026-12-09",
-    "theme": "Birthday John Milton",
-    "haiku": "Soft candles glow bright\nJoy rings soft in winter air\nMilton smiles, warm sky\n#HappyBirthdayJohnMilton from @ClamBakeSanta",
-    "tag": "HappyBirthdayJohnMilton",
-    "logged_at": "2026-12-09T23:56:42.047508+00:00"
-  },
-  {
-    "date": "2026-12-09",
-    "theme": "Birthday Hermione Norris",
-    "haiku": "Birthday light soft glows\nCandles flicker like stars high\nJoy drips in warm air\n#HappyBirthdayHermioneNorris from @ClamBakeSanta",
-    "tag": "HappyBirthdayHermioneNorris",
-    "logged_at": "2026-12-09T23:56:42.047508+00:00"
-  },
-  {
-    "date": "2026-12-09",
-    "theme": "New Moon",
-    "haiku": "Night sky turns soft glow\nStars whisper new tales bright soft\nMoon rises warm hush\nHappy #NewMoon from @ClamBakeSanta",
-    "tag": "NewMoon",
-    "logged_at": "2026-12-09T23:56:42.047508+00:00"
-  },
-  {
     "date": "2026-12-10",
     "theme": "National Lager Day",
     "haiku": "Golden brew glows bright\nCrackling foam sings summer cheer\nFriends laugh, clink, sip joy\nHappy #NationalLagerDay from @ClamBakeSanta",
@@ -166,5 +131,33 @@
     "haiku": "Soft mist hugs the hill\nLemon breeze sings through pine soft\nStars wink with joy bright\n#HappyBirthdayEdnaOBrien from @ClamBakeSanta",
     "tag": "HappyBirthdayEdnaOBrien",
     "logged_at": "2026-12-15T06:17:05.141141+00:00"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "National Chocolate Covered Anything Day",
+    "haiku": "Choco drips on treats\nGolden glaze gleams soft like sun\nTaste sparks joy inside\nHappy #NationalChocolateCoveredAnythingDay from @ClamBakeSanta",
+    "tag": "NationalChocolateCoveredAnythingDay",
+    "logged_at": "2026-12-16T19:20:40.613904+00:00"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "National Ugly Sweater Day",
+    "haiku": "Glitter yarn twirls bright\nCozy coats hum winter cheer\nMerry threads spark joy\nHappy #NationalUglySweaterDay from @ClamBakeSanta",
+    "tag": "NationalUglySweaterDay",
+    "logged_at": "2026-12-16T19:20:40.613904+00:00"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "Birthday Ludwig van Beethoven",
+    "haiku": "Midnight bells ring soft\nMusic swells, hearts lift high bright\nStars echo his tune\n#HappyBirthdayLudwigvanBeethoven from @ClamBakeSanta",
+    "tag": "HappyBirthdayLudwigvanBeethoven",
+    "logged_at": "2026-12-16T19:20:40.613904+00:00"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "Birthday Jane Austen",
+    "haiku": "Gentle tea steam curls\nPages turn like soft snowflakes\nReaders sigh with joy\n#HappyBirthdayJaneAusten from @ClamBakeSanta",
+    "tag": "HappyBirthdayJaneAusten",
+    "logged_at": "2026-12-16T19:20:40.613904+00:00"
   }
 ]

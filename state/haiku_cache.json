@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "haikus": [
     {
-      "theme": "National Chocolate Covered Anything Day",
-      "haiku": "Choco drips on treats\nGolden glaze gleams soft like sun\nTaste sparks joy inside\nHappy #NationalChocolateCoveredAnythingDay from @ClamBakeSanta",
-      "tag": "NationalChocolateCoveredAnythingDay",
+      "theme": "National Maple Syrup Day",
+      "haiku": "Maple leaves whisper\nSyrup drips like sunrise soft\nTaste of winter sun\nHappy #NationalMapleSyrupDay from @ClamBakeSanta",
+      "tag": "NationalMapleSyrupDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Ugly Sweater Day",
-      "haiku": "Glitter yarn twirls bright\nCozy coats hum winter cheer\nMerry threads spark joy\nHappy #NationalUglySweaterDay from @ClamBakeSanta",
-      "tag": "NationalUglySweaterDay",
+      "theme": "Birthday Arthur C. Clarke",
+      "haiku": "Stars whisper soft night\nRobots hum in quiet glow\nAge sings like warm light\n#HappyBirthdayArthurCClarke from @ClamBakeSanta",
+      "tag": "HappyBirthdayArthurCClarke",
       "syllable_counts": [
         5,
         7,
@@ -24,20 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Ludwig van Beethoven",
-      "haiku": "Midnight bells ring soft\nMusic swells, hearts lift high bright\nStars echo his tune\n#HappyBirthdayLudwigvanBeethoven from @ClamBakeSanta",
-      "tag": "HappyBirthdayLudwigvanBeethoven",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Birthday Jane Austen",
-      "haiku": "Gentle tea steam curls\nPages turn like soft snowflakes\nReaders sigh with joy\n#HappyBirthdayJaneAusten from @ClamBakeSanta",
-      "tag": "HappyBirthdayJaneAusten",
+      "theme": "First Quarter Moon",
+      "haiku": "Midnight sky turns pale\nCrickets sing, soft silver glow\nStars wink in soft hush\nHappy #FirstQuarterMoon from @ClamBakeSanta",
+      "tag": "FirstQuarterMoon",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +36,11 @@
     }
   ],
   "themes": [
-    "National Chocolate Covered Anything Day",
-    "National Ugly Sweater Day",
-    "Birthday Ludwig van Beethoven",
-    "Birthday Jane Austen"
+    "National Maple Syrup Day",
+    "Wright Brothers Day",
+    "Birthday Arthur C. Clarke",
+    "First Quarter Moon"
   ],
-  "content": "Choco drips on treats\nGolden glaze gleams soft like sun\nTaste sparks joy inside\nHappy #NationalChocolateCoveredAnythingDay from @ClamBakeSanta\n\nGlitter yarn twirls bright\nCozy coats hum winter cheer\nMerry threads spark joy\nHappy #NationalUglySweaterDay from @ClamBakeSanta\n\nMidnight bells ring soft\nMusic swells, hearts lift high bright\nStars echo his tune\n#HappyBirthdayLudwigvanBeethoven from @ClamBakeSanta\n\nGentle tea steam curls\nPages turn like soft snowflakes\nReaders sigh with joy\n#HappyBirthdayJaneAusten from @ClamBakeSanta",
-  "saved_at": "2026-12-16T19:20:40.613490+00:00"
+  "content": "Maple leaves whisper\nSyrup drips like sunrise soft\nTaste of winter sun\nHappy #NationalMapleSyrupDay from @ClamBakeSanta\n\nStars whisper soft night\nRobots hum in quiet glow\nAge sings like warm light\n#HappyBirthdayArthurCClarke from @ClamBakeSanta\n\nMidnight sky turns pale\nCrickets sing, soft silver glow\nStars wink in soft hush\nHappy #FirstQuarterMoon from @ClamBakeSanta",
+  "saved_at": "2026-12-17T16:00:07.936249+00:00"
 }

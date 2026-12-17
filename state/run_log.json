@@ -244,7 +244,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "runs": [
     {
@@ -3134,6 +3135,18 @@
         "Birthday Jane Austen"
       ],
       "content_preview": "Choco drips on treats Golden glaze gleams soft like sun Taste sparks joy inside Happy #NationalChocolateCoveredAnythingD"
+    },
+    {
+      "date": "2026-12-17",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-17T16:08:23.787304+00:00",
+      "themes": [
+        "National Maple Syrup Day",
+        "Wright Brothers Day",
+        "Birthday Arthur C. Clarke",
+        "First Quarter Moon"
+      ],
+      "content_preview": "Maple leaves whisper Syrup drips like sunrise soft Taste of winter sun Happy #NationalMapleSyrupDay from @ClamBakeSanta "
     }
   ]
 }

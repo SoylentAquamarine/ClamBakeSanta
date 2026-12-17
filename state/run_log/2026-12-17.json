@@ -1,16 +1,17 @@
 [
   {
-    "timestamp": "2026-11-16T19:31:36.042896+00:00",
-    "date": "2026-11-16",
+    "timestamp": "2026-12-17T16:08:23.789079+00:00",
+    "date": "2026-12-17",
     "themes_found": [
-      "National Fast Food Day",
-      "International Day for Tolerance",
-      "Birthday W.C. Handy"
+      "National Maple Syrup Day",
+      "Wright Brothers Day",
+      "Birthday Arthur C. Clarke",
+      "First Quarter Moon"
     ],
     "haikus_posted": [
       {
-        "theme": "National Fast Food Day",
-        "tag": "NationalFastFoodDay",
+        "theme": "National Maple Syrup Day",
+        "tag": "NationalMapleSyrupDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -19,8 +20,8 @@
         ]
       },
       {
-        "theme": "International Day for Tolerance",
-        "tag": "InternationalDayForTolerance",
+        "theme": "Birthday Arthur C. Clarke",
+        "tag": "HappyBirthdayArthurCClarke",
         "valid_syllables": true,
         "counts": [
           5,
@@ -29,8 +30,8 @@
         ]
       },
       {
-        "theme": "Birthday W.C. Handy",
-        "tag": "HappyBirthdayWCHandy",
+        "theme": "First Quarter Moon",
+        "tag": "FirstQuarterMoon",
         "valid_syllables": true,
         "counts": [
           5,
@@ -39,7 +40,13 @@
         ]
       }
     ],
-    "writers_block": [],
+    "writers_block": [
+      {
+        "theme": "Wright Brothers Day",
+        "tag": "WrightBrothersDay",
+        "attempts": 14
+      }
+    ],
     "adapters_ok": [
       "mastodon",
       "bluesky",
