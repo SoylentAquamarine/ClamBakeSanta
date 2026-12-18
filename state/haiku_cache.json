@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "haikus": [
     {
-      "theme": "National Maple Syrup Day",
-      "haiku": "Maple leaves whisper\nSyrup drips like sunrise soft\nTaste of winter sun\nHappy #NationalMapleSyrupDay from @ClamBakeSanta",
-      "tag": "NationalMapleSyrupDay",
+      "theme": "National Roast Suckling Pig Day",
+      "haiku": "Crisp skin glows at dusk\nRed flame kisses tender fat\nFlavor sings in heat\nHappy #NationalRoastSucklingPigDay from @ClamBakeSanta",
+      "tag": "NationalRoastSucklingPigDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Arthur C. Clarke",
-      "haiku": "Stars whisper soft night\nRobots hum in quiet glow\nAge sings like warm light\n#HappyBirthdayArthurCClarke from @ClamBakeSanta",
-      "tag": "HappyBirthdayArthurCClarke",
+      "theme": "Answer the Telephone Like Buddy the Elf Day",
+      "haiku": "Ring rings soft bright bells\nBright answer call with elf grin\nJoyful tone, spark joy\nHappy #AnswerTheTelephoneLikeBuddyTheElfDay from @ClamBakeSanta",
+      "tag": "AnswerTheTelephoneLikeBuddyTheElfDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "First Quarter Moon",
-      "haiku": "Midnight sky turns pale\nCrickets sing, soft silver glow\nStars wink in soft hush\nHappy #FirstQuarterMoon from @ClamBakeSanta",
-      "tag": "FirstQuarterMoon",
+      "theme": "Birthday Ty Cobb",
+      "haiku": "Bright sun on soft field\nBright Red shoes hit ground, cheers rise\nLaughter sparkles bright\n#HappyBirthdayTyCobb",
+      "tag": "HappyBirthdayTyCobb",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Birthday Paul Klee",
+      "haiku": "Colors splash and wide\nPainted light soft hums like wind\nJoy drips in hues bright\n#HappyBirthdayPaulKlee from @ClamBakeSanta",
+      "tag": "HappyBirthdayPaulKlee",
       "syllable_counts": [
         5,
         7,
@@ -36,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Maple Syrup Day",
-    "Wright Brothers Day",
-    "Birthday Arthur C. Clarke",
-    "First Quarter Moon"
+    "National Roast Suckling Pig Day",
+    "Answer the Telephone Like Buddy the Elf Day",
+    "Birthday Ty Cobb",
+    "Birthday Paul Klee"
   ],
-  "content": "Maple leaves whisper\nSyrup drips like sunrise soft\nTaste of winter sun\nHappy #NationalMapleSyrupDay from @ClamBakeSanta\n\nStars whisper soft night\nRobots hum in quiet glow\nAge sings like warm light\n#HappyBirthdayArthurCClarke from @ClamBakeSanta\n\nMidnight sky turns pale\nCrickets sing, soft silver glow\nStars wink in soft hush\nHappy #FirstQuarterMoon from @ClamBakeSanta",
-  "saved_at": "2026-12-17T16:00:07.936249+00:00"
+  "content": "Crisp skin glows at dusk\nRed flame kisses tender fat\nFlavor sings in heat\nHappy #NationalRoastSucklingPigDay from @ClamBakeSanta\n\nRing rings soft bright bells\nBright answer call with elf grin\nJoyful tone, spark joy\nHappy #AnswerTheTelephoneLikeBuddyTheElfDay from @ClamBakeSanta\n\nBright sun on soft field\nBright Red shoes hit ground, cheers rise\nLaughter sparkles bright\n#HappyBirthdayTyCobb\n\nColors splash and wide\nPainted light soft hums like wind\nJoy drips in hues bright\n#HappyBirthdayPaulKlee from @ClamBakeSanta",
+  "saved_at": "2026-12-18T15:39:06.000589+00:00"
 }

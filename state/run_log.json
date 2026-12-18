@@ -245,7 +245,8 @@
     "2026-12-13",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "runs": [
     {
@@ -3147,6 +3148,18 @@
         "First Quarter Moon"
       ],
       "content_preview": "Maple leaves whisper Syrup drips like sunrise soft Taste of winter sun Happy #NationalMapleSyrupDay from @ClamBakeSanta "
+    },
+    {
+      "date": "2026-12-18",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-18T15:48:18.604872+00:00",
+      "themes": [
+        "National Roast Suckling Pig Day",
+        "Answer the Telephone Like Buddy the Elf Day",
+        "Birthday Ty Cobb",
+        "Birthday Paul Klee"
+      ],
+      "content_preview": "Crisp skin glows at dusk Red flame kisses tender fat Flavor sings in heat Happy #NationalRoastSucklingPigDay from @ClamB"
     }
   ]
 }

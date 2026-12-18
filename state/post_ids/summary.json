@@ -1,4 +1,68 @@
 {
+  "2026-12-18": {
+    "NationalRoastSucklingPigDay": {
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4xdbjb42x2o",
+        "cid": "bafyreieagz7v3nw4k4w657u2agg7ufdufcpd2w5bzz6pt722m4tx7qjyjm"
+      },
+      "tumblr": {
+        "id": "836353159607828480",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "814",
+        "channel": "@clambakesanta"
+      }
+    },
+    "AnswerTheTelephoneLikeBuddyTheElfDay": {
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4xddcn3yz25",
+        "cid": "bafyreieppl6rv3r4bvdh2vpkxvnwqkc6tst4tu7ykiqdlhfdw6iqpiebhi"
+      },
+      "tumblr": {
+        "id": "836353223144177664",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "815",
+        "channel": "@clambakesanta"
+      }
+    },
+    "HappyBirthdayTyCobb": {
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4xdf4b6pn2x",
+        "cid": "bafyreibmjigiexzwn5w23l22ysrfrdhfygxcdaqhikrgdurdegwah6frj4"
+      },
+      "tumblr": {
+        "id": "836353286693076992",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "816",
+        "channel": "@clambakesanta"
+      }
+    },
+    "HappyBirthdayPaulKlee": {
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4xdgvmpwv2e",
+        "cid": "bafyreighdq5cv6bn5skc3kqlqs7mvijcwk6emsvhon5ar6jbpfytjvietm"
+      },
+      "tumblr": {
+        "id": "836353349967298560",
+        "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "817",
+        "channel": "@clambakesanta"
+      }
+    },
+    "_wp_daily": {
+      "wordpress": {
+        "id": "253",
+        "url": "https://clambakesanta.wordpress.com/2026/12/18/clam-bake-santa-2026-12-18/"
+      }
+    }
+  },
   "2026-12-17": {
     "NationalMapleSyrupDay": {
       "mastodon": {
@@ -454,68 +518,6 @@
       "wordpress": {
         "id": "247",
         "url": "https://clambakesanta.wordpress.com/2026/12/11/clam-bake-santa-2026-12-11/"
-      }
-    }
-  },
-  "2026-12-10": {
-    "NationalLagerDay": {
-      "mastodon": {
-        "id": "117765299596965038",
-        "url": "https://mastodon.social/@ClamBakeSanta/117765299596965038"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edpovpkf26",
-        "cid": "bafyreidel4xsav6ad734abhmmngeckbiqeoqlh45dqv2sy6xwdrzbrt3lm"
-      },
-      "tumblr": {
-        "id": "835669048419336192",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "789",
-        "channel": "@clambakesanta"
-      }
-    },
-    "HumanRightsDay": {
-      "mastodon": {
-        "id": "117765303558020189",
-        "url": "https://mastodon.social/@ClamBakeSanta/117765303558020189"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edridhew2u",
-        "cid": "bafyreiemzcyuczzk35vbe2qqh3b4owadxct4uax5ytlro336n5ihxts25e"
-      },
-      "tumblr": {
-        "id": "835669112186404864",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "790",
-        "channel": "@clambakesanta"
-      }
-    },
-    "HappyBirthdayEmilyDickinson": {
-      "mastodon": {
-        "id": "117765307531664015",
-        "url": "https://mastodon.social/@ClamBakeSanta/117765307531664015"
-      },
-      "bluesky": {
-        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n4edtbrucn2h",
-        "cid": "bafyreifk2pne4dax4xk2n3xm4zuyqrayzidnzhyf2udoo5e55xzmgjwmke"
-      },
-      "tumblr": {
-        "id": "835669175680761856",
-        "blog_name": "clambakesanta"
-      },
-      "telegram": {
-        "id": "791",
-        "channel": "@clambakesanta"
-      }
-    },
-    "_wp_daily": {
-      "wordpress": {
-        "id": "246",
-        "url": "https://clambakesanta.wordpress.com/2026/12/10/clam-bake-santa-2026-12-10/"
       }
     }
   }
