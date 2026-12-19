@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "theme": "National Noodle Ring Day",
-    "haiku": "Noodles twirl like flame\nSteam curls, sweet scent rises bright\nTaste buds sing in joy\nHappy #NationalNoodleRingDay from @ClamBakeSanta",
-    "tag": "NationalNoodleRingDay",
-    "logged_at": "2026-12-12T02:16:04.493412+00:00"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "App Day",
-    "haiku": "New apps bloom on screens\nBright taps ring like tiny bells\nFresh ideas shine\nHappy #AppDay from @ClamBakeSanta",
-    "tag": "AppDay",
-    "logged_at": "2026-12-12T02:16:04.493412+00:00"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "Birthday Hector Berlioz",
-    "haiku": "Soft sunrise paints gold\nMelody drifts like warm breeze\nNotes bloom in bright hall\n#HappyBirthdayHectorBerlioz from @ClamBakeSanta",
-    "tag": "HappyBirthdayHectorBerlioz",
-    "logged_at": "2026-12-12T02:16:04.493412+00:00"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "Birthday Carlo Ponti",
-    "haiku": "Soft snow sparkles bright\nwarm Carlo smiles, candles glow\nJoyful laughter rings\n#HappyBirthdayCarloPonti from @ClamBakeSanta",
-    "tag": "HappyBirthdayCarloPonti",
-    "logged_at": "2026-12-12T02:16:04.493412+00:00"
-  },
-  {
     "date": "2026-12-12",
     "theme": "National Cocoa Day",
     "haiku": "Steaming mug of bliss\nVelvet foam curls like soft clouds\nTaste cocoa warms heart\nHappy #NationalCocoaDay from @ClamBakeSanta",
@@ -159,5 +131,33 @@
     "haiku": "Midnight sky turns pale\nCrickets sing, soft silver glow\nStars wink in soft hush\nHappy #FirstQuarterMoon from @ClamBakeSanta",
     "tag": "FirstQuarterMoon",
     "logged_at": "2026-12-17T16:00:07.936478+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "National Roast Suckling Pig Day",
+    "haiku": "Crisp skin glows at dusk\nRed flame kisses tender fat\nFlavor sings in heat\nHappy #NationalRoastSucklingPigDay from @ClamBakeSanta",
+    "tag": "NationalRoastSucklingPigDay",
+    "logged_at": "2026-12-18T15:39:06.000937+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Answer the Telephone Like Buddy the Elf Day",
+    "haiku": "Ring rings soft bright bells\nBright answer call with elf grin\nJoyful tone, spark joy\nHappy #AnswerTheTelephoneLikeBuddyTheElfDay from @ClamBakeSanta",
+    "tag": "AnswerTheTelephoneLikeBuddyTheElfDay",
+    "logged_at": "2026-12-18T15:39:06.000937+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Birthday Ty Cobb",
+    "haiku": "Bright sun on soft field\nBright Red shoes hit ground, cheers rise\nLaughter sparkles bright\n#HappyBirthdayTyCobb",
+    "tag": "HappyBirthdayTyCobb",
+    "logged_at": "2026-12-18T15:39:06.000937+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Birthday Paul Klee",
+    "haiku": "Colors splash and wide\nPainted light soft hums like wind\nJoy drips in hues bright\n#HappyBirthdayPaulKlee from @ClamBakeSanta",
+    "tag": "HappyBirthdayPaulKlee",
+    "logged_at": "2026-12-18T15:39:06.000937+00:00"
   }
 ]
