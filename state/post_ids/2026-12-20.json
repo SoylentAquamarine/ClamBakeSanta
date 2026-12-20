@@ -1,0 +1,62 @@
+{
+  "NationalSangriaDay": {
+    "mastodon": {
+      "id": "117819256709141729",
+      "url": "https://mastodon.social/@ClamBakeSanta/117819256709141729"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n54cikgdbl2x",
+      "cid": "bafyreibwryqelzpzv3af5i4jcimaoypc5z6m2pxplonq7wsmvnljr6jnfm"
+    },
+    "tumblr": {
+      "id": "836532361943515136",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "820",
+      "channel": "@clambakesanta"
+    }
+  },
+  "GamesDay": {
+    "mastodon": {
+      "id": "117819260667930533",
+      "url": "https://mastodon.social/@ClamBakeSanta/117819260667930533"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n54ckdvcws2x",
+      "cid": "bafyreicnsvxzxogsgro3kxl2zfcududtemygn6hhsv5vnt7fsqqjqh5nei"
+    },
+    "tumblr": {
+      "id": "836532425264889856",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "821",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayHarveyFirestone": {
+    "mastodon": {
+      "id": "117819264673443383",
+      "url": "https://mastodon.social/@ClamBakeSanta/117819264673443383"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n54cm5aoha23",
+      "cid": "bafyreieav7h2jwjidwd5dfs57fipjjbhmb4gshnjxsx6y3myuwteduoo5e"
+    },
+    "tumblr": {
+      "id": "836532488682799104",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "822",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "255",
+      "url": "https://clambakesanta.wordpress.com/2026/12/20/clam-bake-santa-2026-12-20/"
+    }
+  }
+}

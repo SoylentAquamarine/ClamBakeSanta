@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "theme": "National Cocoa Day",
-    "haiku": "Steaming mug of bliss\nVelvet foam curls like soft clouds\nTaste cocoa warms heart\nHappy #NationalCocoaDay from @ClamBakeSanta",
-    "tag": "NationalCocoaDay",
-    "logged_at": "2026-12-13T00:58:24.091327+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "National Violin Day",
-    "haiku": "Strings hum, bright glow near\nWood whispers, notes dance in air\nJoy ripples, hearts sing\nHappy #NationalViolinDay from @ClamBakeSanta",
-    "tag": "NationalViolinDay",
-    "logged_at": "2026-12-13T00:58:24.091327+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Birthday Frank Sinatra",
-    "haiku": "Golden jazz notes rise\nSoft sax sings in moonlit haze\nCheers rise velvet night\n#HappyBirthdayFrankSinatra from @ClamBakeSanta",
-    "tag": "HappyBirthdayFrankSinatra",
-    "logged_at": "2026-12-13T00:58:24.091327+00:00"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Birthday Edvard Munch",
-    "haiku": "Red sky paints warm glow\nBrush strokes sing in night softly\nStars hum with paint soft\n#HappyBirthdayEdvardMunch from @ClamBakeSanta",
-    "tag": "HappyBirthdayEdvardMunch",
-    "logged_at": "2026-12-13T00:58:24.091327+00:00"
-  },
-  {
     "date": "2026-12-13",
     "theme": "National Ice Cream Day",
     "haiku": "Sweet spoon drips delight\nBubbles of cold cream swirl bright\nChill kiss on hot lips\nHappy #NationalIceCreamDay from @ClamBakeSanta",
@@ -159,5 +131,26 @@
     "haiku": "Colors splash and wide\nPainted light soft hums like wind\nJoy drips in hues bright\n#HappyBirthdayPaulKlee from @ClamBakeSanta",
     "tag": "HappyBirthdayPaulKlee",
     "logged_at": "2026-12-18T15:39:06.000937+00:00"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "National Hard Candy Day",
+    "haiku": "Candy rain falls bright\nSparks of sugar swirl around\nTaste of summer glint\nHappy #NationalHardCandyDay from @ClamBakeSanta",
+    "tag": "NationalHardCandyDay",
+    "logged_at": "2026-12-19T14:54:08.510058+00:00"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "National Oatmeal Muffin Day",
+    "haiku": "Morning oats sigh soft\nSteam curls like warm clouds on hearth\nSpoons clap with sweet heat\nHappy #NationalOatmealMuffinDay from @",
+    "tag": "NationalOatmealMuffinDay",
+    "logged_at": "2026-12-19T14:54:08.510058+00:00"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "Birthday Edith Piaf",
+    "haiku": "Soft night lights shine bright\nMelody drifts like soft mist\nSongbird sings with joy\n#HappyBirthdayEdithPiaf from @ClamBakeSanta",
+    "tag": "HappyBirthdayEdithPiaf",
+    "logged_at": "2026-12-19T14:54:08.510058+00:00"
   }
 ]

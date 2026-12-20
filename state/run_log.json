@@ -247,7 +247,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "runs": [
     {
@@ -3172,6 +3173,17 @@
         "Birthday Edith Piaf"
       ],
       "content_preview": "Candy rain falls bright Sparks of sugar swirl around Taste of summer glint Happy #NationalHardCandyDay from @ClamBakeSan"
+    },
+    {
+      "date": "2026-12-20",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-20T15:14:38.055343+00:00",
+      "themes": [
+        "National Sangria Day",
+        "Games Day",
+        "Birthday Harvey Firestone"
+      ],
+      "content_preview": "Sunlit glass pours joy Red grapes swirl with bright orange Sparks of citrus rise Happy #NationalSangriaDay from @ClamBak"
     }
   ]
 }

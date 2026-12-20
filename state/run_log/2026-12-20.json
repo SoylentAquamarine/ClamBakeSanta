@@ -1,0 +1,55 @@
+[
+  {
+    "timestamp": "2026-12-20T15:14:38.057599+00:00",
+    "date": "2026-12-20",
+    "themes_found": [
+      "National Sangria Day",
+      "Games Day",
+      "Birthday Harvey Firestone"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Sangria Day",
+        "tag": "NationalSangriaDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Games Day",
+        "tag": "GamesDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Harvey Firestone",
+        "tag": "HappyBirthdayHarveyFirestone",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]
