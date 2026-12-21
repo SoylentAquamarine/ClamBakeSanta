@@ -1,0 +1,62 @@
+{
+  "WinterSolstice": {
+    "mastodon": {
+      "id": "117825822093227294",
+      "url": "https://mastodon.social/@ClamBakeSanta/117825822093227294"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n577u2zgq52q",
+      "cid": "bafyreid2hbq57g5uqscbpnso7yguboikrioowzazd66oqz37sbq2j45tve"
+    },
+    "tumblr": {
+      "id": "836637540022878208",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "826",
+      "channel": "@clambakesanta"
+    }
+  },
+  "NationalCrosswordPuzzleDay": {
+    "mastodon": {
+      "id": "117825813753621969",
+      "url": "https://mastodon.social/@ClamBakeSanta/117825813753621969"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n577qhtnd32e",
+      "cid": "bafyreicb5pwhlz5dau52g3fr6lcqydob673p2crwlhuven3rlbbqxkrq4i"
+    },
+    "tumblr": {
+      "id": "836637413262704640",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "824",
+      "channel": "@clambakesanta"
+    }
+  },
+  "HappyBirthdayBenjaminDisraeli": {
+    "mastodon": {
+      "id": "117825817867545377",
+      "url": "https://mastodon.social/@ClamBakeSanta/117825817867545377"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n577sbfug32n",
+      "cid": "bafyreiaclhlth3jht35k43a3eh5lmvnvchz5ml4luvyjaw3kii76okg6re"
+    },
+    "tumblr": {
+      "id": "836637476637507584",
+      "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "825",
+      "channel": "@clambakesanta"
+    }
+  },
+  "_wp_daily": {
+    "wordpress": {
+      "id": "256",
+      "url": "https://clambakesanta.wordpress.com/2026/12/21/clam-bake-santa-2026-12-21/"
+    }
+  }
+}

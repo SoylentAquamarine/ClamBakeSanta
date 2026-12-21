@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "theme": "National Ice Cream Day",
-    "haiku": "Sweet spoon drips delight\nBubbles of cold cream swirl bright\nChill kiss on hot lips\nHappy #NationalIceCreamDay from @ClamBakeSanta",
-    "tag": "NationalIceCreamDay",
-    "logged_at": "2026-12-14T00:38:29.315015+00:00"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "National Popcorn String Day",
-    "haiku": "Crunchy kernels dance\nSalted breeze swirls in bright bowl\nPopcorn strings glow warm\nHappy #NationalPopcornStringDay from @ClamBakeSanta",
-    "tag": "NationalPopcornStringDay",
-    "logged_at": "2026-12-14T00:38:29.315015+00:00"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "Birthday Heinrich Heine",
-    "haiku": "Morning light on page\nInk blooms like fresh sunrise bright\nVerses dance in warmth\n#HappyBirthdayHeinrichHeine from @ClamBakeSanta",
-    "tag": "HappyBirthdayHeinrichHeine",
-    "logged_at": "2026-12-14T00:38:29.315015+00:00"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "Birthday Dick Van Dyke",
-    "haiku": "Bright candles flicker\nSoftly laughter rings through night\nJoyous cheer fills air\n#HappyBirthdayDickVanDyke from @ClamBakeSanta",
-    "tag": "HappyBirthdayDickVanDyke",
-    "logged_at": "2026-12-14T00:38:29.315015+00:00"
-  },
-  {
     "date": "2026-12-15",
     "theme": "National Cupcake Day",
     "haiku": "Sprinkles dust the air\nSoft creamy clouds swirl in glass\nSugar smiles on tongues\nHappy #NationalCupcakeDay from @ClamBakeSanta",
@@ -152,5 +124,26 @@
     "haiku": "Soft night lights shine bright\nMelody drifts like soft mist\nSongbird sings with joy\n#HappyBirthdayEdithPiaf from @ClamBakeSanta",
     "tag": "HappyBirthdayEdithPiaf",
     "logged_at": "2026-12-19T14:54:08.510058+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "National Sangria Day",
+    "haiku": "Sunlit glass pours joy\nRed grapes swirl with bright orange\nSparks of citrus rise\nHappy #NationalSangriaDay from @ClamBakeSanta",
+    "tag": "NationalSangriaDay",
+    "logged_at": "2026-12-20T15:06:25.208068+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "Games Day",
+    "haiku": "Joyful cheers rise high\nButtons click, laughter spreads bright\nGames glow in warm hearts\nHappy #GamesDay from @ClamBakeSanta",
+    "tag": "GamesDay",
+    "logged_at": "2026-12-20T15:06:25.208068+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "Birthday Harvey Firestone",
+    "haiku": "Bright sun crowns the day\nGolden light spills like honey\nJoyful cheers rise high\n#HappyBirthdayHarveyFirestone from @ClamBakeSanta",
+    "tag": "HappyBirthdayHarveyFirestone",
+    "logged_at": "2026-12-20T15:06:25.208068+00:00"
   }
 ]

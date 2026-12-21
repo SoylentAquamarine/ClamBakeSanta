@@ -248,7 +248,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "runs": [
     {
@@ -3184,6 +3185,19 @@
         "Birthday Harvey Firestone"
       ],
       "content_preview": "Sunlit glass pours joy Red grapes swirl with bright orange Sparks of citrus rise Happy #NationalSangriaDay from @ClamBak"
+    },
+    {
+      "date": "2026-12-21",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-21T19:05:23.821453+00:00",
+      "themes": [
+        "Winter Solstice",
+        "National Crossword Puzzle Day",
+        "Birthday Benjamin Disraeli",
+        "Birthday Frank Zappa",
+        "Winter Solstice"
+      ],
+      "content_preview": "Snowflakes kiss the night Moon glows over quiet hill Warm glow in heart's glow Happy #WinterSolstice from @ClamBakeSanta"
     }
   ]
 }
