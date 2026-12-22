@@ -249,7 +249,8 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "runs": [
     {
@@ -3198,6 +3199,19 @@
         "Winter Solstice"
       ],
       "content_preview": "Snowflakes kiss the night Moon glows over quiet hill Warm glow in heart's glow Happy #WinterSolstice from @ClamBakeSanta"
+    },
+    {
+      "date": "2026-12-22",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-22T16:48:00.148932+00:00",
+      "themes": [
+        "National Date Nut Bread Day",
+        "Humbug Day",
+        "Birthday Giacomo Puccini",
+        "Ursid Meteor Shower",
+        "Welcome to Capricorn Season"
+      ],
+      "content_preview": "Golden dough rises Warm scent curls soft through kitchen Crumbs dance like bright stars  Merry snowflakes fall Warm coco"
     }
   ]
 }

@@ -1,0 +1,77 @@
+[
+  {
+    "timestamp": "2026-12-22T16:48:00.151358+00:00",
+    "date": "2026-12-22",
+    "themes_found": [
+      "National Date Nut Bread Day",
+      "Humbug Day",
+      "Birthday Giacomo Puccini",
+      "Ursid Meteor Shower",
+      "Welcome to Capricorn Season"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Date Nut Bread Day",
+        "tag": "NationalDateNutBreadDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Humbug Day",
+        "tag": "HumbugDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Giacomo Puccini",
+        "tag": "HappyBirthdayGiacomoPuccini",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Ursid Meteor Shower",
+        "tag": "UrsidMeteorShower",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Welcome to Capricorn Season",
+        "tag": "WelcomeToCapricornSeason",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]

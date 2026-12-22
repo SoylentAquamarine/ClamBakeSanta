@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "haikus": [
     {
-      "theme": "Winter Solstice",
-      "haiku": "Snowflakes kiss the night\nMoon glows over quiet hill\nWarm glow in heart's glow\nHappy #WinterSolstice from @ClamBakeSanta",
-      "tag": "WinterSolstice",
+      "theme": "National Date Nut Bread Day",
+      "haiku": "Golden dough rises\nWarm scent curls soft through kitchen\nCrumbs dance like bright stars",
+      "tag": "NationalDateNutBreadDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Crossword Puzzle Day",
-      "haiku": "Paper clues unfold\nInk whispers soft in neat rows\nMind sparks like sunrise\nHappy #NationalCrosswordPuzzleDay from @ClamBakeSanta",
-      "tag": "NationalCrosswordPuzzleDay",
+      "theme": "Humbug Day",
+      "haiku": "Merry snowflakes fall\nWarm cocoa drips soft sweetly\nLights twirl bright like joy\nHappy #HumbugDay from @ClamBakeSanta",
+      "tag": "HumbugDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Benjamin Disraeli",
-      "haiku": "Golden candles glow\nBells echo soft in bright hall\nJoy rings through the air\n#HappyBirthdayBenjaminDisraeli from @ClamBakeSanta",
-      "tag": "HappyBirthdayBenjaminDisraeli",
+      "theme": "Birthday Giacomo Puccini",
+      "haiku": "Sunlit notes rise high\nMelody drifts on warm breeze\nJoy sings in bright halls\n#HappyBirthdayGiacomoPuccini from @ClamBakeSanta",
+      "tag": "HappyBirthdayGiacomoPuccini",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Winter Solstice",
-      "haiku": "Snowflakes kiss the pine\nCrimson glow in quiet night\nWarm heat breathes through stone\nHappy #WinterSolstice from @ClamBakeSanta",
-      "tag": "WinterSolstice",
+      "theme": "Ursid Meteor Shower",
+      "haiku": "Crimson stars ignite\nNight sky blushes silver sparks\nSoft glow blankets earth\nHappy #UrsidMeteorShower from @ClamBakeSanta",
+      "tag": "UrsidMeteorShower",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Welcome to Capricorn Season",
+      "haiku": "Cozy dusk falls slow\nLeaves hum a warm tune in silk\nStars glow in calm night\nHappy #WelcomeToCapricornSeason from @ClamBakeSanta",
+      "tag": "WelcomeToCapricornSeason",
       "syllable_counts": [
         5,
         7,
@@ -47,12 +58,12 @@
     }
   ],
   "themes": [
-    "Winter Solstice",
-    "National Crossword Puzzle Day",
-    "Birthday Benjamin Disraeli",
-    "Birthday Frank Zappa",
-    "Winter Solstice"
+    "National Date Nut Bread Day",
+    "Humbug Day",
+    "Birthday Giacomo Puccini",
+    "Ursid Meteor Shower",
+    "Welcome to Capricorn Season"
   ],
-  "content": "Snowflakes kiss the night\nMoon glows over quiet hill\nWarm glow in heart's glow\nHappy #WinterSolstice from @ClamBakeSanta\n\nPaper clues unfold\nInk whispers soft in neat rows\nMind sparks like sunrise\nHappy #NationalCrosswordPuzzleDay from @ClamBakeSanta\n\nGolden candles glow\nBells echo soft in bright hall\nJoy rings through the air\n#HappyBirthdayBenjaminDisraeli from @ClamBakeSanta\n\nSnowflakes kiss the pine\nCrimson glow in quiet night\nWarm heat breathes through stone\nHappy #WinterSolstice from @ClamBakeSanta",
-  "saved_at": "2026-12-21T18:52:54.414299+00:00"
+  "content": "Golden dough rises\nWarm scent curls soft through kitchen\nCrumbs dance like bright stars\n\nMerry snowflakes fall\nWarm cocoa drips soft sweetly\nLights twirl bright like joy\nHappy #HumbugDay from @ClamBakeSanta\n\nSunlit notes rise high\nMelody drifts on warm breeze\nJoy sings in bright halls\n#HappyBirthdayGiacomoPuccini from @ClamBakeSanta\n\nCrimson stars ignite\nNight sky blushes silver sparks\nSoft glow blankets earth\nHappy #UrsidMeteorShower from @ClamBakeSanta\n\nCozy dusk falls slow\nLeaves hum a warm tune in silk\nStars glow in calm night\nHappy #WelcomeToCapricornSeason from @ClamBakeSanta",
+  "saved_at": "2026-12-22T16:31:41.715359+00:00"
 }
