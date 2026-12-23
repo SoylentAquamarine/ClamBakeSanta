@@ -250,7 +250,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "runs": [
     {
@@ -3212,6 +3213,17 @@
         "Welcome to Capricorn Season"
       ],
       "content_preview": "Golden dough rises Warm scent curls soft through kitchen Crumbs dance like bright stars  Merry snowflakes fall Warm coco"
+    },
+    {
+      "date": "2026-12-23",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-23T16:30:44.202840+00:00",
+      "themes": [
+        "National Pfeffernusse Day",
+        "National Roots Day",
+        "Birthday Chet Baker"
+      ],
+      "content_preview": "Spiced crumbs rise bright warm Cinnamon scent curls in air Taste of joy drifts near Happy #NationalPfeffernusseDay from "
     }
   ]
 }

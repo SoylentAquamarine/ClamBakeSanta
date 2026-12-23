@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "haikus": [
     {
-      "theme": "National Date Nut Bread Day",
-      "haiku": "Golden dough rises\nWarm scent curls soft through kitchen\nCrumbs dance like bright stars",
-      "tag": "NationalDateNutBreadDay",
+      "theme": "National Pfeffernusse Day",
+      "haiku": "Spiced crumbs rise bright warm\nCinnamon scent curls in air\nTaste of joy drifts near\nHappy #NationalPfeffernusseDay from @ClamBakeSanta",
+      "tag": "NationalPfeffernusseDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Humbug Day",
-      "haiku": "Merry snowflakes fall\nWarm cocoa drips soft sweetly\nLights twirl bright like joy\nHappy #HumbugDay from @ClamBakeSanta",
-      "tag": "HumbugDay",
+      "theme": "National Roots Day",
+      "haiku": "Roots stir deep in soil\nSun warms earth, bright seedlings rise\nLeaves applaud the day\nHappy #NationalRootsDay from @ClamBakeSanta",
+      "tag": "NationalRootsDay",
       "syllable_counts": [
         5,
         7,
@@ -24,31 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Giacomo Puccini",
-      "haiku": "Sunlit notes rise high\nMelody drifts on warm breeze\nJoy sings in bright halls\n#HappyBirthdayGiacomoPuccini from @ClamBakeSanta",
-      "tag": "HappyBirthdayGiacomoPuccini",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Ursid Meteor Shower",
-      "haiku": "Crimson stars ignite\nNight sky blushes silver sparks\nSoft glow blankets earth\nHappy #UrsidMeteorShower from @ClamBakeSanta",
-      "tag": "UrsidMeteorShower",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Welcome to Capricorn Season",
-      "haiku": "Cozy dusk falls slow\nLeaves hum a warm tune in silk\nStars glow in calm night\nHappy #WelcomeToCapricornSeason from @ClamBakeSanta",
-      "tag": "WelcomeToCapricornSeason",
+      "theme": "Birthday Chet Baker",
+      "haiku": "Jazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
+      "tag": "HappyBirthdayChetBaker",
       "syllable_counts": [
         5,
         7,
@@ -58,12 +36,10 @@
     }
   ],
   "themes": [
-    "National Date Nut Bread Day",
-    "Humbug Day",
-    "Birthday Giacomo Puccini",
-    "Ursid Meteor Shower",
-    "Welcome to Capricorn Season"
+    "National Pfeffernusse Day",
+    "National Roots Day",
+    "Birthday Chet Baker"
   ],
-  "content": "Golden dough rises\nWarm scent curls soft through kitchen\nCrumbs dance like bright stars\n\nMerry snowflakes fall\nWarm cocoa drips soft sweetly\nLights twirl bright like joy\nHappy #HumbugDay from @ClamBakeSanta\n\nSunlit notes rise high\nMelody drifts on warm breeze\nJoy sings in bright halls\n#HappyBirthdayGiacomoPuccini from @ClamBakeSanta\n\nCrimson stars ignite\nNight sky blushes silver sparks\nSoft glow blankets earth\nHappy #UrsidMeteorShower from @ClamBakeSanta\n\nCozy dusk falls slow\nLeaves hum a warm tune in silk\nStars glow in calm night\nHappy #WelcomeToCapricornSeason from @ClamBakeSanta",
-  "saved_at": "2026-12-22T16:31:41.715359+00:00"
+  "content": "Spiced crumbs rise bright warm\nCinnamon scent curls in air\nTaste of joy drifts near\nHappy #NationalPfeffernusseDay from @ClamBakeSanta\n\nRoots stir deep in soil\nSun warms earth, bright seedlings rise\nLeaves applaud the day\nHappy #NationalRootsDay from @ClamBakeSanta\n\nJazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
+  "saved_at": "2026-12-23T16:22:26.920825+00:00"
 }
