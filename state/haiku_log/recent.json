@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "theme": "National Chocolate Covered Anything Day",
-    "haiku": "Choco drips on treats\nGolden glaze gleams soft like sun\nTaste sparks joy inside\nHappy #NationalChocolateCoveredAnythingDay from @ClamBakeSanta",
-    "tag": "NationalChocolateCoveredAnythingDay",
-    "logged_at": "2026-12-16T19:20:40.613904+00:00"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "National Ugly Sweater Day",
-    "haiku": "Glitter yarn twirls bright\nCozy coats hum winter cheer\nMerry threads spark joy\nHappy #NationalUglySweaterDay from @ClamBakeSanta",
-    "tag": "NationalUglySweaterDay",
-    "logged_at": "2026-12-16T19:20:40.613904+00:00"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "Birthday Ludwig van Beethoven",
-    "haiku": "Midnight bells ring soft\nMusic swells, hearts lift high bright\nStars echo his tune\n#HappyBirthdayLudwigvanBeethoven from @ClamBakeSanta",
-    "tag": "HappyBirthdayLudwigvanBeethoven",
-    "logged_at": "2026-12-16T19:20:40.613904+00:00"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "Birthday Jane Austen",
-    "haiku": "Gentle tea steam curls\nPages turn like soft snowflakes\nReaders sigh with joy\n#HappyBirthdayJaneAusten from @ClamBakeSanta",
-    "tag": "HappyBirthdayJaneAusten",
-    "logged_at": "2026-12-16T19:20:40.613904+00:00"
-  },
-  {
     "date": "2026-12-17",
     "theme": "National Maple Syrup Day",
     "haiku": "Maple leaves whisper\nSyrup drips like sunrise soft\nTaste of winter sun\nHappy #NationalMapleSyrupDay from @ClamBakeSanta",
@@ -180,5 +152,26 @@
     "haiku": "Cozy dusk falls slow\nLeaves hum a warm tune in silk\nStars glow in calm night\nHappy #WelcomeToCapricornSeason from @ClamBakeSanta",
     "tag": "WelcomeToCapricornSeason",
     "logged_at": "2026-12-22T16:31:41.715736+00:00"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "National Pfeffernusse Day",
+    "haiku": "Spiced crumbs rise bright warm\nCinnamon scent curls in air\nTaste of joy drifts near\nHappy #NationalPfeffernusseDay from @ClamBakeSanta",
+    "tag": "NationalPfeffernusseDay",
+    "logged_at": "2026-12-23T16:22:26.921126+00:00"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "National Roots Day",
+    "haiku": "Roots stir deep in soil\nSun warms earth, bright seedlings rise\nLeaves applaud the day\nHappy #NationalRootsDay from @ClamBakeSanta",
+    "tag": "NationalRootsDay",
+    "logged_at": "2026-12-23T16:22:26.921126+00:00"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "Birthday Chet Baker",
+    "haiku": "Jazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
+    "tag": "HappyBirthdayChetBaker",
+    "logged_at": "2026-12-23T16:22:26.921126+00:00"
   }
 ]

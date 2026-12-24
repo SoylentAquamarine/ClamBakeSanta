@@ -251,7 +251,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "runs": [
     {
@@ -3224,6 +3225,19 @@
         "Birthday Chet Baker"
       ],
       "content_preview": "Spiced crumbs rise bright warm Cinnamon scent curls in air Taste of joy drifts near Happy #NationalPfeffernusseDay from "
+    },
+    {
+      "date": "2026-12-24",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-24T16:28:55.217991+00:00",
+      "themes": [
+        "Christmas Eve",
+        "National Egg Nog Day",
+        "Birthday Matthew Arnold",
+        "Birthday Ava Gardner",
+        "Full Moon"
+      ],
+      "content_preview": "Silent night, soft glow Tree lights hum, snow sighs, bright soft Warm cocoa sparks joy Happy #ChristmasEve from @ClamBak"
     }
   ]
 }

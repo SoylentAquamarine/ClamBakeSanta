@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "haikus": [
     {
-      "theme": "National Pfeffernusse Day",
-      "haiku": "Spiced crumbs rise bright warm\nCinnamon scent curls in air\nTaste of joy drifts near\nHappy #NationalPfeffernusseDay from @ClamBakeSanta",
-      "tag": "NationalPfeffernusseDay",
+      "theme": "Christmas Eve",
+      "haiku": "Silent night, soft glow\nTree lights hum, snow sighs, bright soft\nWarm cocoa sparks joy\nHappy #ChristmasEve from @ClamBakeSanta",
+      "tag": "ChristmasEve",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Roots Day",
-      "haiku": "Roots stir deep in soil\nSun warms earth, bright seedlings rise\nLeaves applaud the day\nHappy #NationalRootsDay from @ClamBakeSanta",
-      "tag": "NationalRootsDay",
+      "theme": "National Egg Nog Day",
+      "haiku": "Creamy swirl of joy\nWarm spice breathes in glass softly\nMelted smiles sip soft\nHappy #NationalEggNogDay from @ClamBakeSanta",
+      "tag": "NationalEggNogDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,31 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Chet Baker",
-      "haiku": "Jazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
-      "tag": "HappyBirthdayChetBaker",
+      "theme": "Birthday Matthew Arnold",
+      "haiku": "Sunrise paints gold sky\nCandles flicker bright, soft glow\nJoy rings in warm air\n#HappyBirthdayMatthewArnold from @ClamBakeSanta",
+      "tag": "HappyBirthdayMatthewArnold",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Birthday Ava Gardner",
+      "haiku": "Golden candles glow\nSoft perfume drifts bright through air\nAva laughs, stars bloom\n#HappyBirthdayAvaGardner from @ClamBakeSanta",
+      "tag": "HappyBirthdayAvaGardner",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Full Moon",
+      "haiku": "Silver glow rises\nCrickets hum, night sighs soft deep\nStars gleam on silver\nHappy #FullMoon from @ClamBakeSanta",
+      "tag": "FullMoon",
       "syllable_counts": [
         5,
         7,
@@ -36,10 +58,12 @@
     }
   ],
   "themes": [
-    "National Pfeffernusse Day",
-    "National Roots Day",
-    "Birthday Chet Baker"
+    "Christmas Eve",
+    "National Egg Nog Day",
+    "Birthday Matthew Arnold",
+    "Birthday Ava Gardner",
+    "Full Moon"
   ],
-  "content": "Spiced crumbs rise bright warm\nCinnamon scent curls in air\nTaste of joy drifts near\nHappy #NationalPfeffernusseDay from @ClamBakeSanta\n\nRoots stir deep in soil\nSun warms earth, bright seedlings rise\nLeaves applaud the day\nHappy #NationalRootsDay from @ClamBakeSanta\n\nJazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
-  "saved_at": "2026-12-23T16:22:26.920825+00:00"
+  "content": "Silent night, soft glow\nTree lights hum, snow sighs, bright soft\nWarm cocoa sparks joy\nHappy #ChristmasEve from @ClamBakeSanta\n\nCreamy swirl of joy\nWarm spice breathes in glass softly\nMelted smiles sip soft\nHappy #NationalEggNogDay from @ClamBakeSanta\n\nSunrise paints gold sky\nCandles flicker bright, soft glow\nJoy rings in warm air\n#HappyBirthdayMatthewArnold from @ClamBakeSanta\n\nGolden candles glow\nSoft perfume drifts bright through air\nAva laughs, stars bloom\n#HappyBirthdayAvaGardner from @ClamBakeSanta\n\nSilver glow rises\nCrickets hum, night sighs soft deep\nStars gleam on silver\nHappy #FullMoon from @ClamBakeSanta",
+  "saved_at": "2026-12-24T16:12:34.463894+00:00"
 }

@@ -1,17 +1,18 @@
 [
   {
-    "timestamp": "2026-11-23T21:10:28.297213+00:00",
-    "date": "2026-11-23",
+    "timestamp": "2026-12-24T16:28:55.220401+00:00",
+    "date": "2026-12-24",
     "themes_found": [
-      "National Espresso Day",
-      "National Cashew Day",
-      "Birthday Billy the Kid",
-      "Welcome to Sagittarius Season"
+      "Christmas Eve",
+      "National Egg Nog Day",
+      "Birthday Matthew Arnold",
+      "Birthday Ava Gardner",
+      "Full Moon"
     ],
     "haikus_posted": [
       {
-        "theme": "National Espresso Day",
-        "tag": "NationalEspressoDay",
+        "theme": "Christmas Eve",
+        "tag": "ChristmasEve",
         "valid_syllables": true,
         "counts": [
           5,
@@ -20,8 +21,8 @@
         ]
       },
       {
-        "theme": "National Cashew Day",
-        "tag": "NationalCashewDay",
+        "theme": "National Egg Nog Day",
+        "tag": "NationalEggNogDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -30,8 +31,8 @@
         ]
       },
       {
-        "theme": "Birthday Billy the Kid",
-        "tag": "HappyBirthdayBillytheKid",
+        "theme": "Birthday Matthew Arnold",
+        "tag": "HappyBirthdayMatthewArnold",
         "valid_syllables": true,
         "counts": [
           5,
@@ -40,8 +41,18 @@
         ]
       },
       {
-        "theme": "Welcome to Sagittarius Season",
-        "tag": "WelcomeToSagittariusSeason",
+        "theme": "Birthday Ava Gardner",
+        "tag": "HappyBirthdayAvaGardner",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Full Moon",
+        "tag": "FullMoon",
         "valid_syllables": true,
         "counts": [
           5,
