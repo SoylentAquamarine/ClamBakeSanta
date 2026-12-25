@@ -1,18 +1,17 @@
 [
   {
-    "timestamp": "2026-11-24T20:17:19.078833+00:00",
-    "date": "2026-11-24",
+    "timestamp": "2026-12-25T16:31:57.620249+00:00",
+    "date": "2026-12-25",
     "themes_found": [
-      "National Sardines Day",
-      "D.B. Cooper Day",
-      "Birthday Toulouse-Lautrec",
-      "Birthday Scott Joplin",
-      "Full Moon"
+      "Christmas Day",
+      "National Pumpkin Pie Day",
+      "Birthday Humphrey Bogart",
+      "Birthday Isaac Newton"
     ],
     "haikus_posted": [
       {
-        "theme": "National Sardines Day",
-        "tag": "NationalSardinesDay",
+        "theme": "Christmas Day",
+        "tag": "ChristmasDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -21,8 +20,8 @@
         ]
       },
       {
-        "theme": "D.B. Cooper Day",
-        "tag": "DBCooperDay",
+        "theme": "National Pumpkin Pie Day",
+        "tag": "NationalPumpkinPieDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -31,8 +30,8 @@
         ]
       },
       {
-        "theme": "Birthday Toulouse-Lautrec",
-        "tag": "HappyBirthdayToulouseLautrec",
+        "theme": "Birthday Humphrey Bogart",
+        "tag": "HappyBirthdayHumphreyBogart",
         "valid_syllables": true,
         "counts": [
           5,
@@ -41,18 +40,8 @@
         ]
       },
       {
-        "theme": "Birthday Scott Joplin",
-        "tag": "HappyBirthdayScottJoplin",
-        "valid_syllables": true,
-        "counts": [
-          5,
-          7,
-          5
-        ]
-      },
-      {
-        "theme": "Full Moon",
-        "tag": "FullMoon",
+        "theme": "Birthday Isaac Newton",
+        "tag": "HappyBirthdayIsaacNewton",
         "valid_syllables": true,
         "counts": [
           5,

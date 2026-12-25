@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "theme": "National Maple Syrup Day",
-    "haiku": "Maple leaves whisper\nSyrup drips like sunrise soft\nTaste of winter sun\nHappy #NationalMapleSyrupDay from @ClamBakeSanta",
-    "tag": "NationalMapleSyrupDay",
-    "logged_at": "2026-12-17T16:00:07.936478+00:00"
-  },
-  {
-    "date": "2026-12-17",
-    "theme": "Birthday Arthur C. Clarke",
-    "haiku": "Stars whisper soft night\nRobots hum in quiet glow\nAge sings like warm light\n#HappyBirthdayArthurCClarke from @ClamBakeSanta",
-    "tag": "HappyBirthdayArthurCClarke",
-    "logged_at": "2026-12-17T16:00:07.936478+00:00"
-  },
-  {
-    "date": "2026-12-17",
-    "theme": "First Quarter Moon",
-    "haiku": "Midnight sky turns pale\nCrickets sing, soft silver glow\nStars wink in soft hush\nHappy #FirstQuarterMoon from @ClamBakeSanta",
-    "tag": "FirstQuarterMoon",
-    "logged_at": "2026-12-17T16:00:07.936478+00:00"
-  },
-  {
     "date": "2026-12-18",
     "theme": "National Roast Suckling Pig Day",
     "haiku": "Crisp skin glows at dusk\nRed flame kisses tender fat\nFlavor sings in heat\nHappy #NationalRoastSucklingPigDay from @ClamBakeSanta",
@@ -173,5 +152,40 @@
     "haiku": "Jazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
     "tag": "HappyBirthdayChetBaker",
     "logged_at": "2026-12-23T16:22:26.921126+00:00"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Christmas Eve",
+    "haiku": "Silent night, soft glow\nTree lights hum, snow sighs, bright soft\nWarm cocoa sparks joy\nHappy #ChristmasEve from @ClamBakeSanta",
+    "tag": "ChristmasEve",
+    "logged_at": "2026-12-24T16:12:34.464392+00:00"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "National Egg Nog Day",
+    "haiku": "Creamy swirl of joy\nWarm spice breathes in glass softly\nMelted smiles sip soft\nHappy #NationalEggNogDay from @ClamBakeSanta",
+    "tag": "NationalEggNogDay",
+    "logged_at": "2026-12-24T16:12:34.464392+00:00"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Birthday Matthew Arnold",
+    "haiku": "Sunrise paints gold sky\nCandles flicker bright, soft glow\nJoy rings in warm air\n#HappyBirthdayMatthewArnold from @ClamBakeSanta",
+    "tag": "HappyBirthdayMatthewArnold",
+    "logged_at": "2026-12-24T16:12:34.464392+00:00"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Birthday Ava Gardner",
+    "haiku": "Golden candles glow\nSoft perfume drifts bright through air\nAva laughs, stars bloom\n#HappyBirthdayAvaGardner from @ClamBakeSanta",
+    "tag": "HappyBirthdayAvaGardner",
+    "logged_at": "2026-12-24T16:12:34.464392+00:00"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Full Moon",
+    "haiku": "Silver glow rises\nCrickets hum, night sighs soft deep\nStars gleam on silver\nHappy #FullMoon from @ClamBakeSanta",
+    "tag": "FullMoon",
+    "logged_at": "2026-12-24T16:12:34.464392+00:00"
   }
 ]

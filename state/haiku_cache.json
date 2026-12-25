@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "haikus": [
     {
-      "theme": "Christmas Eve",
-      "haiku": "Silent night, soft glow\nTree lights hum, snow sighs, bright soft\nWarm cocoa sparks joy\nHappy #ChristmasEve from @ClamBakeSanta",
-      "tag": "ChristmasEve",
+      "theme": "Christmas Day",
+      "haiku": "Red lights glow on roofs\nWarm cocoa swirls soft in cups\nStars blink over trees\nHappy #ChristmasDay from @ClamBakeSanta",
+      "tag": "ChristmasDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Egg Nog Day",
-      "haiku": "Creamy swirl of joy\nWarm spice breathes in glass softly\nMelted smiles sip soft\nHappy #NationalEggNogDay from @ClamBakeSanta",
-      "tag": "NationalEggNogDay",
+      "theme": "National Pumpkin Pie Day",
+      "haiku": "Pumpkin scent swirls bright\nCreamy swirl meets soft crisp crumb\nWarm bite fills soft heart\nHappy #NationalPumpkinPieDay from @ClamBakeSanta",
+      "tag": "NationalPumpkinPieDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Matthew Arnold",
-      "haiku": "Sunrise paints gold sky\nCandles flicker bright, soft glow\nJoy rings in warm air\n#HappyBirthdayMatthewArnold from @ClamBakeSanta",
-      "tag": "HappyBirthdayMatthewArnold",
+      "theme": "Birthday Humphrey Bogart",
+      "haiku": "Midnight smoke curls soft\nVelvet haze hugs silver eyes\nCigarette sparks dance\n#HappyBirthdayHumphreyBogart from @ClamBakeSanta",
+      "tag": "HappyBirthdayHumphreyBogart",
       "syllable_counts": [
         5,
         7,
@@ -35,20 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Ava Gardner",
-      "haiku": "Golden candles glow\nSoft perfume drifts bright through air\nAva laughs, stars bloom\n#HappyBirthdayAvaGardner from @ClamBakeSanta",
-      "tag": "HappyBirthdayAvaGardner",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Full Moon",
-      "haiku": "Silver glow rises\nCrickets hum, night sighs soft deep\nStars gleam on silver\nHappy #FullMoon from @ClamBakeSanta",
-      "tag": "FullMoon",
+      "theme": "Birthday Isaac Newton",
+      "haiku": "Bright stars whisper light\nNewton smiles, apples fall slow\nWarm glow fills the mind\n#HappyBirthdayIsaacNewton from @ClamBakeSanta",
+      "tag": "HappyBirthdayIsaacNewton",
       "syllable_counts": [
         5,
         7,
@@ -58,12 +47,11 @@
     }
   ],
   "themes": [
-    "Christmas Eve",
-    "National Egg Nog Day",
-    "Birthday Matthew Arnold",
-    "Birthday Ava Gardner",
-    "Full Moon"
+    "Christmas Day",
+    "National Pumpkin Pie Day",
+    "Birthday Humphrey Bogart",
+    "Birthday Isaac Newton"
   ],
-  "content": "Silent night, soft glow\nTree lights hum, snow sighs, bright soft\nWarm cocoa sparks joy\nHappy #ChristmasEve from @ClamBakeSanta\n\nCreamy swirl of joy\nWarm spice breathes in glass softly\nMelted smiles sip soft\nHappy #NationalEggNogDay from @ClamBakeSanta\n\nSunrise paints gold sky\nCandles flicker bright, soft glow\nJoy rings in warm air\n#HappyBirthdayMatthewArnold from @ClamBakeSanta\n\nGolden candles glow\nSoft perfume drifts bright through air\nAva laughs, stars bloom\n#HappyBirthdayAvaGardner from @ClamBakeSanta\n\nSilver glow rises\nCrickets hum, night sighs soft deep\nStars gleam on silver\nHappy #FullMoon from @ClamBakeSanta",
-  "saved_at": "2026-12-24T16:12:34.463894+00:00"
+  "content": "Red lights glow on roofs\nWarm cocoa swirls soft in cups\nStars blink over trees\nHappy #ChristmasDay from @ClamBakeSanta\n\nPumpkin scent swirls bright\nCreamy swirl meets soft crisp crumb\nWarm bite fills soft heart\nHappy #NationalPumpkinPieDay from @ClamBakeSanta\n\nMidnight smoke curls soft\nVelvet haze hugs silver eyes\nCigarette sparks dance\n#HappyBirthdayHumphreyBogart from @ClamBakeSanta\n\nBright stars whisper light\nNewton smiles, apples fall slow\nWarm glow fills the mind\n#HappyBirthdayIsaacNewton from @ClamBakeSanta",
+  "saved_at": "2026-12-25T16:19:45.261654+00:00"
 }
