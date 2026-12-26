@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-12-26T16:12:14.444843+00:00",
+    "date": "2026-12-26",
+    "themes_found": [
+      "Kwanzaa Begins",
+      "National Candy Cane Day",
+      "Birthday Henry Miller",
+      "Birthday Jean Toomer"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Candy Cane Day",
+        "tag": "NationalCandyCaneDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Henry Miller",
+        "tag": "HappyBirthdayHenryMiller",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Jean Toomer",
+        "tag": "HappyBirthdayJeanToomer",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [
+      {
+        "theme": "Kwanzaa Begins",
+        "tag": "KwanzaaBegins",
+        "attempts": 17
+      }
+    ],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]

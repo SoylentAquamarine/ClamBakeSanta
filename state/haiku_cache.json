@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "haikus": [
     {
-      "theme": "Christmas Day",
-      "haiku": "Red lights glow on roofs\nWarm cocoa swirls soft in cups\nStars blink over trees\nHappy #ChristmasDay from @ClamBakeSanta",
-      "tag": "ChristmasDay",
+      "theme": "National Candy Cane Day",
+      "haiku": "Red stripes gleam bright soft\nChildren laugh, taste snow sugar\nRed and white swirl, joy\nHappy #NationalCandyCaneDay from @ClamBakeSanta",
+      "tag": "NationalCandyCaneDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Pumpkin Pie Day",
-      "haiku": "Pumpkin scent swirls bright\nCreamy swirl meets soft crisp crumb\nWarm bite fills soft heart\nHappy #NationalPumpkinPieDay from @ClamBakeSanta",
-      "tag": "NationalPumpkinPieDay",
+      "theme": "Birthday Henry Miller",
+      "haiku": "Soft moon lights the room\nWarm cocoa steam curls around\nHenry smiles, heart bright\n#HappyBirthdayHenryMiller from @ClamBakeSanta",
+      "tag": "HappyBirthdayHenryMiller",
       "syllable_counts": [
         5,
         7,
@@ -24,20 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Humphrey Bogart",
-      "haiku": "Midnight smoke curls soft\nVelvet haze hugs silver eyes\nCigarette sparks dance\n#HappyBirthdayHumphreyBogart from @ClamBakeSanta",
-      "tag": "HappyBirthdayHumphreyBogart",
-      "syllable_counts": [
-        5,
-        7,
-        5
-      ],
-      "valid_syllables": true
-    },
-    {
-      "theme": "Birthday Isaac Newton",
-      "haiku": "Bright stars whisper light\nNewton smiles, apples fall slow\nWarm glow fills the mind\n#HappyBirthdayIsaacNewton from @ClamBakeSanta",
-      "tag": "HappyBirthdayIsaacNewton",
+      "theme": "Birthday Jean Toomer",
+      "haiku": "Warm light drifts through trees\nCrickets hum, summer air sweet\nFireflies dance, night sighs\n#HappyBirthdayJeanToomer from @ClamBakeSanta",
+      "tag": "HappyBirthdayJeanToomer",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +36,11 @@
     }
   ],
   "themes": [
-    "Christmas Day",
-    "National Pumpkin Pie Day",
-    "Birthday Humphrey Bogart",
-    "Birthday Isaac Newton"
+    "Kwanzaa Begins",
+    "National Candy Cane Day",
+    "Birthday Henry Miller",
+    "Birthday Jean Toomer"
   ],
-  "content": "Red lights glow on roofs\nWarm cocoa swirls soft in cups\nStars blink over trees\nHappy #ChristmasDay from @ClamBakeSanta\n\nPumpkin scent swirls bright\nCreamy swirl meets soft crisp crumb\nWarm bite fills soft heart\nHappy #NationalPumpkinPieDay from @ClamBakeSanta\n\nMidnight smoke curls soft\nVelvet haze hugs silver eyes\nCigarette sparks dance\n#HappyBirthdayHumphreyBogart from @ClamBakeSanta\n\nBright stars whisper light\nNewton smiles, apples fall slow\nWarm glow fills the mind\n#HappyBirthdayIsaacNewton from @ClamBakeSanta",
-  "saved_at": "2026-12-25T16:19:45.261654+00:00"
+  "content": "Red stripes gleam bright soft\nChildren laugh, taste snow sugar\nRed and white swirl, joy\nHappy #NationalCandyCaneDay from @ClamBakeSanta\n\nSoft moon lights the room\nWarm cocoa steam curls around\nHenry smiles, heart bright\n#HappyBirthdayHenryMiller from @ClamBakeSanta\n\nWarm light drifts through trees\nCrickets hum, summer air sweet\nFireflies dance, night sighs\n#HappyBirthdayJeanToomer from @ClamBakeSanta",
+  "saved_at": "2026-12-26T16:04:00.513767+00:00"
 }
