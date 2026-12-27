@@ -59,33 +59,33 @@ Code: `_generate()` in `plugins/engines/clambakesanta.py` runs the cascade;
 Ordered by confidence, in `config.yml` under `ai.fallback` (primary is set by
 `ai.model` + `CBS_AI_KEY`/`CBS_AI_BASE_URL` env vars, not the fallback list).
 
-| # | Provider | Status (as of 2026-12-20) | Model | Notes |
+| # | Provider | Status (as of 2026-12-27) | Model | Notes |
 |---|---|---|---|---|
-| 1 | **Groq** (primary) | ✅ Working | `openai/gpt-oss-20b` | Unchanged — isolation test (forced via `GROQ_API_KEY`) resolved 3/3 themes directly on primary. Same recurring pattern as every previous round: empty-content/`finish_reason=length` hiccups and syllable mismatches, all auto-retried fine within the 5-attempt budget, no genuine failures |
-| 2 | **Mistral** | ❌ Still failing — error signature changed | `mistral-small-latest` | **Status change**: every attempt this round (whole-chain test, 4 cascade hits) now gets an immediate `402 "You need a subscription to access this API."` — previously (since 2026-09-27) this was a `429 "Rate limit exceeded"`. A 429 reads as recoverable quota exhaustion; a 402 reads as the free tier no longer being available to this key/account at all. Still not fixable via config. **Recommendation for the user**: check the Mistral console — this may mean the free tier was discontinued for this account, not just temporarily exhausted |
-| 3 | **Cohere** | ❌ Newly fully failing | `command-r7b-12-2024` | **Status change from last round's "⚠️ degraded (1/3 succeeded)"**: got HTTP 200 on every call this round (no API errors), but failed syllable validation on **all 4 of 4** cascade hits this round (20/20 attempts) — mostly "got unknown" (unparseable), some wrong syllable counts, one explicit word-choice rejection. Zero successes this round vs. 1/3 last round. No repeat of the isolation-test-only `422 reasoning_effort` error. Not an API/config issue — looks like output-quality variance, not something fixable via config |
+| 1 | **Groq** (primary) | ✅ Working | `openai/gpt-oss-20b` | Unchanged — isolation test (forced via `GROQ_API_KEY`) resolved 4/4 themes directly on primary, clean run, no retries needed beyond the usual occasional syllable-mismatch/empty-content auto-retry |
+| 2 | **Mistral** | ❌ Still failing | `mistral-small-latest` | Unchanged from last round — every attempt this round (both forced-primary and natural fallback slot, 5 cascade hits) still gets the same immediate `402 "You need a subscription to access this API."` first seen 2026-12-20. Confirms that wasn't a one-off: looks like a settled account/billing state, not fixable via config. **Recommendation for the user**: check the Mistral console for free-tier eligibility on this key |
+| 3 | **Cohere** | ❌ Still fully failing | `command-r7b-12-2024` | Unchanged from last round — HTTP 200 on every one of 20 attempts (4 cascade hits × 5) this round too, zero passed syllable validation (mostly "got unknown", some wrong counts like 3-6-5/4-8-5/5-6-5). Confirms last round's regression wasn't a blip — still output-quality variance, not an API/config issue, not fixable via config |
 | 4 | **Cerebras** | ❌ Still blocked | `gpt-oss-120b` | Unchanged since 2026-08-17 — every call this round still returns `402 payment_required`, fast-skipped correctly as permanent. Still no payment method on file. Not fixable via config |
-| 5 | **OpenRouter** | ⚠️ Still unreliable | `google/gemma-4-31b-it:free` | Unchanged — `429 "Provider returned error"` on every attempt across every pass-through this round, exhausted 5/5 every time. Congested shared `:free` pool, not fixable by retrying |
-| 6 | **Pollinations** | 🔴 Newly failing | `openai` | **Status change from last round's "🟢 working"**: every attempt this round gets an immediate `400 "Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias."` — note the error names a *different* model string than what we send (`openai`), implying Pollinations' `openai` alias now resolves server-side to a model id that provider has itself deprecated/renamed. **Root cause unconfirmed**: `text.pollinations.ai` is blocked by this session's network policy (DNS `ENOTFOUND` — a destination-not-allowed block), so Pollinations' current model list/docs could not be fetched directly as rule 3 calls for. Per that rule, not guessing a replacement model id blind. **Needs the user's manual action**: check Pollinations' current text-model list (e.g. `GET https://text.pollinations.ai/models`) for whatever alias now replaces `openai`, and update `config.yml`'s `fallback[].model` for this entry |
-| 7 | **Gemini** | 🔴 Still failing — failure mode changed | `gemini-3.8-flash` | **Status change**: last round this was `429`/bare `503` rate-limiting with zero themes resolved. This round, Gemini returned HTTP 200 on nearly every call but the content failed syllable parsing ("got unknown") on **every single attempt observed (20/20)** — looks like the gpt-oss-style "spent the token budget on hidden reasoning" pattern (rule 1), not rate-limiting. **Tested the hypothesis**: forced Gemini into `primary` via isolation (which auto-applies `reasoning_effort: "low"` per rule 1's caveat) — the one clean attempt obtained before this session's own prior heavy Gemini testing triggered self-inflicted `429`s *still* came back "got unknown", so `reasoning_effort: low` does **not** appear to fix it (inconclusive but leaning negative — no config.yml change applied). `ai.google.dev`'s OpenAI-compat docs are blocked by this session's network policy (DNS `ENOTFOUND`), so this could not be verified against live docs per rule 3; third-party search results say Gemini 3-family models cannot fully disable thinking (unlike Gemini 2.5, `reasoning_effort: "none"` isn't honored). **Needs the user's manual action**: check Gemini's current docs for `thinking_config`/`thinking_budget` behavior on `gemini-3.8-flash` via `extra_body`, ideally from a network path that isn't blocked, and re-test without other Gemini calls competing for rate limit in the same session |
-| 8 | **Fireworks** | 🔴 Still failing | `accounts/fireworks/models/gpt-oss-120b` | Unchanged from last round's "Newly failing" — every attempt this round (whole-chain test) still gets an immediate `404 "Model not found, inaccessible, and/or not deployed"`, correctly fast-skipped as permanent. `fireworks.ai` is still blocked by this session's network policy, so live docs still can't be checked from here. **Needs the user's manual action** (unchanged): check the Fireworks dashboard/current docs for `gpt-oss-120b`'s deployment status, and either redeploy it or swap in whichever model is *currently* on their serverless pay-per-token tier |
+| 5 | **OpenRouter** | ⚠️ Still unreliable | `google/gemma-4-31b-it:free` | Unchanged — `429 "Provider returned error"` / `"Rate limit exceeded: free-models-per-min"` on every attempt across every cascade hit this round, exhausted 5/5 every time. Congested shared `:free` pool, not fixable by retrying |
+| 6 | **Pollinations** | 🟡 Status improved, still not reliable | `openai` | **Status change from last round's "🔴 400 Invalid model or alias"**: that breakage is gone — every attempt this round got a clean `HTTP 200 OK` from the `openai` alias again, so the server-side alias resolution issue from 2026-12-20 appears to have resolved itself upstream. However it still isn't producing a dependable haiku: syllable validation failed on most attempts this round ("got unknown", plus near-misses like 5-7-6 and 5-7-4), and one cascade hit tripped Pollinations' own anonymous-tier limit (`402 "Free limit reached: 1 reply every 45 seconds per network"`) after rapid retries — expected behavior for `optional_key: true` anonymous use, not a bug. Net: healthier than last week, but still not something to count on. Not fixable via config |
+| 7 | **Gemini** | 🔴 Still failing | `gemini-3.8-flash` | Unchanged in substance from last round — this round's 5 cascade hits got a mix of genuine `429` rate-limiting (and one `503`) plus the same "got unknown" unparseable-content pattern on the calls that did return 200. Still consistent with rule 1's "spent the token budget on hidden reasoning" theory for Gemini 3's thinking models. No new evidence gathered this round on the `thinking_config`/`thinking_budget` question — `ai.google.dev` remains unreachable from this session's network (`ENOTFOUND`), so this is still unverified against live docs. **Needs the user's manual action** (unchanged): check Gemini's current docs for `thinking_config`/`thinking_budget` on `gemini-3.8-flash` from a network path that can reach `ai.google.dev` |
+| 8 | **Fireworks** | 🔴 Still failing — root cause now confirmed | `accounts/fireworks/models/gpt-oss-120b` | Unchanged symptom (`404 "Model not found, inaccessible, and/or not deployed"` on every attempt), but the root cause is no longer a mystery: `fireworks.ai` itself is still unreachable from this session (`ENOTFOUND`), but a web search of Fireworks' own model-catalog page and docs (cached/indexed copies, reachable via search) show `gpt-oss-120b` now listed with **`Serverless: Not Supported`** — it has moved to on-demand dedicated-GPU deployment only, not Fireworks' pay-per-token serverless tier. That's a structural change, not a stale model string to swap. Fireworks' current serverless catalog highlights other models (e.g. GLM-5.3, Kimi K3) but their free-tier/pricing status wasn't confirmed here, so no replacement model id was guessed per rule 3. **Needs the user's manual action**: check the Fireworks dashboard/pricing page for a model that is both currently serverless *and* within the free/low-cost tier before changing `config.yml`'s model id for this entry |
 | 9 | **HuggingFace** | 🔴 Still failing | `meta-llama/Llama-3.1-8B-Instruct` | Unchanged since the 2026-10-11 regression — still gets `402 Payment Required` on the very first attempt, correctly fast-skipped as permanent. This is HuggingFace's own router billing, not a model-id or config issue. **Not fixable via config** — needs the user to either wait for the monthly free-credits reset, buy pre-paid credits, or subscribe to PRO |
 
-**⚠️ Headline finding this round**: across the whole-chain test's 4 cascade
-hits (3 scheduled themes + 1 fallback theme), **zero** produced a genuinely
-valid haiku — every fallback provider failed every theme. The run's own
-`haikus=1` count is misleading: that "1" came from `Fallback theme also hit
-writer's block — using last raw attempt`, i.e. the engine's last-resort of
-publishing whatever invalid text Gemini happened to return, not a real
-success. Right now, if Groq (primary) ever has a bad day, **none** of the 8
-fallback providers would reliably produce a valid haiku — three are
-hard-blocked on billing/payment (Mistral, Cerebras, HuggingFace), one is
-congested (OpenRouter), one just started hard-failing (Pollinations), one is
-producing unparseable content (Gemini), one is hard-blocked on a stale
-model id (Fireworks), and the last (Cohere) is currently missing on output
-quality alone. This doesn't affect today's bot (Groq primary tested clean),
-but the fallback safety net this system was built around is currently very
-thin. Worth the user's attention sooner rather than later.
+**⚠️ Headline finding this round**: same thin safety net as last round.
+Across this round's cascade hits, **zero** fallback provider produced a
+genuinely valid haiku — the run's own `haikus=1` count is again misleading,
+coming from `Fallback theme also hit writer's block — using last raw
+attempt`, not a real success. If Groq (primary) ever has a bad day, still
+**none** of the 8 fallback providers would reliably produce a valid haiku:
+three remain hard-blocked on billing/payment (Mistral, Cerebras,
+HuggingFace), one is congested (OpenRouter), one is hard-blocked on a
+confirmed structural change upstream (Fireworks, no longer serverless), two
+are producing unparseable/mismatched content (Gemini, Pollinations — though
+Pollinations' outright model-alias breakage did resolve this round), and the
+last (Cohere) is still missing on output quality alone. Doesn't affect
+today's bot (Groq primary tested clean again), but worth the user's
+attention sooner rather than later — this is now the second straight round
+with a fully thin fallback net.
 
 Removed entirely (tried, deliberately dropped — see git log for
 `config.yml` around 2026-08-09/10 for the full reasoning):
@@ -220,6 +220,14 @@ Not wired in at all:
    whole-chain test or to Cohere; it can hit any provider, in any mode, at any
    point. Still unfixed.
 
+   **Reproduced a fourth time 2026-12-27**: the whole-chain test
+   (`ai_key_secret=""`) stalled again — job `in_progress` with **zero log
+   output at all** for 17+ minutes, cancelled manually (`gh run cancel`).
+   Worked around it the same way as 2026-11-15: skipped the whole-chain test
+   and got equivalent (in fact more complete) signal from a single isolation
+   test instead — see the new tip at the end of "How to test" below. Still
+   unfixed; now four confirmed occurrences.
+
 10. **This weekly audit doesn't require the `gh` CLI specifically — any
     GitHub Actions API access (e.g. the GitHub MCP tools available in a
     Claude Code cloud session) works the same way: trigger
@@ -317,6 +325,22 @@ gh run view <run-id> --log 2>&1 | grep -iE "Haiku OK|Run complete|API error via|
   mismatches)
 - `Run complete | ... adapters_ok=[]` — confirms nothing was posted
   (`--engine-only` did its job)
+
+### Tip: one isolation dispatch can substitute for the whole-chain test
+
+**Discovered 2026-12-27**: dispatching method 1 (forcing one fallback
+provider, e.g. Mistral, into `primary` via `ai_key_secret`) doesn't *only*
+test that provider — the Test AI Backend workflow wires every fallback
+secret into its env block regardless of which `ai_key_secret` you pass, so
+after the forced-primary provider fails/exhausts, the run falls through the
+*real* `ai.fallback` chain exactly as method 2 would, just with one extra
+provider (whichever was forced into primary) tried first. If method 2
+(blank `ai_key_secret`, see rule 11's stall) hangs or you want to avoid
+risking it, dispatching method 1 against any already-broken fallback
+provider gets you the same whole-chain signal for free, bounded by that
+one run. Used this round to work around the 2026-12-27 stall (see rule 9)
+and it gave a complete picture of all 8 fallback providers in a single
+~14-minute run.
 
 ## How to add a new provider
 
