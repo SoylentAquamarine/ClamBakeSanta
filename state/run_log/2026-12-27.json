@@ -1,18 +1,17 @@
 [
   {
-    "timestamp": "2026-11-26T19:06:45.235126+00:00",
-    "date": "2026-11-26",
+    "timestamp": "2026-12-27T16:09:12.161281+00:00",
+    "date": "2026-12-27",
     "themes_found": [
-      "National Cake Day",
-      "Shopping Reminder Day",
-      "Thanksgiving Day",
-      "Birthday Charles Schulz",
-      "Birthday Tina Turner"
+      "National Fruitcake Day",
+      "National Make Cut-Out Snowflakes Day",
+      "Birthday Louis Pasteur",
+      "Birthday Johannes Kepler"
     ],
     "haikus_posted": [
       {
-        "theme": "Shopping Reminder Day",
-        "tag": "ShoppingReminderDay",
+        "theme": "National Fruitcake Day",
+        "tag": "NationalFruitcakeDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -21,8 +20,8 @@
         ]
       },
       {
-        "theme": "Thanksgiving Day",
-        "tag": "ThanksgivingDay",
+        "theme": "National Make Cut-Out Snowflakes Day",
+        "tag": "NationalMakeCutOutSnowflakesDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -31,8 +30,8 @@
         ]
       },
       {
-        "theme": "Birthday Charles Schulz",
-        "tag": "HappyBirthdayCharlesSchulz",
+        "theme": "Birthday Louis Pasteur",
+        "tag": "HappyBirthdayLouisPasteur",
         "valid_syllables": true,
         "counts": [
           5,
@@ -41,8 +40,8 @@
         ]
       },
       {
-        "theme": "Birthday Tina Turner",
-        "tag": "HappyBirthdayTinaTurner",
+        "theme": "Birthday Johannes Kepler",
+        "tag": "HappyBirthdayJohannesKepler",
         "valid_syllables": true,
         "counts": [
           5,
@@ -51,13 +50,7 @@
         ]
       }
     ],
-    "writers_block": [
-      {
-        "theme": "National Cake Day",
-        "tag": "NationalCakeDay",
-        "attempts": 14
-      }
-    ],
+    "writers_block": [],
     "adapters_ok": [
       "mastodon",
       "bluesky",

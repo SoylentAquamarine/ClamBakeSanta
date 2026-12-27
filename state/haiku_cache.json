@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "haikus": [
     {
-      "theme": "National Candy Cane Day",
-      "haiku": "Red stripes gleam bright soft\nChildren laugh, taste snow sugar\nRed and white swirl, joy\nHappy #NationalCandyCaneDay from @ClamBakeSanta",
-      "tag": "NationalCandyCaneDay",
+      "theme": "National Fruitcake Day",
+      "haiku": "Chewy crumbs whisper\nSpiced scent fills quiet kitchen\nWarm light glows on cake\nHappy #NationalFruitcakeDay from @ClamBakeSanta",
+      "tag": "NationalFruitcakeDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Henry Miller",
-      "haiku": "Soft moon lights the room\nWarm cocoa steam curls around\nHenry smiles, heart bright\n#HappyBirthdayHenryMiller from @ClamBakeSanta",
-      "tag": "HappyBirthdayHenryMiller",
+      "theme": "National Make Cut-Out Snowflakes Day",
+      "haiku": "Paper wings take flight\nSnowy breath on bright soft hands\nColors melt to white\nHappy #NationalMakeCutOutSnowflakesDay from @ClamBakeSanta",
+      "tag": "NationalMakeCutOutSnowflakesDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Jean Toomer",
-      "haiku": "Warm light drifts through trees\nCrickets hum, summer air sweet\nFireflies dance, night sighs\n#HappyBirthdayJeanToomer from @ClamBakeSanta",
-      "tag": "HappyBirthdayJeanToomer",
+      "theme": "Birthday Louis Pasteur",
+      "haiku": "Gentle mist curls bright\nSteam rises, soft science sings\nJoy warms lab glass glow\n#HappyBirthdayLouisPasteur from @ClamBakeSanta",
+      "tag": "HappyBirthdayLouisPasteur",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Birthday Johannes Kepler",
+      "haiku": "Stars dance in the night,\nGold spheres spin in a soft glow,\nMath brings us such light.\n#HappyBirthdayJohannesKepler from @ClamBakeSanta",
+      "tag": "HappyBirthdayJohannesKepler",
       "syllable_counts": [
         5,
         7,
@@ -36,11 +47,11 @@
     }
   ],
   "themes": [
-    "Kwanzaa Begins",
-    "National Candy Cane Day",
-    "Birthday Henry Miller",
-    "Birthday Jean Toomer"
+    "National Fruitcake Day",
+    "National Make Cut-Out Snowflakes Day",
+    "Birthday Louis Pasteur",
+    "Birthday Johannes Kepler"
   ],
-  "content": "Red stripes gleam bright soft\nChildren laugh, taste snow sugar\nRed and white swirl, joy\nHappy #NationalCandyCaneDay from @ClamBakeSanta\n\nSoft moon lights the room\nWarm cocoa steam curls around\nHenry smiles, heart bright\n#HappyBirthdayHenryMiller from @ClamBakeSanta\n\nWarm light drifts through trees\nCrickets hum, summer air sweet\nFireflies dance, night sighs\n#HappyBirthdayJeanToomer from @ClamBakeSanta",
-  "saved_at": "2026-12-26T16:04:00.513767+00:00"
+  "content": "Chewy crumbs whisper\nSpiced scent fills quiet kitchen\nWarm light glows on cake\nHappy #NationalFruitcakeDay from @ClamBakeSanta\n\nPaper wings take flight\nSnowy breath on bright soft hands\nColors melt to white\nHappy #NationalMakeCutOutSnowflakesDay from @ClamBakeSanta\n\nGentle mist curls bright\nSteam rises, soft science sings\nJoy warms lab glass glow\n#HappyBirthdayLouisPasteur from @ClamBakeSanta\n\nStars dance in the night,\nGold spheres spin in a soft glow,\nMath brings us such light.\n#HappyBirthdayJohannesKepler from @ClamBakeSanta",
+  "saved_at": "2026-12-27T15:56:56.272855+00:00"
 }

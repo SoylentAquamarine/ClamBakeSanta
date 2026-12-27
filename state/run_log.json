@@ -254,7 +254,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "runs": [
     {
@@ -3264,6 +3265,18 @@
         "Birthday Jean Toomer"
       ],
       "content_preview": "Red stripes gleam bright soft Children laugh, taste snow sugar Red and white swirl, joy Happy #NationalCandyCaneDay from"
+    },
+    {
+      "date": "2026-12-27",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-27T16:09:12.158872+00:00",
+      "themes": [
+        "National Fruitcake Day",
+        "National Make Cut-Out Snowflakes Day",
+        "Birthday Louis Pasteur",
+        "Birthday Johannes Kepler"
+      ],
+      "content_preview": "Chewy crumbs whisper Spiced scent fills quiet kitchen Warm light glows on cake Happy #NationalFruitcakeDay from @ClamBak"
     }
   ]
 }
