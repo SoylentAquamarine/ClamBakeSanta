@@ -1,0 +1,130 @@
+{
+  "NationalFruitcakeDay": {
+    "theme": "National Fruitcake Day",
+    "haiku": "Chewy crumbs whisper\nSpiced scent fills quiet kitchen\nWarm light glows on cake\nHappy #NationalFruitcakeDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117859091565970402",
+        "url": "https://mastodon.social/@ClamBakeSanta/117859091565970402",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5nyn7dzjc26",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "837169851571290112",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-28T01:51:37.010055+00:00"
+  },
+  "NationalMakeCutOutSnowflakesDay": {
+    "theme": "National Make Cut-Out Snowflakes Day",
+    "haiku": "Paper wings take flight\nSnowy breath on bright soft hands\nColors melt to white\nHappy #NationalMakeCutOutSnowflakesDay from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117859095542257516",
+        "url": "https://mastodon.social/@ClamBakeSanta/117859095542257516",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5nyp34sx42z",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "837169915417018368",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-28T01:51:37.010055+00:00"
+  },
+  "HappyBirthdayLouisPasteur": {
+    "theme": "Birthday Louis Pasteur",
+    "haiku": "Gentle mist curls bright\nSteam rises, soft science sings\nJoy warms lab glass glow\n#HappyBirthdayLouisPasteur from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117859099536243865",
+        "url": "https://mastodon.social/@ClamBakeSanta/117859099536243865",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5nyquo3yv2l",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "837169978900889600",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-28T01:51:37.010055+00:00"
+  },
+  "HappyBirthdayJohannesKepler": {
+    "theme": "Birthday Johannes Kepler",
+    "haiku": "Stars dance in the night,\nGold spheres spin in a soft glow,\nMath brings us such light.\n#HappyBirthdayJohannesKepler from @ClamBakeSanta",
+    "platforms": {
+      "mastodon": {
+        "id": "117859103579518636",
+        "url": "https://mastodon.social/@ClamBakeSanta/117859103579518636",
+        "likes": 0,
+        "boosts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5nysodnpg2k",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "score": 0
+      },
+      "tumblr": {
+        "id": "837170042523271168",
+        "notes": 0,
+        "score": 0
+      }
+    },
+    "total_score": 0,
+    "last_checked": "2026-12-28T01:51:37.010055+00:00"
+  },
+  "_wp_daily": {
+    "theme": "_wp_daily",
+    "haiku": "",
+    "platforms": {
+      "wordpress": {
+        "id": "262",
+        "url": "https://clambakesanta.wordpress.com/2026/12/27/clam-bake-santa-2026-12-27/",
+        "views": 3,
+        "likes": 3,
+        "comments": 0,
+        "score": 3
+      }
+    },
+    "total_score": 3,
+    "last_checked": "2026-12-28T01:51:37.010055+00:00"
+  }
+}
