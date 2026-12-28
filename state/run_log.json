@@ -255,7 +255,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "runs": [
     {
@@ -3277,6 +3278,18 @@
         "Birthday Johannes Kepler"
       ],
       "content_preview": "Chewy crumbs whisper Spiced scent fills quiet kitchen Warm light glows on cake Happy #NationalFruitcakeDay from @ClamBak"
+    },
+    {
+      "date": "2026-12-28",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-28T20:04:58.916499+00:00",
+      "themes": [
+        "National Card Playing Day",
+        "National Chocolate Candy Day",
+        "Birthday Woodrow Wilson",
+        "Birthday Maggie Smith"
+      ],
+      "content_preview": "Cards shuffle, lights glow Spinning hearts, laughter rings soft Hands play, smiles shine bright Happy #NationalCardPlayi"
     }
   ]
 }

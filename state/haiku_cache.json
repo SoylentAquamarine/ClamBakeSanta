@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "haikus": [
     {
-      "theme": "National Fruitcake Day",
-      "haiku": "Chewy crumbs whisper\nSpiced scent fills quiet kitchen\nWarm light glows on cake\nHappy #NationalFruitcakeDay from @ClamBakeSanta",
-      "tag": "NationalFruitcakeDay",
+      "theme": "National Card Playing Day",
+      "haiku": "Cards shuffle, lights glow\nSpinning hearts, laughter rings soft\nHands play, smiles shine bright\nHappy #NationalCardPlayingDay from @ClamBakeSanta",
+      "tag": "NationalCardPlayingDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Make Cut-Out Snowflakes Day",
-      "haiku": "Paper wings take flight\nSnowy breath on bright soft hands\nColors melt to white\nHappy #NationalMakeCutOutSnowflakesDay from @ClamBakeSanta",
-      "tag": "NationalMakeCutOutSnowflakesDay",
+      "theme": "National Chocolate Candy Day",
+      "haiku": "Sweet cocoa melts bright\nSilky sweet rush, sugar spark\nJoy drips molten gold\nHappy #NationalChocolateCandyDay from @ClamBakeSanta",
+      "tag": "NationalChocolateCandyDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Louis Pasteur",
-      "haiku": "Gentle mist curls bright\nSteam rises, soft science sings\nJoy warms lab glass glow\n#HappyBirthdayLouisPasteur from @ClamBakeSanta",
-      "tag": "HappyBirthdayLouisPasteur",
+      "theme": "Birthday Woodrow Wilson",
+      "haiku": "Sunlit breeze brushes\nLeaves dance in warm amber light\nJoy rings in quiet\n#HappyBirthdayWoodrowWilson from @ClamBakeSanta",
+      "tag": "HappyBirthdayWoodrowWilson",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Johannes Kepler",
-      "haiku": "Stars dance in the night,\nGold spheres spin in a soft glow,\nMath brings us such light.\n#HappyBirthdayJohannesKepler from @ClamBakeSanta",
-      "tag": "HappyBirthdayJohannesKepler",
+      "theme": "Birthday Maggie Smith",
+      "haiku": "Maggie smiles bright soft\nSun-light dan-ces on her hair\nLath-ter rings like bells\n#",
+      "tag": "HappyBirthdayMaggieSmith",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "National Fruitcake Day",
-    "National Make Cut-Out Snowflakes Day",
-    "Birthday Louis Pasteur",
-    "Birthday Johannes Kepler"
+    "National Card Playing Day",
+    "National Chocolate Candy Day",
+    "Birthday Woodrow Wilson",
+    "Birthday Maggie Smith"
   ],
-  "content": "Chewy crumbs whisper\nSpiced scent fills quiet kitchen\nWarm light glows on cake\nHappy #NationalFruitcakeDay from @ClamBakeSanta\n\nPaper wings take flight\nSnowy breath on bright soft hands\nColors melt to white\nHappy #NationalMakeCutOutSnowflakesDay from @ClamBakeSanta\n\nGentle mist curls bright\nSteam rises, soft science sings\nJoy warms lab glass glow\n#HappyBirthdayLouisPasteur from @ClamBakeSanta\n\nStars dance in the night,\nGold spheres spin in a soft glow,\nMath brings us such light.\n#HappyBirthdayJohannesKepler from @ClamBakeSanta",
-  "saved_at": "2026-12-27T15:56:56.272855+00:00"
+  "content": "Cards shuffle, lights glow\nSpinning hearts, laughter rings soft\nHands play, smiles shine bright\nHappy #NationalCardPlayingDay from @ClamBakeSanta\n\nSweet cocoa melts bright\nSilky sweet rush, sugar spark\nJoy drips molten gold\nHappy #NationalChocolateCandyDay from @ClamBakeSanta\n\nSunlit breeze brushes\nLeaves dance in warm amber light\nJoy rings in quiet\n#HappyBirthdayWoodrowWilson from @ClamBakeSanta\n\nMaggie smiles bright soft\nSun-light dan-ces on her hair\nLath-ter rings like bells\n#",
+  "saved_at": "2026-12-28T19:52:42.583642+00:00"
 }

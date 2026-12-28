@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "theme": "National Sangria Day",
-    "haiku": "Sunlit glass pours joy\nRed grapes swirl with bright orange\nSparks of citrus rise\nHappy #NationalSangriaDay from @ClamBakeSanta",
-    "tag": "NationalSangriaDay",
-    "logged_at": "2026-12-20T15:06:25.208068+00:00"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "Games Day",
-    "haiku": "Joyful cheers rise high\nButtons click, laughter spreads bright\nGames glow in warm hearts\nHappy #GamesDay from @ClamBakeSanta",
-    "tag": "GamesDay",
-    "logged_at": "2026-12-20T15:06:25.208068+00:00"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "Birthday Harvey Firestone",
-    "haiku": "Bright sun crowns the day\nGolden light spills like honey\nJoyful cheers rise high\n#HappyBirthdayHarveyFirestone from @ClamBakeSanta",
-    "tag": "HappyBirthdayHarveyFirestone",
-    "logged_at": "2026-12-20T15:06:25.208068+00:00"
-  },
-  {
     "date": "2026-12-21",
     "theme": "Winter Solstice",
     "haiku": "Snowflakes kiss the night\nMoon glows over quiet hill\nWarm glow in heart's glow\nHappy #WinterSolstice from @ClamBakeSanta",
@@ -187,5 +166,33 @@
     "haiku": "Warm light drifts through trees\nCrickets hum, summer air sweet\nFireflies dance, night sighs\n#HappyBirthdayJeanToomer from @ClamBakeSanta",
     "tag": "HappyBirthdayJeanToomer",
     "logged_at": "2026-12-26T16:04:00.514330+00:00"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "National Fruitcake Day",
+    "haiku": "Chewy crumbs whisper\nSpiced scent fills quiet kitchen\nWarm light glows on cake\nHappy #NationalFruitcakeDay from @ClamBakeSanta",
+    "tag": "NationalFruitcakeDay",
+    "logged_at": "2026-12-27T15:56:56.273321+00:00"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "National Make Cut-Out Snowflakes Day",
+    "haiku": "Paper wings take flight\nSnowy breath on bright soft hands\nColors melt to white\nHappy #NationalMakeCutOutSnowflakesDay from @ClamBakeSanta",
+    "tag": "NationalMakeCutOutSnowflakesDay",
+    "logged_at": "2026-12-27T15:56:56.273321+00:00"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Birthday Louis Pasteur",
+    "haiku": "Gentle mist curls bright\nSteam rises, soft science sings\nJoy warms lab glass glow\n#HappyBirthdayLouisPasteur from @ClamBakeSanta",
+    "tag": "HappyBirthdayLouisPasteur",
+    "logged_at": "2026-12-27T15:56:56.273321+00:00"
+  },
+  {
+    "date": "2026-12-27",
+    "theme": "Birthday Johannes Kepler",
+    "haiku": "Stars dance in the night,\nGold spheres spin in a soft glow,\nMath brings us such light.\n#HappyBirthdayJohannesKepler from @ClamBakeSanta",
+    "tag": "HappyBirthdayJohannesKepler",
+    "logged_at": "2026-12-27T15:56:56.273321+00:00"
   }
 ]
