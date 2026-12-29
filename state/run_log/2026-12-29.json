@@ -1,17 +1,17 @@
 [
   {
-    "timestamp": "2026-11-28T17:37:17.638828+00:00",
-    "date": "2026-11-28",
+    "timestamp": "2026-12-29T17:12:06.594295+00:00",
+    "date": "2026-12-29",
     "themes_found": [
-      "National French Onion Soup Day",
-      "Red Planet Day",
-      "Birthday William Blake",
-      "Birthday Friedrich Engels"
+      "National Pepper Pot Day",
+      "Tick Tock Day",
+      "Birthday Pablo Casals",
+      "Birthday Madame de Pompadour"
     ],
     "haikus_posted": [
       {
-        "theme": "National French Onion Soup Day",
-        "tag": "NationalFrenchOnionSoupDay",
+        "theme": "National Pepper Pot Day",
+        "tag": "NationalPepperPotDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -20,8 +20,8 @@
         ]
       },
       {
-        "theme": "Red Planet Day",
-        "tag": "RedPlanetDay",
+        "theme": "Tick Tock Day",
+        "tag": "TickTockDay",
         "valid_syllables": true,
         "counts": [
           5,
@@ -30,8 +30,8 @@
         ]
       },
       {
-        "theme": "Birthday William Blake",
-        "tag": "HappyBirthdayWilliamBlake",
+        "theme": "Birthday Pablo Casals",
+        "tag": "HappyBirthdayPabloCasals",
         "valid_syllables": true,
         "counts": [
           5,
@@ -40,8 +40,8 @@
         ]
       },
       {
-        "theme": "Birthday Friedrich Engels",
-        "tag": "HappyBirthdayFriedrichEngels",
+        "theme": "Birthday Madame de Pompadour",
+        "tag": "HappyBirthdayMadamedePompadour",
         "valid_syllables": true,
         "counts": [
           5,
