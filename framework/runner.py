@@ -43,6 +43,7 @@ from .models import Event, Result
 from .haiku_log import append_haikus
 from .validation import validate_event, validate_result, ValidationError
 from . import run_log
+from .redact import redact
 
 log = logging.getLogger(__name__)
 
@@ -243,8 +244,9 @@ def run(config: dict, force: bool = False, regenerate: bool = False) -> dict:
                 log.info("Adapter '%s': SKIPPED (returned False — likely missing credentials)",
                          adapter_id)
         except Exception as exc:
-            adapters_failed.append((adapter_id, str(exc)))
-            log.error("Adapter '%s' FAILED: %s", adapter_id, exc)
+            error = redact(exc)  # Can contain a token, and state/ is public
+            adapters_failed.append((adapter_id, error))
+            log.error("Adapter '%s' FAILED: %s", adapter_id, error)
 
     # ── 4. STATE ──────────────────────────────────────────────────────────────
     state.record_run(result)
