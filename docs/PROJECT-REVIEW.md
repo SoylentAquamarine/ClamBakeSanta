@@ -91,8 +91,8 @@ Read every Python file and all 19 workflows. Confirm or reject each of these. Th
 
 ## 3. Email
 
-- [ ] **Subscriber addresses are in this public repo.** Move them somewhere private. The old copies stay in the history unless it is rewritten, so that needs Steve's decision
-- [ ] **A full address is printed to the public log** when sending to it fails (`email_list.py`)
+- [ ] **New subscriber addresses would still go into this public repo.** Move the list somewhere private before inviting anyone. Done 29 December 2026: the owner's address is out of the list and comes from a secret. Steve decided the old copies can stay in the history
+- [x] **A full address is printed to the public log** when sending to it fails (`email_list.py`). Fixed 29 December 2026
 - [ ] **Anyone can sign up someone else** by faking the From line. Ask for a confirming reply first
 - [ ] **A damaged list counts as empty,** so the next change could wipe it (`check_subscriptions.py`)
 - [ ] **A request can be lost.** Mail is marked as read before the change is saved
