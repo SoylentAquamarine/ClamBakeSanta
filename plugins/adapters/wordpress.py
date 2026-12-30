@@ -58,8 +58,7 @@ def _build_post(haiku_records: list[dict], date_str: str, base_url: str) -> tupl
     footer = (
         f'<hr style="margin:2rem 0;border:none;border-top:1px solid #e0d9cc;">'
         f'<p style="color:#666;font-size:0.85rem;text-align:center;">'
-        f'View the full archive at <a href="{base_url}">{base_url}</a><br>'
-        f'Subscribe to the email list: send SUBSCRIBE to clambakesanta@gmail.com</p>'
+        f'View the full archive at <a href="{base_url}">{base_url}</a></p>'
     )
 
     # Clean plain-text excerpt for the WordPress blog index page
