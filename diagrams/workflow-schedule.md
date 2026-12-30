@@ -38,7 +38,8 @@ gantt
 |---|---:|---:|---|---|
 | `generate_monthly.yml` | `0 7 1 * *` | 3 AM, 1st of month | Monthly | Generates next month's `data/ephemeral/` and `data/celestial/` files. Also has manual bootstrap/force inputs. |
 | `check_subscriptions.yml` | `0 8 * * *` | 4 AM | Daily | Workflow exists, but current `check_subscriptions.py` is placeholder/demo code. Real Gmail polling and subscriber maintenance are not yet implemented. |
-| `daily.yml` | `0 9 * * *` | 5 AM | Daily | Runs `python run.py` or `python run.py --force`, generates/caches haikus, runs adapters, updates `docs/` and `state/`, commits changes. |
+| `daily.yml` | `17 9`, `23 13`, `41 17`, `11 21` | 4:17 AM, 8:23 AM, 12:41 PM, 4:11 PM (winter) | 4 times a day | Runs `python run.py`: writes the day's haikus if they aren't there, then sends what isn't in `state/sent/`. Saves to GitHub after each outlet. |
+| `check_day.yml` | `43 2 * * *` | 9:43 PM (winter) | Daily | Runs `scripts/check_day.py`: emails the owner if a haiku or an outlet is missing. |
 | `check_engagement.yml` | `0 22 * * *` | 6 PM | Daily | Fetches recent engagement metrics from platforms with available credentials and stored post IDs. |
 | `weekly_report.yml` | `0 13 * * 0` | 9 AM Sunday | Weekly | Emails ranked engagement report to `REPORT_EMAIL`. |
 
