@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "haikus": [
     {
-      "theme": "National Pepper Pot Day",
-      "haiku": "Spice scent climbs the air\nRed beans dance in bright pots, slow\nFlames sing, joy fills hearts\nHappy #NationalPepperPotDay from @ClamBakeSanta",
-      "tag": "NationalPepperPotDay",
+      "theme": "National Bicarbonate of Soda Day",
+      "haiku": "Bubbles rise, light dance\nPale foam kisses soft warm pan\nJoyful fizz sings bright\nHappy #NationalBicarbonateOfSodaDay from @ClamBakeSanta",
+      "tag": "NationalBicarbonateOfSodaDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Tick Tock Day",
-      "haiku": "Clock hands spin bright now\nSoft chiming fills the warm air\nTime dances with light\nHappy #TickTockDay from @ClamBakeSanta",
-      "tag": "TickTockDay",
+      "theme": "Festival of Enormous Changes at the Last Minute",
+      "haiku": "Bright lights swirl, soft glow\nColors burst, night air bright warm\nJoy rides on drums bright\nHappy #FestivalOfEnormousChangesAtTheLastMinute from @ClamBakeSanta",
+      "tag": "FestivalOfEnormousChangesAtTheLastMinute",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Pablo Casals",
-      "haiku": "Soft bells echo bright\nGentle wind carries soft song\nJoy drifts like morning\n#HappyBirthdayPabloCasals from @ClamBakeSanta",
-      "tag": "HappyBirthdayPabloCasals",
+      "theme": "Birthday Tiger Woods",
+      "haiku": "Tiger swings at dawn\nGreen grass hums, sky bright, ball rolls\nJoy roars, cheers rise wild\n#HappyBirthdayTigerWoods from @ClamBakeSanta",
+      "tag": "HappyBirthdayTigerWoods",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,20 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Madame de Pompadour",
-      "haiku": "Velvet dawn whispers\nCandlelight drifts soft on silk\nJoy blooms in gild glass\n#HappyBirthdayMadamedePompadour from @ClamBakeSanta",
-      "tag": "HappyBirthdayMadamedePompadour",
+      "theme": "Birthday Rudyard Kipling",
+      "haiku": "Crimson leaves flutter\nBeneath moon, tales unfold soft\nWarm ink drips sunrise\n#HappyBirthdayRudyardKipling from @ClamBakeSanta",
+      "tag": "HappyBirthdayRudyardKipling",
+      "syllable_counts": [
+        5,
+        7,
+        5
+      ],
+      "valid_syllables": true
+    },
+    {
+      "theme": "Last Quarter Moon",
+      "haiku": "Crimson sky sighs low\nCrisp breeze carries silver glow\nNight hums gentle, bright\nHappy #LastQuarterMoon from @ClamBakeSanta",
+      "tag": "LastQuarterMoon",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +58,12 @@
     }
   ],
   "themes": [
-    "National Pepper Pot Day",
-    "Tick Tock Day",
-    "Birthday Pablo Casals",
-    "Birthday Madame de Pompadour"
+    "National Bicarbonate of Soda Day",
+    "Festival of Enormous Changes at the Last Minute",
+    "Birthday Tiger Woods",
+    "Birthday Rudyard Kipling",
+    "Last Quarter Moon"
   ],
-  "content": "Spice scent climbs the air\nRed beans dance in bright pots, slow\nFlames sing, joy fills hearts\nHappy #NationalPepperPotDay from @ClamBakeSanta\n\nClock hands spin bright now\nSoft chiming fills the warm air\nTime dances with light\nHappy #TickTockDay from @ClamBakeSanta\n\nSoft bells echo bright\nGentle wind carries soft song\nJoy drifts like morning\n#HappyBirthdayPabloCasals from @ClamBakeSanta\n\nVelvet dawn whispers\nCandlelight drifts soft on silk\nJoy blooms in gild glass\n#HappyBirthdayMadamedePompadour from @ClamBakeSanta",
-  "saved_at": "2026-12-29T16:59:50.448492+00:00"
+  "content": "Bubbles rise, light dance\nPale foam kisses soft warm pan\nJoyful fizz sings bright\nHappy #NationalBicarbonateOfSodaDay from @ClamBakeSanta\n\nBright lights swirl, soft glow\nColors burst, night air bright warm\nJoy rides on drums bright\nHappy #FestivalOfEnormousChangesAtTheLastMinute from @ClamBakeSanta\n\nTiger swings at dawn\nGreen grass hums, sky bright, ball rolls\nJoy roars, cheers rise wild\n#HappyBirthdayTigerWoods from @ClamBakeSanta\n\nCrimson leaves flutter\nBeneath moon, tales unfold soft\nWarm ink drips sunrise\n#HappyBirthdayRudyardKipling from @ClamBakeSanta\n\nCrimson sky sighs low\nCrisp breeze carries silver glow\nNight hums gentle, bright\nHappy #LastQuarterMoon from @ClamBakeSanta",
+  "saved_at": "2026-12-30T05:20:17.958882+00:00"
 }
