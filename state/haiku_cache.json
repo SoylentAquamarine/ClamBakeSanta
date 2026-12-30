@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "haikus": [
     {
-      "theme": "National Pepper Pot Day",
-      "haiku": "Spice scent climbs the air\nRed beans dance in bright pots, slow\nFlames sing, joy fills hearts\nHappy #NationalPepperPotDay from @ClamBakeSanta",
-      "tag": "NationalPepperPotDay",
+      "theme": "National Bicarbonate of Soda Day",
+      "haiku": "Bubbles rise, soft snow\nSteam paints bright laughter in air\nJoyful fizz sings low\nHappy #NationalBicarbonateOfSodaDay from @Clam",
+      "tag": "NationalBicarbonateOfSodaDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Tick Tock Day",
-      "haiku": "Clock hands spin bright now\nSoft chiming fills the warm air\nTime dances with light\nHappy #TickTockDay from @ClamBakeSanta",
-      "tag": "TickTockDay",
+      "theme": "Birthday Tiger Woods",
+      "haiku": "Sunlit swing echoes\nBirds cheer, green fairways glow bright\nJoy rides summer air\n#HappyBirthdayTigerWoods from @ClamBakeSanta",
+      "tag": "HappyBirthdayTigerWoods",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Pablo Casals",
-      "haiku": "Soft bells echo bright\nGentle wind carries soft song\nJoy drifts like morning\n#HappyBirthdayPabloCasals from @ClamBakeSanta",
-      "tag": "HappyBirthdayPabloCasals",
+      "theme": "Birthday Rudyard Kipling",
+      "haiku": "Candles flicker bright\nPages turn with warm soft wind\nStories rise like glow\n#HappyBirthdayRudyardKipling from @ClamBakeSanta",
+      "tag": "HappyBirthdayRudyardKipling",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Madame de Pompadour",
-      "haiku": "Velvet dawn whispers\nCandlelight drifts soft on silk\nJoy blooms in gild glass\n#HappyBirthdayMadamedePompadour from @ClamBakeSanta",
-      "tag": "HappyBirthdayMadamedePompadour",
+      "theme": "Last Quarter Moon",
+      "haiku": "Pale white slice of light,\nCool crisp air feels fresh and clean,\nNight is calm and clear.\nHappy #LastQuarterMoon from @ClamBakeSanta",
+      "tag": "LastQuarterMoon",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,12 @@
     }
   ],
   "themes": [
-    "National Pepper Pot Day",
-    "Tick Tock Day",
-    "Birthday Pablo Casals",
-    "Birthday Madame de Pompadour"
+    "National Bicarbonate of Soda Day",
+    "Festival of Enormous Changes at the Last Minute",
+    "Birthday Tiger Woods",
+    "Birthday Rudyard Kipling",
+    "Last Quarter Moon"
   ],
-  "content": "Spice scent climbs the air\nRed beans dance in bright pots, slow\nFlames sing, joy fills hearts\nHappy #NationalPepperPotDay from @ClamBakeSanta\n\nClock hands spin bright now\nSoft chiming fills the warm air\nTime dances with light\nHappy #TickTockDay from @ClamBakeSanta\n\nSoft bells echo bright\nGentle wind carries soft song\nJoy drifts like morning\n#HappyBirthdayPabloCasals from @ClamBakeSanta\n\nVelvet dawn whispers\nCandlelight drifts soft on silk\nJoy blooms in gild glass\n#HappyBirthdayMadamedePompadour from @ClamBakeSanta",
-  "saved_at": "2026-12-29T16:59:50.448492+00:00"
+  "content": "Bubbles rise, soft snow\nSteam paints bright laughter in air\nJoyful fizz sings low\nHappy #NationalBicarbonateOfSodaDay from @Clam\n\nSunlit swing echoes\nBirds cheer, green fairways glow bright\nJoy rides summer air\n#HappyBirthdayTigerWoods from @ClamBakeSanta\n\nCandles flicker bright\nPages turn with warm soft wind\nStories rise like glow\n#HappyBirthdayRudyardKipling from @ClamBakeSanta\n\nPale white slice of light,\nCool crisp air feels fresh and clean,\nNight is calm and clear.\nHappy #LastQuarterMoon from @ClamBakeSanta",
+  "saved_at": "2026-12-30T17:18:04.349405+00:00"
 }
