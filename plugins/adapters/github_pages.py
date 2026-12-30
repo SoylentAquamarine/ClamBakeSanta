@@ -4,14 +4,15 @@ github_pages — Adapter plugin.
 Writes static HTML and RSS to docs/ so GitHub Pages can serve the site.
 
 Produces / updates:
-  docs/daily.html               — today's haikus (replaces index.html so the
-                                  static project homepage can live at index.html)
+  docs/index.html               — front page, with today's haikus on it
+  docs/daily.html               — today's haikus on their own
   docs/archives/YYYY-MM-DD.html — permanent per-day archive page
   docs/archives/index.html      — auto-updated list of all archive links
   docs/feed.xml                 — RSS 2.0 feed (last 30 days)
 
 GitHub Pages serves docs/ when enabled in repo settings.
-Every git commit by the workflow = instant site update.
+The look is in docs/style.css. After changing this file, run
+scripts/rebuild_site.py to redo every page. It posts nothing.
 """
 from __future__ import annotations
 import html as html_lib
@@ -24,119 +25,88 @@ from framework.adapters.base import BaseAdapter
 from framework.models import Result
 
 
-def _page(title: str, body: str, site_title: str, base_url: str) -> str:
-    """Render a full HTML page with consistent nav and styling."""
+# Where to follow. Change it here and every page follows.
+FOLLOW = [
+    ("Bluesky", "https://bsky.app/profile/clambakesanta.bsky.social"),
+    ("Mastodon", "https://mastodon.social/@ClamBakeSanta"),
+    ("Tumblr", "https://www.tumblr.com/clambakesanta"),
+    ("Telegram", "https://t.me/clambakesanta"),
+    ("WordPress", "https://clambakesanta.wordpress.com"),
+]
+REPO = "https://github.com/SoylentAquamarine/ClamBakeSanta"
+
+_SHORE = (
+    '<svg class="shore" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true">'
+    '<path fill="currentColor" d="M0 44V22C110 4 210 2 330 16S560 40 690 26 900 2 1010 8'
+    's140 16 190 14V44Z"/></svg>'
+)
+
+
+def _long_date(date_str: str) -> str:
+    """2026-12-29 -> Tuesday, December 29, 2026"""
+    try:
+        d = datetime.strptime(date_str, "%Y-%m-%d")
+    except ValueError:
+        return date_str
+    return f"{d:%A}, {d:%B} {d.day}, {d.year}"
+
+
+def _page(title: str, body: str, site_title: str, root: str = "",
+          current: str = "", hero: str = "") -> str:
+    """
+    One page of the site. The look is in docs/style.css.
+
+    root    : "" for pages in docs/, "../" for pages in docs/archives/
+    current : which link in the top bar is this page
+    hero    : extra content for the sea at the top (front page only)
+    """
+    def link(href: str, text: str, name: str) -> str:
+        here = ' aria-current="page"' if name == current else ""
+        return f'<a href="{root}{href}"{here}>{text}</a>'
+
     safe_title = html_lib.escape(title)
-    safe_site = html_lib.escape(site_title)
+    description = "A haiku for every odd holiday and birthday, every day."
+    home_class = ' class="home"' if hero else ""
+    # The front page already has the name in large letters
+    name = "" if hero else f'<a class="name" href="{root or "./"}">{html_lib.escape(site_title)}</a>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{safe_title}</title>
-  <style>
-    :root {{
-      --bg: #fdfaf5;
-      --card: #ffffff;
-      --accent: #2c6e49;
-      --text: #1a1a2e;
-      --muted: #666;
-      --border: #e0d9cc;
-    }}
-    * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-    body {{
-      background: var(--bg);
-      color: var(--text);
-      font-family: Georgia, 'Times New Roman', serif;
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 2rem 1.5rem;
-      line-height: 1.7;
-    }}
-    header {{
-      text-align: center;
-      margin-bottom: 2rem;
-      padding-bottom: 1rem;
-      border-bottom: 2px solid var(--border);
-    }}
-    header h1 {{ font-size: 2rem; color: var(--accent); }}
-    header p {{ color: var(--muted); font-style: italic; margin-top: 0.3rem; }}
-    nav {{ margin: 1rem 0; text-align: center; }}
-    nav a {{
-      color: var(--accent);
-      text-decoration: none;
-      margin: 0 0.8rem;
-      font-family: Arial, sans-serif;
-      font-size: 0.9rem;
-    }}
-    nav a:hover {{ text-decoration: underline; }}
-    .haiku-card {{
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-    }}
-    .haiku-card h2 {{
-      font-size: 1rem;
-      color: var(--muted);
-      font-family: Arial, sans-serif;
-      margin-bottom: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }}
-    .haiku-text {{
-      font-size: 1.15rem;
-      white-space: pre-line;
-      line-height: 2;
-    }}
-    .hashtag {{ color: var(--accent); font-size: 0.9rem; margin-top: 0.5rem; font-family: Arial, sans-serif; }}
-    .empty {{ text-align: center; color: var(--muted); padding: 3rem 0; font-style: italic; }}
-    ul.archive-list {{ list-style: none; }}
-    ul.archive-list li {{ padding: 0.4rem 0; border-bottom: 1px solid var(--border); }}
-    ul.archive-list a {{ color: var(--accent); text-decoration: none; font-family: Arial, sans-serif; }}
-    ul.archive-list a:hover {{ text-decoration: underline; }}
-    footer {{
-      margin-top: 3rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      font-family: Arial, sans-serif;
-    }}
-  </style>
+  <meta name="description" content="{description}">
+  <meta property="og:title" content="{safe_title}">
+  <meta property="og:description" content="{description}">
+  <meta property="og:image" content="https://soylentaquamarine.github.io/ClamBakeSanta/santa_clambake.png">
+  <link rel="icon" href="{root}santa_clambake.png">
+  <link rel="alternate" type="application/rss+xml" title="{html_lib.escape(site_title)}" href="{root}feed.xml">
+  <link rel="stylesheet" href="{root}style.css">
 </head>
-<body>
-  <header>
-    <img src="{base_url}/santa_clambake.png" alt="Santa at a clam bake"
-         style="width:180px;height:180px;object-fit:cover;border-radius:50%;margin-bottom:1rem;display:block;margin-left:auto;margin-right:auto;">
-    <h1>{safe_site}</h1>
-    <p>Daily haikus for today's holidays and birthdays</p>
+<body{home_class}>
+  <header class="sea">
+    <nav class="wrap bar" aria-label="Main">
+      {name}
+      {link("daily.html", "Today", "today")}
+      {link("archives/", "Past days", "archive")}
+      {link("feed.xml", "RSS", "rss")}
+    </nav>
+    {hero}
+    {_SHORE}
   </header>
-  <nav>
-    <a href="{base_url}/">Home</a>
-    <a href="{base_url}/daily.html">Today</a>
-    <a href="{base_url}/archives/">Archive</a>
-    <a href="{base_url}/feed.xml">RSS Feed</a>
-  </nav>
-  {body}
-  <footer>
-    © {datetime.now().year} Clam Bake Santa &nbsp;·&nbsp;
-    Powered by GitHub Actions + GitHub Models &nbsp;·&nbsp;
-    <a href="{base_url}/feed.xml" style="color:inherit">RSS</a>
-  </footer>
+{body}
 </body>
-</html>"""
+</html>
+"""
 
 
 def _render_haiku_cards(haiku_records: list[dict]) -> str:
+    """The class names here are also read by _write_rss, so keep them."""
     if not haiku_records:
-        return '<p class="empty">🌊 The tide is quiet today. No holidays found.</p>'
+        return "<p>No haikus were written for this day.</p>"
     parts = []
     for rec in haiku_records:
         raw_theme = rec["theme"]
-        # Prefix birthday themes with "Happy" so the card reads "HAPPY BIRTHDAY ..."
         display_theme = (
             f"Happy {raw_theme}" if raw_theme.lower().startswith("birthday") else raw_theme
         )
@@ -152,7 +122,54 @@ def _render_haiku_cards(haiku_records: list[dict]) -> str:
             f'<div class="hashtag">{hashtag_line}</div>'
             f'</div>'
         )
-    return "\n".join(parts)
+    return '<div class="poems">\n' + "\n".join(parts) + "\n</div>"
+
+
+def _day_page(cards: str, date_str: str, site_title: str, root: str, current: str) -> str:
+    body = (
+        f'  <main class="wrap">\n<h1 class="date">{html_lib.escape(_long_date(date_str))}</h1>\n'
+        f'{cards}\n<p class="more"><a href="{root}archives/">See past days</a></p>\n  </main>'
+    )
+    title = f"{_long_date(date_str)} | {site_title}"
+    return _page(title, body, site_title, root, current)
+
+
+def _home_page(cards: str, date_str: str, site_title: str) -> str:
+    follow = "\n".join(f'<li><a href="{url}">{name}</a></li>' for name, url in FOLLOW)
+    hero = f"""<div class="wrap hero">
+      <img src="santa_clambake.png" width="512" height="512"
+           alt="Painting of Santa in his red suit, sitting on a beach beside a grill full of clams">
+      <div class="words">
+        <h1>{html_lib.escape(site_title)}</h1>
+        <p>Santa has the rest of the year off. He spends it at the beach, writing a haiku for every odd holiday.</p>
+      </div>
+    </div>"""
+    body = f"""  <main class="wrap">
+    <h2 class="date">{html_lib.escape(_long_date(date_str))}</h2>
+{cards}
+    <p class="more"><a href="archives/">See past days</a></p>
+  </main>
+  <footer class="deep">
+    <div class="wrap">
+      <div class="about">
+        <section>
+          <h2>Follow along</h2>
+          <ul>
+{follow}
+<li><a href="feed.xml">RSS</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Who really writes these?</h2>
+          <p>An AI does. It doesn't pick the subjects, though. Those come from lists of holidays, birthdays and events in the night sky.</p>
+          <p>A program counts the syllables, 5-7-5, and sends most mistakes back for another try. Then it posts the day's poems by itself.</p>
+          <p><a href="{REPO}">See how it's built</a></p>
+        </section>
+      </div>
+      <p class="small">Made by Steve Pleasants. Running since April 2026.</p>
+    </div>
+  </footer>"""
+    return _page(f"{site_title}: a haiku for every odd holiday", body, site_title, hero=hero)
 
 
 @register("adapters", "github_pages")
@@ -172,52 +189,46 @@ class GitHubPagesAdapter(BaseAdapter):
         date_str = result.event.date_str
         haiku_records = result.metadata.get("haikus", [])
 
-        # ── daily.html ────────────────────────────────────────────────────────
         cards = _render_haiku_cards(haiku_records)
-        date_label = html_lib.escape(date_str)
-        body = f"<p style='text-align:center;color:var(--muted);font-family:Arial,sans-serif;margin-bottom:1rem'>{date_label}</p>\n{cards}"
+
+        # ── index.html and daily.html ─────────────────────────────────────────
+        (out_dir / "index.html").write_text(
+            _home_page(cards, date_str, site_title), encoding="utf-8")
         (out_dir / "daily.html").write_text(
-            _page(site_title, body, site_title, base_url),
-            encoding="utf-8",
-        )
+            _day_page(cards, date_str, site_title, "", "today"), encoding="utf-8")
 
         # ── archives/YYYY-MM-DD.html ──────────────────────────────────────────
-        archive_body = (
-            f"<h2 style='text-align:center;margin-bottom:1.5rem'>"
-            f"Haikus for {html_lib.escape(date_str)}</h2>\n"
-            + _render_haiku_cards(haiku_records)
-        )
         (archives_dir / f"{date_str}.html").write_text(
-            _page(f"{site_title} — {date_str}", archive_body, site_title, base_url),
-            encoding="utf-8",
-        )
+            _day_page(cards, date_str, site_title, "../", ""), encoding="utf-8")
 
         # ── archives/index.html ───────────────────────────────────────────────
-        self._update_archive_index(archives_dir, site_title, base_url)
+        self._update_archive_index(archives_dir, site_title)
 
         # ── feed.xml ──────────────────────────────────────────────────────────
         self._write_rss(out_dir, archives_dir, site_title, base_url)
 
         return True
 
-    def _update_archive_index(
-        self, archives_dir: pathlib.Path, site_title: str, base_url: str
-    ) -> None:
-        files = sorted(
-            [p for p in archives_dir.glob("*.html") if p.stem != "index"],
-            key=lambda p: p.stem,
-            reverse=True,
-        )
-        items = "".join(
-            f'<li><a href="{html_lib.escape(p.name)}">{html_lib.escape(p.stem)}</a></li>'
-            for p in files
-        )
-        body = (
-            "<h2 style='margin-bottom:1rem'>All Haiku Archives</h2>"
-            f"<ul class='archive-list'>{items}</ul>"
-        )
+    def _update_archive_index(self, archives_dir: pathlib.Path, site_title: str) -> None:
+        """Every day with haikus, newest month first."""
+        months: dict[str, list[datetime]] = {}
+        for p in sorted(archives_dir.glob("????-??-??.html"), reverse=True):
+            try:
+                day = datetime.strptime(p.stem, "%Y-%m-%d")
+            except ValueError:
+                continue
+            months.setdefault(f"{day:%B} {day.year}", []).append(day)
+
+        sections = []
+        for month, days in months.items():
+            items = "".join(
+                f'<li><a href="{d:%Y-%m-%d}.html" aria-label="{d:%B} {d.day}, {d.year}">{d.day}</a></li>'
+                for d in reversed(days)
+            )
+            sections.append(f'<section class="month"><h2>{month}</h2><ul class="days">{items}</ul></section>')
+        body = '  <main class="wrap">\n<h1 class="date">Past days</h1>\n' + "\n".join(sections) + "\n  </main>"
         (archives_dir / "index.html").write_text(
-            _page(f"{site_title} — Archives", body, site_title, base_url),
+            _page(f"Past days | {site_title}", body, site_title, "../", "archive"),
             encoding="utf-8",
         )
 

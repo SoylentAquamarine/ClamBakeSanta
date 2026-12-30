@@ -1,0 +1,79 @@
+/* The whole site is one beach: sea at the top, sand below.
+   Colours come from the painting. */
+@font-face { font-family: Caprasimo; src: url(fonts/caprasimo.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url(fonts/alegreya-sans.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; font-weight: 700; src: url(fonts/alegreya-sans-bold.woff2) format("woff2"); font-display: swap; }
+
+:root {
+  --sea: #1d5658;
+  --sea-deep: #133f42;
+  --foam: #ffffff;
+  --sand: #f3dcb0;
+  --suit: #a3201b;
+  --ink: #2b2118;
+  --display: Caprasimo, "Cooper Black", Georgia, serif;
+  --text: "Alegreya Sans", "Gill Sans", "Trebuchet MS", sans-serif;
+  --page: 66rem;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--sand); color: var(--ink); font: 1.25rem/1.55 var(--text); }
+a { color: var(--suit); text-underline-offset: .15em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--suit); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.15; text-wrap: balance; }
+.wrap { max-width: var(--page); margin-inline: auto; padding-inline: 1.5rem; }
+
+/* Sea */
+.sea { background: var(--sea); color: var(--foam); }
+.sea a { color: inherit; }
+.sea :focus-visible { outline-color: var(--foam); }
+.bar { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; padding-block: 1.1rem; }
+.bar a { text-decoration: none; padding-block: .25rem; }
+.bar a:hover, .bar a[aria-current] { text-decoration: underline; }
+.bar .name { font-family: var(--display); margin-right: auto; }
+.shore { display: block; width: 100%; height: 2.75rem; background: var(--sea); color: var(--sand); }
+
+/* Front page: Santa sits where the sea meets the sand */
+.hero { display: grid; grid-template-columns: minmax(0, 26rem) 1fr; gap: 3.5rem; align-items: center; padding-top: 1.5rem; }
+.hero img { display: block; width: 100%; height: auto; border: .7rem solid var(--foam); position: relative; z-index: 1; margin-bottom: -5.5rem; }
+.hero h1 { font-size: clamp(3rem, 7.2vw, 5.25rem); line-height: .98; }
+.hero p { font-size: 1.5rem; line-height: 1.4; max-width: 26ch; margin-top: 1.25rem; }
+.home main { padding-top: 5.5rem; }
+
+/* Poems */
+main { padding-block: 2.5rem 4rem; }
+.date { font-size: 2.25rem; color: var(--sea-deep); }
+.poems { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2.75rem 3.5rem; margin-top: 2rem; }
+.haiku-card h2 { font-size: 1.35rem; color: var(--suit); margin-bottom: .5rem; }
+.haiku-text { font-size: 1.6rem; line-height: 1.45; white-space: pre-line; }
+.hashtag { display: none; } /* The RSS code looks for it, so it stays in the page */
+.more { margin-top: 2.5rem; }
+
+/* Follow, and how it works */
+.about { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2.75rem 3.5rem; }
+.about h2 { font-size: 1.75rem; margin-bottom: .75rem; }
+.about p { max-width: 38ch; }
+.about p + p { margin-top: .75rem; }
+.about ul { list-style: none; padding: 0; columns: 2; max-width: 24rem; }
+.about li { padding-block: .3rem; }
+.deep { background: var(--sea-deep); color: var(--foam); padding-block: 3.5rem 3rem; }
+.deep a { color: inherit; }
+.deep :focus-visible { outline-color: var(--foam); }
+.small { font-size: 1.05rem; margin-top: 3rem; }
+
+/* Archive */
+.month { margin-top: 2.25rem; }
+.month h2 { font-size: 1.5rem; color: var(--sea-deep); }
+.days { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
+.days a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--foam); text-decoration: none; font-weight: 700; }
+.days a:hover { background: var(--suit); color: var(--foam); }
+
+@media (max-width: 52rem) {
+  .hero { grid-template-columns: 1fr; gap: 1.75rem; }
+  .hero h1 { font-size: clamp(2.75rem, 14vw, 4.5rem); }
+  .hero .words { order: -1; }
+  .hero img { max-width: 24rem; margin-bottom: -3.5rem; }
+  .home main { padding-top: 3.75rem; }
+  .bar .name { width: 100%; }
+  .haiku-text { font-size: 1.4rem; }
+}
