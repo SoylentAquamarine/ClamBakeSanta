@@ -181,7 +181,13 @@ def problems(days: list[dict], end: date) -> list[str]:
             code = re.search(r"\b([45]\d\d) (?:Client|Server) Error: ([A-Za-z ]+?)(?: for|$)", error)
             why = f"{code[2]} ({code[1]})" if code else "the connection was dropped" if "onnection" in error else error[:80]
             sent, wanted = d["posts"].get(outlet, 0), len(d["haikus"])
-            part = f" {sent} of {wanted} got out." if outlet not in ("wordpress", "github_pages", "email_list") else ""
+            done = _read(STATE / "sent" / f"{d['day']}.json", {}).get("sent", {}).get(outlet, {})
+            if "_all" in done or (wanted and len(done) >= wanted):
+                part = " A later run sent the rest."
+            elif outlet in ("wordpress", "github_pages", "email_list"):
+                part = ""
+            else:
+                part = f" {sent} of {wanted} got out."
             found.append(f"<b>{OUTLETS.get(outlet, outlet)} failed on {short(d['day'])}:</b> {e(why)}.{part}")
         if d["blocked"]:
             found.append(f"<b>A subject was skipped on {short(d['day'])}:</b> {e(', '.join(d['blocked']))}. No haiku passed the check.")
@@ -190,8 +196,8 @@ def problems(days: list[dict], end: date) -> list[str]:
 
 def suggestion(now: dict, issues: list[str], people: dict) -> str:
     """One thing worth doing, from the numbers. The first that applies."""
-    if any("failed on" in i for i in issues):
-        return "Make the bot retry an outlet that fails. Today a failed post is lost for good."
+    if any("failed on" in i and "later run" not in i for i in issues):
+        return "Look at the outlet that failed. The bot tries several times a day, so this one needs a person."
     if now["missed"]:
         return "Find out why days are being missed. An outside check later in the day would catch it."
     silent = [OUTLETS[p] for p, c in now["outlets"].items() if c["posts"] and not c["total"] and p != "telegram"]

@@ -28,6 +28,7 @@ import time
 
 import requests
 
+from framework import http
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
@@ -56,6 +57,8 @@ class MastodonAdapter(BaseAdapter):
     Skips gracefully if credentials are not configured.
     """
 
+    per_haiku = True
+
     def publish(self, result: Result) -> bool:
         instance_url = os.environ.get("MASTODON_INSTANCE_URL", "").rstrip("/")
         access_token = os.environ.get("MASTODON_ACCESS_TOKEN", "").strip()
@@ -76,13 +79,15 @@ class MastodonAdapter(BaseAdapter):
 
         for rec in haiku_records:
             toot = _format_toot(rec, result.event.date_str)
-            resp = requests.post(
+            resp = http.post(
                 endpoint,
                 data={"status": toot, "visibility": "public"},
-                headers=headers,
+                # Mastodon ignores a second post with the same key
+                headers={**headers, "Idempotency-Key": f"{result.event.date_str}-{rec.get('tag', '')}"},
                 timeout=15,
             )
             resp.raise_for_status()
+            self.sent(rec)
             resp_data = resp.json()
             # Save post ID/URL for engagement tracking
             try:

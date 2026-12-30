@@ -3,8 +3,11 @@ Main execution loop — the only place that wires all four layers together.
 
 Pipeline
 --------
-  Source  ──► validate_event ──► Engine (or cache) ──► validate_result ──► Adapters ──► State
-       produces Event                 transforms                  publishes
+  make :  Source -> Engine -> check the count -> save
+  post :  for each outlet: send what the ledger doesn't have, mark it, save
+  check:  a separate job, scripts/check_day.py
+
+It is safe to run several times a day. Each run only does what is missing.
 
 The runner contains ZERO business logic.  It knows:
   - how to load plugins
@@ -34,13 +37,16 @@ from __future__ import annotations
 import importlib
 import json
 import logging
+import os
 import pathlib
+import subprocess
 from datetime import datetime, timezone
 
 from .registry import get_plugin
 from .state.json_store import JsonStateStore
 from .models import Event, Result
 from .haiku_log import append_haikus
+from .ledger import WHOLE_DAY, Ledger
 from .validation import validate_event, validate_result, ValidationError
 from . import run_log
 from .redact import redact
@@ -120,172 +126,164 @@ def _result_from_cache(event: Event, engine_id: str, cache: dict) -> Result:
     )
 
 
-def run(config: dict, force: bool = False, regenerate: bool = False) -> dict:
-    """
-    Execute one full run of the framework pipeline.
-
-    Parameters
-    ----------
-    config     : parsed config.yml as a dict
-    force      : if True, skip the deduplication check (run even if already ran today)
-    regenerate : if True, call the AI engine even if a cache exists for today
-
-    Returns
-    -------
-    dict with keys: date, engine, adapters_ok, adapters_failed, skipped
-    """
-    _load_plugins(config)
-
-    state = JsonStateStore(config.get("state_dir", "state"))
-
-    # ── 1. SOURCE ─────────────────────────────────────────────────────────────
-    # Ask the source plugin "what is happening today?"
-    # It reads data files and returns a standardized Event object.
-    source_id = config["source"]
-    source    = get_plugin("sources", source_id)(config)
-    event     = source.produce()
-
-    # Guard: make sure the source gave us a well-formed Event before we proceed.
-    # A bad Event (missing date, wrong type, etc.) means nothing downstream works.
+def _produce(config: dict) -> Event:
+    """Ask the source what today is about."""
+    event = get_plugin("sources", config["source"])(config).produce()
     try:
         validate_event(event)
     except ValidationError as exc:
         raise RuntimeError(str(exc)) from exc
+    return event
 
-    # Deduplication: if we already ran successfully for this date, bail out early
-    # unless --force was passed.  This prevents double-posting on re-runs.
-    if not force and state.already_ran_today(event.date_str):
-        log.info("Already ran for %s — skipping. Pass --force to override.", event.date_str)
-        return {"date": event.date_str, "skipped": True, "engine": config.get("engine", "")}
 
-    themes_found = event.payload.get("themes", [])
-    log.info("Run starting | date=%s source=%s", event.date_str, source_id)
-    log.info("Themes found (%d): %s", len(themes_found), themes_found)
+def _checkpoint(message: str) -> None:
+    """
+    Save to GitHub now, if this is the real daily run (CBS_SAVE=1).
 
-    # ── 2. ENGINE (or cache) ──────────────────────────────────────────────────
-    engine_id = config["engine"]
-    cache     = None if regenerate else _load_cache(config, event.date_str)
+    If it can't be saved the run stops here. Posting on without a record is how
+    things get posted twice.
+    """
+    if os.environ.get("CBS_SAVE") == "1":
+        subprocess.run(["bash", "scripts/save_state.sh", message, "docs", "state"], check=True)
 
-    if cache:
-        result = _result_from_cache(event, engine_id, cache)
-        haiku_count = len(result.metadata.get("haikus", []))
-        log.info("Using cached haikus for %s (%d haiku(s)) — skipping AI call",
-                 event.date_str, haiku_count)
-    else:
-        engine = get_plugin("engines", engine_id)(config)
-        result = engine.process(event)
 
-        haikus          = result.metadata.get("haikus", [])
-        writers_block   = result.metadata.get("writers_block", [])
-        haiku_count     = len(haikus)
+# ── Step 1 ────────────────────────────────────────────────────────────────────
 
-        log.info("Engine '%s': %d/%d haiku(s) generated — %d writer's block",
-                 engine_id, haiku_count, len(themes_found), len(writers_block))
+def make(config: dict, event: Event, regenerate: bool = False) -> Result | None:
+    """
+    Today's haikus: the ones already written, or new ones. Posts nothing.
 
-        if writers_block:
-            for wb in writers_block:
-                log.warning("Writer's block: skipped theme=%r after %d attempt(s)",
-                            wb["theme"], wb["attempts"])
+    Returns None if no haiku was good enough. Nothing is marked as done then,
+    so the next run tries again.
+    """
+    cache = None if regenerate else _load_cache(config, event.date_str)
+    if cache and cache.get("haikus"):
+        log.info("Today's %d haiku(s) are already written", len(cache["haikus"]))
+        return _result_from_cache(event, config["engine"], cache)
 
-        if not haikus:
-            log.error("No haikus generated — writer's block on all themes. "
-                      "Run will be marked complete to prevent re-posting attempts.")
-            from .alerts import send_failure_alert
-            send_failure_alert(
-                subject=f"⚠️ ClamBakeSanta: 0 haikus posted for {event.date_str}",
-                body_lines=[
-                    f"No haikus were generated for {event.date_str}.",
-                    f"Themes attempted: {', '.join(themes_found) or '(none)'}",
-                    "",
-                    "Every theme (including the fallback) hit writer's block — "
-                    "check state/writers_block/ and the Actions log for the "
-                    "'API error' lines to see what the AI backend returned.",
-                ],
-            )
-
-        # Save cache and haiku log (even if empty — marks the run as attempted).
-        _save_cache(config, result)
-        if haikus:
-            append_haikus(config, event.date_str, haikus)
-
-    # Guard: make sure the engine (or cache restore) gave us a valid Result.
-    # An invalid Result here means we'd post garbage to every platform — stop now.
+    result = get_plugin("engines", config["engine"])(config).process(event)
+    haikus = result.metadata.get("haikus", [])
+    good = [h for h in haikus if h.get("valid_syllables", True)]
+    if len(good) < len(haikus):
+        log.warning("Left out %d haiku(s) with the wrong count", len(haikus) - len(good))
+        result.metadata["haikus"] = good
+        result = Result(event=event, engine_id=result.engine_id,
+                        content="\n\n".join(h["haiku"] for h in good), metadata=result.metadata)
+    if not good:
+        log.error("No haiku was good enough. The next run will try again.")
+        return None
     try:
         validate_result(result)
     except ValidationError as exc:
         raise RuntimeError(str(exc)) from exc
+    _save_cache(config, result)
+    append_haikus(config, event.date_str, good)
+    return result
 
-    # ── 3. ADAPTERS ───────────────────────────────────────────────────────────
-    # Run each output channel in the order listed in config.yml.
-    # Adapters are independent — one failure never stops the others.
-    # Missing credentials → the adapter returns False (skipped silently).
-    adapters_ok: list[str] = []
-    adapters_failed: list[tuple[str, str]] = []
 
-    for adapter_id in config.get("adapters", []):
-        # Paranoia check: validate the result hasn't been accidentally mutated
-        # between adapters.  This should never fail, but if it does, we want
-        # a clear error rather than a silent bad post.
+# ── Step 2 ────────────────────────────────────────────────────────────────────
+
+def post(config: dict, result: Result, force: bool = False) -> tuple[list[str], list[tuple[str, str]]]:
+    """
+    Send what hasn't been sent. Returns (outlets that worked, outlets that failed).
+
+    Each haiku is marked the moment it is out, and the record is saved to
+    GitHub after every outlet.
+    """
+    date_str = result.event.date_str
+    haikus = result.metadata.get("haikus", [])
+    ledger = Ledger(config, date_str)
+    ok: list[str] = []
+    failed: list[tuple[str, str]] = []
+
+    for name in config.get("adapters", []):
         try:
-            validate_result(result)
-        except ValidationError as exc:
-            msg = f"Result corrupted before adapter '{adapter_id}': {exc}"
-            adapters_failed.append((adapter_id, msg))
-            log.error(msg)
+            adapter = get_plugin("adapters", name)(config)
+        except Exception as exc:
+            failed.append((name, redact(exc)))
+            log.error("Outlet '%s' could not be loaded: %s", name, redact(exc))
             continue
+        adapter.name, adapter.ledger = name, ledger
 
+        todo = haikus
+        if not force:
+            if adapter.per_haiku:
+                todo = [h for h in haikus if not ledger.is_sent(name, h.get("tag", ""))]
+                if not todo:
+                    continue
+            elif ledger.is_sent(name):
+                continue
+            if ledger.given_up(name):
+                log.warning("Outlet '%s' has failed too often today. Leaving it", name)
+                continue
+
+        part = Result(event=result.event, engine_id=result.engine_id, content=result.content,
+                      metadata={**result.metadata, "haikus": todo})
         try:
-            adapter = get_plugin("adapters", adapter_id)(config)
-            success = adapter.publish(result)
-            if success:
-                adapters_ok.append(adapter_id)
-                log.info("Adapter '%s': OK", adapter_id)
+            if adapter.publish(part):
+                for item in ([h.get("tag", "") for h in todo] if adapter.per_haiku else [WHOLE_DAY]):
+                    if not ledger.is_sent(name, item):
+                        ledger.mark(name, item)
+                ledger.switched_off(name, False)
+                ok.append(name)
+                log.info("Outlet '%s': sent", name)
             else:
-                log.info("Adapter '%s': SKIPPED (returned False — likely missing credentials)",
-                         adapter_id)
+                ledger.switched_off(name, True)
+                log.info("Outlet '%s': no login, skipped", name)
         except Exception as exc:
             error = redact(exc)  # Can contain a token, and state/ is public
-            adapters_failed.append((adapter_id, error))
-            log.error("Adapter '%s' FAILED: %s", adapter_id, error)
+            failed.append((name, error))
+            ledger.failed(name)
+            log.error("Outlet '%s' FAILED: %s", name, error)
+        if name != "github_pages":  # Harmless to repeat, and saved at the end anyway
+            _checkpoint(f"🦪 {date_str}: {name}")
+    return ok, failed
 
-    # ── 4. STATE ──────────────────────────────────────────────────────────────
-    state.record_run(result)
 
-    haiku_log_entries = [
-        {
-            "theme":           r.get("theme"),
-            "tag":             r.get("tag"),
-            "valid_syllables": r.get("valid_syllables", True),
-            "counts":          r.get("syllable_counts", []),
-        }
-        for r in result.metadata.get("haikus", [])
-    ]
+# ── Both ──────────────────────────────────────────────────────────────────────
 
-    summary = {
-        "date":           event.date_str,
-        "engine":         engine_id,
-        "adapters_ok":    adapters_ok,
-        "adapters_failed": adapters_failed,
-        "skipped":        False,
-    }
+def run(config: dict, force: bool = False, regenerate: bool = False) -> dict:
+    """
+    Make today's haikus if they aren't there yet, then send what isn't sent.
 
-    run_log.append(config, {
-        "timestamp":       datetime.now(timezone.utc).isoformat(),
-        "date":            event.date_str,
-        "themes_found":    themes_found,
-        "haikus_posted":   haiku_log_entries,
-        "writers_block":   result.metadata.get("writers_block", []),
-        "adapters_ok":     adapters_ok,
-        "adapters_failed": [(a, e) for a, e in adapters_failed],
-        "skipped":         False,
-    })
+    Safe to run as often as you like. When everything is out it does nothing.
+    Step 3, checking, is a job of its own: scripts/check_day.py.
 
-    if adapters_failed:
-        log.warning("Some adapters failed: %s", [a for a, _ in adapters_failed])
-    log.info("Run complete | date=%s haikus=%d writers_block=%d adapters_ok=%s",
-             event.date_str,
-             len(result.metadata.get("haikus", [])),
-             len(result.metadata.get("writers_block", [])),
-             adapters_ok)
+    force      : send again even if it was sent. For tests
+    regenerate : write new haikus even if today's exist
+    """
+    _load_plugins(config)
+    event = _produce(config)
+    themes = event.payload.get("themes", [])
+    log.info("Run starting | date=%s themes=%s", event.date_str, themes)
 
+    was_made = bool((_load_cache(config, event.date_str) or {}).get("haikus"))
+    result = make(config, event, regenerate)
+    if result is None:
+        _checkpoint(f"🦪 {event.date_str}: no haiku was good enough yet")
+        return {"date": event.date_str, "engine": config["engine"], "skipped": False, "made": False,
+                "adapters_ok": [], "adapters_failed": []}
+    if not was_made:
+        _checkpoint(f"🦪 {event.date_str}: haikus written")
+
+    ok, failed = post(config, result, force)
+    summary = {"date": event.date_str, "engine": config["engine"], "made": True, "adapters_ok": ok,
+               "adapters_failed": failed, "skipped": not ok and not failed and was_made}
+
+    if ok or failed:
+        JsonStateStore(config.get("state_dir", "state")).record_run(result)
+        run_log.append(config, {
+            "timestamp":       datetime.now(timezone.utc).isoformat(),
+            "date":            event.date_str,
+            "themes_found":    themes,
+            "haikus_posted":   [{"theme": r.get("theme"), "tag": r.get("tag"),
+                                 "valid_syllables": r.get("valid_syllables", True),
+                                 "counts": r.get("syllable_counts", [])} for r in result.metadata.get("haikus", [])],
+            "writers_block":   [] if was_made else result.metadata.get("writers_block", []),
+            "adapters_ok":     ok,
+            "adapters_failed": failed,
+            "skipped":         False,
+        })
+        _checkpoint(f"🦪 {event.date_str}: run finished")
+    log.info("Run complete | date=%s sent=%s failed=%s", event.date_str, ok, [n for n, _ in failed])
     return summary

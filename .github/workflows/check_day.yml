@@ -1,0 +1,28 @@
+name: Check — is everything out?
+
+# Late in the evening, after the last daily run. Emails Steve if a haiku or an
+# outlet is missing. Posts nothing.
+
+on:
+  schedule:
+    - cron: '43 2 * * *'    # 9:43 PM Eastern in winter, 10:43 PM in summer
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pyyaml
+      - env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
+        run: python scripts/check_day.py

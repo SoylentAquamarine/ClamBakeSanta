@@ -17,17 +17,18 @@ Follow him on [Bluesky](https://bsky.app/profile/clambakesanta.bsky.social), [Ma
 
 ## What it really is
 
-A small Python program that GitHub runs once a day. It has been going since April 2026 and costs nothing to run.
+A small Python program that GitHub runs four times a day. The first run does the work, and the others pick up anything that was missed. It has been going since April 2026 and costs nothing to run.
 
 1. **It looks up the day.** Holidays, birthdays and events in the night sky come from lists in [`data/`](data). The AI doesn't choose the subjects.
 2. **An AI writes a haiku for each,** six at most. Today that is a free model from Groq, with other services behind it.
 3. **The program counts the syllables.** If a poem isn't 5-7-5 it asks again. If nothing works for a subject, it skips it.
-4. **It posts them** everywhere above, sends an email, and rebuilds the website.
+4. **It posts them** everywhere above, sends an email, and rebuilds the website. It writes down each post as it goes, so nothing is sent twice.
+5. **It checks itself** in the evening, and emails its owner if something is missing.
 
 ## What to know before you copy it
 
 - It is one person's hobby project, and it works most days. It has missed 12 since April, 10 of them when an earlier AI service closed.
-- GitHub often starts it hours late.
+- GitHub often starts it late, sometimes by hours.
 - The backup AI services are weak at the moment. See [their status](diagrams/ai-backend.md).
 - What is being fixed next is in the [project review](docs/PROJECT-REVIEW.md).
 

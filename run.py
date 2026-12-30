@@ -4,10 +4,10 @@ ClamBakeSanta — entry point.
 
 Usage
 -----
-  # Normal daily run (skips if already ran today)
+  # Normal run: make what is missing, send what is missing
   python run.py
 
-  # Force run even if already ran today (useful for testing)
+  # Send again even if it was sent (posts twice! only for tests)
   python run.py --force
 
   # Use a different config file
@@ -40,7 +40,7 @@ def load_config(path: str) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description="ClamBakeSanta automation runner")
     parser.add_argument("--config", default="config.yml", help="Path to config file")
-    parser.add_argument("--force", action="store_true", help="Run even if already ran today")
+    parser.add_argument("--force", action="store_true", help="Send again even if it was already sent")
     parser.add_argument("--regenerate", action="store_true", help="Force fresh AI generation (overwrites today's haiku cache)")
     parser.add_argument("--date", default=None, help="Override date (YYYY-MM-DD) for testing")
     parser.add_argument("--adapter", default=None, help="Test a single adapter only (skips all others)")
@@ -67,7 +67,10 @@ def main() -> int:
     summary = run(config, force=args.force, regenerate=args.regenerate)
 
     if summary.get("skipped"):
-        log.info("Skipped — already ran for %s. Use --force to override.", summary["date"])
+        log.info("Everything for %s is already out. Nothing to do.", summary["date"])
+        return 0
+    if not summary.get("made", True):
+        log.warning("No haikus yet for %s. A later run will try again.", summary["date"])
         return 0
 
     failed = summary.get("adapters_failed", [])
