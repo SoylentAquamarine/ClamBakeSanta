@@ -32,6 +32,7 @@ from pathlib import Path
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
+from framework.redact import redact
 
 SUBSCRIBERS_FILE = Path("state/subscribers.json")
 SMTP_HOST = "smtp.gmail.com"
@@ -43,6 +44,19 @@ def _load_subscribers() -> dict:
     if SUBSCRIBERS_FILE.exists():
         return json.loads(SUBSCRIBERS_FILE.read_text(encoding="utf-8"))
     return {"subscribers": []}
+
+
+def _recipients() -> list[str]:
+    """
+    Everyone who gets the digest: the subscriber file plus the owner.
+
+    The owner's address comes from the REPORT_EMAIL secret, because the
+    subscriber file is public.
+    """
+    addresses = list(_load_subscribers().get("subscribers", []))
+    addresses.append(os.environ.get("REPORT_EMAIL", ""))
+    cleaned = [a.strip().lower() for a in addresses if a and a.strip()]
+    return list(dict.fromkeys(cleaned))  # No duplicates, same order
 
 
 def _send_email(
@@ -184,7 +198,7 @@ class EmailListAdapter(BaseAdapter):
         # Subscriptions are managed by check_subscriptions.yml which runs
         # 1 hour before this workflow. This adapter only sends the daily digest.
 
-        subscribers = _load_subscribers().get("subscribers", [])
+        subscribers = _recipients()
         if not subscribers:
             print("  Email: no subscribers yet — skipping send")
             return True
@@ -213,10 +227,10 @@ class EmailListAdapter(BaseAdapter):
                                     subject, html_body, text_body)
                         sent += 1
                     except Exception as exc:
-                        print(f"  Failed to send to {addr}: {exc}")
+                        print(f"  Failed to send to one subscriber: {redact(exc)}")  # Public log
                         errors += 1
         except Exception as exc:
-            print(f"  Email send error: {exc}")
+            print(f"  Email send error: {redact(exc)}")
             return False
 
         print(f"  Email: sent to {sent} subscriber(s), {errors} error(s)")

@@ -168,11 +168,18 @@ def main() -> int:
         logging.warning("GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing; nothing to do")
         return 0
 
+    # The owner gets the digest through the REPORT_EMAIL secret. Never write that
+    # address to the subscriber file, which is public.
+    owner = os.environ.get("REPORT_EMAIL", "").strip().lower()
+
     subscribers = _load_subscribers()
     before = set(subscribers)
     commands = _fetch_commands(gmail_address, app_password)
 
     for command in commands:
+        if owner and command.sender == owner:
+            logging.info("Skipped a request from the owner's own address")
+            continue
         if command.command == "subscribe":
             subscribers.add(command.sender)
         elif command.command == "unsubscribe":
