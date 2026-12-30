@@ -4,24 +4,40 @@
       "mastodon": {
         "id": "117876397589042396",
         "url": "https://mastodon.social/@ClamBakeSanta/117876397589042396"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5volajn7g2c",
+        "cid": "bafyreiblnkprvlx2elcr2up3qacsuxf4nkpiw2iwos7ccyoctzjjb5hh5y"
       }
     },
     "HappyBirthdayTigerWoods": {
       "mastodon": {
         "id": "117876401588778538",
         "url": "https://mastodon.social/@ClamBakeSanta/117876401588778538"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5vomzzmiw2w",
+        "cid": "bafyreidi4i52hwnfkwccib3y74hqejaatc7riyihc7djj752cpkvv4p2qi"
       }
     },
     "HappyBirthdayRudyardKipling": {
       "mastodon": {
         "id": "117876405605989002",
         "url": "https://mastodon.social/@ClamBakeSanta/117876405605989002"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5vootgw2t25",
+        "cid": "bafyreicvphvxgspn25jrmjcexqmy7s4rcvx4oj6t4kau4f7rw6e2qyyafm"
       }
     },
     "LastQuarterMoon": {
       "mastodon": {
         "id": "117876409904207364",
         "url": "https://mastodon.social/@ClamBakeSanta/117876409904207364"
+      },
+      "bluesky": {
+        "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5voqn22jx2c",
+        "cid": "bafyreicg75yxjaxp5pcjvuluesosws2akyp3qtdgcftgikmzrc3rodwhce"
       }
     }
   },
