@@ -23,6 +23,7 @@ import os
 
 import requests
 
+from framework import http
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
@@ -98,7 +99,7 @@ class WordPressAdapter(BaseAdapter):
         title, content, excerpt = _build_post(haiku_records, result.event.date_str, base_url)
 
         try:
-            resp = requests.post(
+            resp = http.post(
                 f"{API_BASE}/sites/{blog_id}/posts/new",
                 headers={
                     "Authorization": f"Bearer {token}",
@@ -115,6 +116,7 @@ class WordPressAdapter(BaseAdapter):
                 timeout=30,
             )
             resp.raise_for_status()
+            self.sent()
             post_data = resp.json()
             post_url = post_data.get("URL", "")
             post_id  = str(post_data.get("ID", ""))
@@ -130,6 +132,5 @@ class WordPressAdapter(BaseAdapter):
                     {"id": post_id, "url": post_url},
                 )
             return True
-        except Exception as exc:
-            print(f"  WordPress error: {exc}")
-            return False
+        except requests.RequestException as exc:
+            raise RuntimeError(f"WordPress: {exc}") from exc

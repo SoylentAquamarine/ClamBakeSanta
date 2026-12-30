@@ -26,6 +26,7 @@ import re
 
 import requests
 
+from framework import http
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
@@ -49,7 +50,7 @@ def _format_post(rec: dict, date_str: str) -> str:
 
 def _create_session(handle: str, app_password: str) -> dict:
     """Authenticate with Bluesky and return session tokens."""
-    resp = requests.post(
+    resp = http.post(
         f"{BLUESKY_API}/com.atproto.server.createSession",
         json={"identifier": handle, "password": app_password},
         timeout=15,
@@ -79,7 +80,7 @@ def _extract_facets(text: str) -> list[dict]:
 
 def _post_record(session: dict, text: str) -> dict:
     """Create a single Bluesky post (record)."""
-    resp = requests.post(
+    resp = http.post(
         f"{BLUESKY_API}/com.atproto.repo.createRecord",
         headers={"Authorization": f"Bearer {session['accessJwt']}"},
         json={
@@ -105,6 +106,8 @@ class BlueskyAdapter(BaseAdapter):
     Skips gracefully if credentials are not configured.
     """
 
+    per_haiku = True
+
     def publish(self, result: Result) -> bool:
         handle = os.environ.get("BLUESKY_HANDLE", "").strip()
         app_password = os.environ.get("BLUESKY_APP_PASSWORD", "").strip()
@@ -122,6 +125,7 @@ class BlueskyAdapter(BaseAdapter):
         for rec in haiku_records:
             text = _format_post(rec, result.event.date_str)
             resp_data = _post_record(session, text)
+            self.sent(rec)
             # Save post URI/CID for engagement tracking
             try:
                 from framework.post_store import save_post_id

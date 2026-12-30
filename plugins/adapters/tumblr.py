@@ -26,6 +26,7 @@ import time
 import requests
 from requests_oauthlib import OAuth1
 
+from framework import http
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
@@ -82,6 +83,8 @@ class TumblrAdapter(BaseAdapter):
     Skips gracefully if credentials are not configured.
     """
 
+    per_haiku = True
+
     def publish(self, result: Result) -> bool:
         consumer_key    = os.environ.get("TUMBLR_CONSUMER_KEY", "").strip()
         consumer_secret = os.environ.get("TUMBLR_CONSUMER_SECRET", "").strip()
@@ -103,7 +106,7 @@ class TumblrAdapter(BaseAdapter):
 
         for rec in haiku_records:
             fields = _format_post(rec, result.event.date_str)
-            resp = requests.post(
+            resp = http.post(
                 f"{TUMBLR_API}/blog/{blog_name}/post",
                 auth=auth,
                 json={
@@ -116,6 +119,7 @@ class TumblrAdapter(BaseAdapter):
                 timeout=15,
             )
             resp.raise_for_status()
+            self.sent(rec)
             post_id = str(resp.json().get("response", {}).get("id", ""))
             if post_id:
                 save_post_id(

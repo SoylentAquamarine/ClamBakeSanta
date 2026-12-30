@@ -19,6 +19,7 @@ import json
 
 import requests
 
+from framework import http
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
@@ -62,11 +63,12 @@ class DiscordAdapter(BaseAdapter):
         message = _format_message(result, site_url)
 
         payload = {"content": message, "username": "ClamBakeSanta 🦪"}
-        resp = requests.post(
+        resp = http.post(
             webhook_url,
             data=json.dumps(payload),
             headers={"Content-Type": "application/json"},
             timeout=15,
         )
         resp.raise_for_status()
+        self.sent()
         return True

@@ -26,11 +26,16 @@ name: Daily Haiku Generation
 
 on:
   schedule:
-    - cron: '0 9 * * *'    # Daily at 09:00 UTC (5:00 AM Eastern)
+    # Four chances a day. The first makes and sends everything, the others only
+    # do what is missing. GitHub is busiest on the hour, so none is on it.
+    - cron: '17 9 * * *'
+    - cron: '23 13 * * *'
+    - cron: '41 17 * * *'
+    - cron: '11 21 * * *'
   workflow_dispatch:        # Allow manual runs from GitHub Actions UI
     inputs:
       force:
-        description: 'Force run even if already ran today'
+        description: 'Send everything AGAIN, even if it was sent'
         required: false
         default: 'false'
         type: boolean
@@ -38,9 +43,15 @@ on:
 permissions:
   contents: write           # Needed to commit generated files back to repo
 
+# Never two at the same time
+concurrency:
+  group: daily-haikus
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
 
     steps:
       - name: Checkout repository
@@ -57,8 +68,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Generate haikus
+      - name: Make and post
         env:
+          CBS_SAVE: '1'   # Save to GitHub after every step
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Primary AI provider — powers haiku generation
           CBS_AI_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -101,14 +113,8 @@ jobs:
             python run.py
           fi
 
-      - name: Commit generated files
+      # Normally there is nothing left to save. This is for when the step above broke
+      - name: Save what is left
+        if: always()
         run: |
-          git config user.name  "ClamBakeSantaBot"
-          git config user.email "bot@users.noreply.github.com"
-          git add docs/ state/
-          if git diff --cached --quiet; then
-            echo "Nothing to commit — already ran today."
-          else
-            git commit -m "🦪 Daily haiku update $(date -u '+%Y-%m-%d')"
-            git push
-          fi
+          bash scripts/save_state.sh "🦪 Daily haiku update $(date -u '+%Y-%m-%d')" docs state

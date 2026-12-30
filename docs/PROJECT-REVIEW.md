@@ -57,6 +57,8 @@ All of it is one job. The record is saved once, at the very end.
 
 ### Suggested shape
 
+**Built on 30 December 2026:** make, post and check, with a record of every post in `state/sent/`. The daily job runs four times a day, and `check_day.yml` looks at the result in the evening. The weak spots above about one job, one checkbox, one chance, Git and tests describe how it was before. Still open: one AI service carries it.
+
 The same plugins, cut into three small steps that each save their work before the next begins:
 
 1. **Make.** Pick themes, write and check the haikus, save them. No posting.
@@ -70,7 +72,8 @@ Then it is safe to run several times a day. A late, dropped or half-finished run
 - [ ] Decide where it should run: GitHub at a quieter minute and several times a day, Cloudflare, or a machine at home
 - [x] An honest weekly report that says what failed (30 December 2026)
 - [ ] A practice mode that shows what would be posted, with no way to post
-- [ ] Tests for theme picking, syllable counting and "never post twice"
+- [x] Tests for "never post twice" (`tests/test_make_post_check.py`)
+- [ ] Tests for theme picking and syllable counting
 
 ## 2. The code
 

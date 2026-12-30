@@ -24,6 +24,7 @@ import time
 
 import requests
 
+from framework import http
 from framework.registry import register
 from framework.adapters.base import BaseAdapter
 from framework.models import Result
@@ -65,7 +66,7 @@ def _format_message(rec: dict, date_str: str) -> str:
 
 def _send_message(token: str, channel: str, text: str) -> dict:
     """Send a message to a Telegram channel."""
-    resp = requests.post(
+    resp = http.post(
         f"{TELEGRAM_API}/bot{token}/sendMessage",
         json={
             "chat_id": channel,
@@ -85,6 +86,8 @@ class TelegramAdapter(BaseAdapter):
     Skips gracefully if credentials are not configured.
     """
 
+    per_haiku = True
+
     def publish(self, result: Result) -> bool:
         token   = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
         channel = os.environ.get("TELEGRAM_CHANNEL", "").strip()
@@ -102,6 +105,7 @@ class TelegramAdapter(BaseAdapter):
         for rec in haiku_records:
             text = _format_message(rec, result.event.date_str)
             data = _send_message(token, channel, text)
+            self.sent(rec)
             message_id = str(data.get("result", {}).get("message_id", ""))
             if message_id:
                 # Telegram Bot API has no endpoint to query per-message view/reaction

@@ -226,12 +226,16 @@ class EmailListAdapter(BaseAdapter):
                         _send_email(smtp, gmail_address, addr,
                                     subject, html_body, text_body)
                         sent += 1
+                        self.sent()
                     except Exception as exc:
                         print(f"  Failed to send to one subscriber: {redact(exc)}")  # Public log
                         errors += 1
         except Exception as exc:
-            print(f"  Email send error: {redact(exc)}")
-            return False
+            if not sent:
+                raise RuntimeError(f"Email: {redact(exc)}") from exc
+            print(f"  Email stopped after {sent}: {redact(exc)}")
 
+        if not sent:
+            raise RuntimeError("Email: nobody could be reached")
         print(f"  Email: sent to {sent} subscriber(s), {errors} error(s)")
         return True

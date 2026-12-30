@@ -38,7 +38,8 @@ class EmailPrivacyTest(unittest.TestCase):
         with mock.patch.object(email_list.smtplib, "SMTP") as smtp, contextlib.redirect_stdout(out):
             server = smtp.return_value.__enter__.return_value
             server.sendmail.side_effect = error
-            email_list.EmailListAdapter({}).publish(RESULT)
+            with contextlib.suppress(RuntimeError):  # Raised when nobody could be reached
+                email_list.EmailListAdapter({}).publish(RESULT)
         return [c.args[1] for c in server.sendmail.call_args_list], out.getvalue()
 
     def test_owner_gets_the_digest_with_an_empty_list(self):
