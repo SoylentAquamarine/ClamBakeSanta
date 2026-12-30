@@ -39,13 +39,14 @@ import os
 import re
 
 _log = logging.getLogger(__name__)
-_MAX_RETRIES = 5
+_MAX_RETRIES = 5   # Batches to ask one AI service for
+_ENOUGH = 5        # Stop asking once there are this many to pick from
 
 from framework.registry import register
 from framework.engines.base import BaseEngine
 from framework.models import Event, Result
 from framework.validation import register_metadata_validator
-from framework.haiku_validator import AMBIGUOUS_WORDS
+from plugins.engines import haiku_craft as craft
 
 # ── Metadata schema validator ────────────────────────────────────────────────
 # This runs automatically inside the runner after process() returns.
@@ -99,17 +100,6 @@ def _validate_metadata(metadata: dict) -> list[str]:
     return errors
 
 
-# ── Safety system prompt ────────────────────────────────────────────────────
-# This travels with every single API call. Adjust here if needed.
-SYSTEM_PROMPT = (
-    "You are ClamBakeSanta, a warm and whimsical seasonal poetry bot. "
-    "Write celebratory haikus with vivid sensory imagery. "
-    "Keep all content joyful, inclusive, and appropriate for all audiences. "
-    "Never reference politics, religion, controversy, or anything divisive. "
-    "Focus on achievements, warmth, nature, and the spirit of the occasion."
-)
-
-
 def _hashtag(theme: str) -> str:
     """Convert a theme string to a clean CamelCase hashtag."""
     if theme.lower().startswith("birthday "):
@@ -119,35 +109,10 @@ def _hashtag(theme: str) -> str:
     return "".join(w.capitalize() for w in words)
 
 
-def _make_prompt(theme: str, avoid_phrases: list[str] | None = None) -> str:
-    tag = _hashtag(theme)
-    is_birthday = theme.lower().startswith("birthday ")
-    closing = (
-        f"#{tag} from @ClamBakeSanta"
-        if is_birthday
-        else f"Happy #{tag} from @ClamBakeSanta"
-    )
-    avoid_block = ""
-    if avoid_phrases:
-        # Show up to 14 recent openers so the model picks genuinely fresh imagery
-        listed = ", ".join(f'"{p}"' for p in avoid_phrases[:14])
-        avoid_block = (
-            f"\nFor variety, avoid starting with opening words or images similar to: {listed}."
-        )
-    ambiguous_list = ", ".join(sorted(AMBIGUOUS_WORDS))
-    return (
-        f'Write a single three-line haiku with EXACTLY 5-7-5 syllables.\n'
-        f'Theme: "{theme}"\n'
-        f"Count every syllable carefully before finalizing each line. "
-        f"Prefer short, common words with unambiguous syllable counts. "
-        f"Avoid contractions, hyphenated words, or words with irregular pronunciation. "
-        f"Do not use any of these words — their syllable count is genuinely disputed "
-        f"even among dictionaries, so any haiku using one gets rejected regardless of "
-        f"the math: {ambiguous_list}.\n"
-        f"Use sensory detail and vivid imagery. Keep it warm and celebratory.{avoid_block}\n"
-        f'End with exactly this line: "{closing}"\n'
-        f"Output only the 4 lines, nothing else."
-    )
+def _closing(theme: str) -> str:
+    """The last line of every post. Written by us, not by the AI."""
+    happy = "" if craft.is_birthday(theme) or craft.mood(theme) == "plain" else "Happy "
+    return f"{happy}#{_hashtag(theme)} from @ClamBakeSanta"
 
 
 _PERMANENT_FAILURE_MARKERS = (
@@ -226,7 +191,7 @@ class ClamBakeSantaEngine(BaseEngine):
         for theme in themes:
             tag = _hashtag(theme)
             try:
-                haiku_text, counts = self._generate(theme, avoid)
+                haiku_text, counts = self._generate(theme, avoid, event.mm_dd)
                 valid = counts == [5, 7, 5]
                 haiku_records.append({
                     "theme":           theme,
@@ -348,104 +313,81 @@ class ClamBakeSantaEngine(BaseEngine):
             return []
 
     def _generate(
-        self, theme: str, avoid_phrases: list[str] | None = None
+        self, theme: str, avoid_phrases: list[str] | None = None, mm_dd: str = "01-01"
     ) -> tuple[str, list[int]]:
         """
-        Call the AI API and return (haiku_text, syllable_counts).
+        Return (haiku_text, syllable_counts) for one theme.
 
-        Retries up to _MAX_RETRIES times on syllable mismatches.  Every attempt
-        that gets a response is recorded (text + counts) for the writer's block log.
-        Raises WritersBlock if no valid 5-7-5 is produced after all retries.
+        For each AI service in turn: ask for a batch, keep the ones that pass
+        every rule in haiku_craft, and ask again until there are a few to pick
+        from. Then the AI picks the best. Raises WritersBlock if no service
+        gives one that is fit to publish.
         """
-        try:
-            from openai import OpenAI
-        except ImportError:
-            fallback = (
-                f"(openai package missing — run: pip install openai)\n"
-                f"{theme}\n"
-                f"Happy #{_hashtag(theme)} from @ClamBakeSanta"
-            )
-            return fallback, []
+        from openai import OpenAI
 
-        from framework.haiku_validator import validate_haiku, find_ambiguous_word
+        background = craft.facts(theme, mm_dd)
+        attempts: list[dict] = []  # recorded for writers_block_log
 
-        providers = self._providers()
-        attempts: list[dict] = []  # recorded for writers_block_log if every provider fails
-
-        for provider in providers:
+        for provider in self._providers():
             if not provider["api_key"] and not provider.get("optional_key"):
                 _log.info("Skipping provider %r — no API key set (%s)",
                           provider["name"], provider.get("key_env", "CBS_AI_KEY"))
                 continue
 
-            client = OpenAI(base_url=provider["base_url"], api_key=provider["api_key"])
+            # The client waits and tries again by itself when it is rate limited
+            client = OpenAI(base_url=provider["base_url"],
+                            api_key=provider["api_key"] or "none", max_retries=4)
 
-            # Only reasoning-model providers need this — Mistral and Cohere
-            # both reject an unrecognized/unsupported reasoning_effort value
-            # outright with a 400/422 (confirmed 2026-08-09), so this must be
-            # opt-in per provider, not sent to everyone.
-            extra_body = {"reasoning_effort": provider["reasoning_effort"]} \
-                if provider.get("reasoning_effort") else None
+            def ask(system: str, prompt: str, tokens: int, temperature: float) -> str:
+                extra = {"extra_body": {"reasoning_effort": provider["reasoning_effort"]}} \
+                    if provider.get("reasoning_effort") else {}
+                resp = client.chat.completions.create(
+                    model=provider["model"], temperature=temperature, max_tokens=tokens,
+                    messages=[{"role": "system", "content": system},
+                              {"role": "user", "content": prompt}], **extra)
+                return (resp.choices[0].message.content or "").strip()
 
+            good: list[str] = []
+            refused: list[str] = []
             for attempt in range(1, _MAX_RETRIES + 1):
                 try:
-                    resp = client.chat.completions.create(
-                        model=provider["model"],
-                        messages=[
-                            {"role": "system", "content": SYSTEM_PROMPT},
-                            {"role": "user",   "content": _make_prompt(theme, avoid_phrases)},
-                        ],
-                        temperature=0.85,
-                        max_tokens=300,
-                        **({"extra_body": extra_body} if extra_body else {}),
-                    )
-                    raw = (resp.choices[0].message.content or "").strip()
-                    if not raw:
-                        raise ValueError(
-                            f"Empty content (finish_reason={resp.choices[0].finish_reason!r}) "
-                            "— model likely spent the token budget on hidden reasoning"
-                        )
-                    lines = [ln.rstrip() for ln in raw.splitlines() if ln.strip()]
-                    haiku_text = "\n".join(lines[:4])
-
-                    valid, counts = validate_haiku(haiku_text)
-                    attempts.append({"text": haiku_text, "counts": counts})
-
-                    if valid:
-                        if attempt > 1 or provider is not providers[0]:
-                            _log.info("Valid haiku via %r on attempt %d/%d | theme=%r",
-                                      provider["name"], attempt, _MAX_RETRIES, theme)
-                        return haiku_text, counts
-
-                    ambiguous = find_ambiguous_word(haiku_text)
-                    if ambiguous:
-                        _log.warning(
-                            "Rejected via %r (attempt %d/%d): used ambiguous-syllable "
-                            "word %r | theme=%r",
-                            provider["name"], attempt, _MAX_RETRIES, ambiguous, theme,
-                        )
-                    else:
-                        got = "-".join(str(c) for c in counts) if counts else "unknown"
-                        _log.warning(
-                            "Syllable mismatch via %r (attempt %d/%d): expected 5-7-5, got %s | theme=%r",
-                            provider["name"], attempt, _MAX_RETRIES, got, theme,
-                        )
+                    raw = ask(craft.SYSTEM_PROMPT,
+                              craft.write(theme, background, avoid_phrases or [], refused),
+                              2500, 0.9)
                 except Exception as exc:
                     _log.error("API error via %r (attempt %d/%d) | theme=%r: %s",
                                provider["name"], attempt, _MAX_RETRIES, theme, exc)
-                    # No haiku_text to record — API didn't respond
                     if _is_permanent_failure(exc):
-                        _log.warning(
-                            "Provider %r failure looks permanent (bad key/model, not "
-                            "transient) — skipping remaining retries, trying next provider",
-                            provider["name"],
-                        )
                         break
-            else:
-                _log.warning("Provider %r exhausted after %d attempt(s) — trying next provider",
-                             provider["name"], _MAX_RETRIES)
+                    continue
+                poems = craft.split(raw)
+                for poem in poems:
+                    why = craft.problem(poem, theme)
+                    if why is None and poem not in good:
+                        good.append(poem)
+                    elif why:
+                        refused.append(" / ".join(poem.split("\n")) + f"  ({why})")
+                        attempts.append({"text": poem, "counts": craft.validate_haiku(poem)[1], "why": why})
+                _log.info("%s, try %d: %d written, %d good so far | %s",
+                          provider["name"], attempt, len(poems), len(good), theme)
+                if len(good) >= _ENOUGH:
+                    break
 
-        # Every configured provider exhausted — caller decides what to do (writer's block)
+            if not good:
+                continue
+            try:
+                answer = ask("You are a careful editor.", craft.choose(theme, background, good), 1500, 0)
+                number = int(re.search(r"\d+", answer).group())
+            except Exception as exc:
+                _log.warning("The editor didn't answer (%s), trying the next service", type(exc).__name__)
+                continue
+            for i, poem in enumerate(good, 1):
+                _log.info("%s %s", "*" if i == number else " ", " / ".join(poem.split("\n")))
+            if 1 <= number <= len(good):
+                poem = good[number - 1]
+                return f"{poem}\n{_closing(theme)}", [5, 7, 5]
+            _log.warning("The editor refused all %d via %r | theme=%r", len(good), provider["name"], theme)
+
         raise WritersBlock(theme, _hashtag(theme), attempts)
 
     def _providers(self) -> list[dict]:

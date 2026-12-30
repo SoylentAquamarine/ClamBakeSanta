@@ -1,0 +1,32 @@
+name: Try — haiku writer (posts nothing)
+on:
+  workflow_dispatch:
+    inputs:
+      themes:
+        description: 'Subjects, one on each line, as MM-DD:Theme'
+        default: '12-04:National Sock Day'
+  push:
+    branches: [feature/better-haikus]
+permissions:
+  contents: read
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - run: pip install -q -r requirements.txt
+      - env:
+          CBS_AI_KEY: ${{ secrets.GROQ_API_KEY }}
+          CBS_AI_MODEL: openai/gpt-oss-120b
+          THEMES: ${{ inputs.themes }}
+        run: |
+          if [ -z "$THEMES" ]; then
+            THEMES=$'12-29:National Pepper Pot Day\n12-29:Tick Tock Day\n12-29:Birthday Pablo Casals\n12-29:Birthday Madame de Pompadour\n12-01:World AIDS Day\n12-04:National Sock Day\n12-25:Christmas Day\n12-09:Birthday Hermione Norris'
+          fi
+          mapfile -t list <<< "$THEMES"
+          python scripts/try_haikus.py "${list[@]}"
