@@ -11,6 +11,10 @@
     "tumblr": {
       "id": "837446751949586432",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "859",
+      "channel": "@clambakesanta"
     }
   },
   "HappyBirthdayTigerWoods": {
@@ -25,6 +29,10 @@
     "tumblr": {
       "id": "837446815171411968",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "860",
+      "channel": "@clambakesanta"
     }
   },
   "HappyBirthdayRudyardKipling": {
@@ -39,6 +47,10 @@
     "tumblr": {
       "id": "837446878356488192",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "861",
+      "channel": "@clambakesanta"
     }
   },
   "LastQuarterMoon": {
@@ -53,6 +65,10 @@
     "tumblr": {
       "id": "837446941564633088",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "862",
+      "channel": "@clambakesanta"
     }
   }
 }
