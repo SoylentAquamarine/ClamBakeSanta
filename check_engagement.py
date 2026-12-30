@@ -33,6 +33,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import pathlib
 import sys
@@ -303,6 +304,60 @@ def check_wordpress(post_info: dict) -> dict | None:
         return None
 
 
+# ── Audience ──────────────────────────────────────────────────────────────────
+
+def count_followers() -> dict:
+    """Followers on each outlet right now. One that can't be read is left out."""
+    env = lambda name: os.environ.get(name, "").strip()
+
+    def get(url: str, **kw) -> dict:
+        resp = requests.get(url, timeout=15, **kw)
+        resp.raise_for_status()
+        return resp.json()
+
+    def mastodon():
+        return get(f"{env('MASTODON_INSTANCE_URL').rstrip('/')}/api/v1/accounts/lookup",
+                   params={"acct": "ClamBakeSanta"})["followers_count"]
+
+    def bluesky():
+        return get("https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile",
+                   params={"actor": env("BLUESKY_HANDLE")})["followersCount"]
+
+    def tumblr():
+        return get(f"{TUMBLR_API}/blog/clambakesanta/followers", auth=_tumblr_auth(),
+                   params={"limit": 1})["response"]["total_users"]
+
+    def telegram():
+        # Counts the bot itself and the owner too
+        return get(f"https://api.telegram.org/bot{env('TELEGRAM_BOT_TOKEN')}/getChatMemberCount",
+                   params={"chat_id": env("TELEGRAM_CHANNEL")})["result"]
+
+    def wordpress():
+        return get(f"{WP_API}/sites/{env('WORDPRESS_BLOG_ID')}/stats",
+                   headers={"Authorization": f"Bearer {env('WORDPRESS_TOKEN')}"})["stats"]["followers_blog"]
+
+    found = {}
+    for ask in (mastodon, bluesky, tumblr, telegram, wordpress):
+        try:
+            found[ask.__name__] = int(ask())
+        except Exception as exc:  # The error text can hold a token, so only its type is shown
+            print(f"  Followers on {ask.__name__}: not available ({type(exc).__name__})", file=sys.stderr)
+    return found
+
+
+def save_followers(config: dict) -> None:
+    path = pathlib.Path(config.get("state_dir", "state")) / "engagement" / "audience.json"
+    try:
+        counts = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        counts = {}
+    found = count_followers()
+    if found:
+        counts[date.today().isoformat()] = found
+        path.write_text(json.dumps(counts, indent=1), encoding="utf-8")
+        print(f"Followers: {found}")
+
+
 # ── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
@@ -323,6 +378,8 @@ def main():
     from framework.post_store       import load_summary as load_post_ids
     from framework.engagement_store import load_day, save_day
     from framework.haiku_log        import build_index
+
+    save_followers(config)
 
     # post_ids is a rolling 7-day dict of { date_str: { tag: { platform: {...} } } }
     # It was written by the adapters immediately after each post went live.
