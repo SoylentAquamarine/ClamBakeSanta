@@ -1,338 +1,364 @@
 #!/usr/bin/env python3
 """
-weekly_report.py
-"""
+Email Steve a report on how Clam Bake Santa is doing.
 
+    python weekly_report.py               the last 7 full days
+    python weekly_report.py --days 31     any other number of days
+    python weekly_report.py --all-time    since the beginning
+    python weekly_report.py --save x.html write it to a file, don't email it
+
+Everything comes from files in state/. Nothing here talks to an AI.
+Every period ends yesterday, because today's haikus may not be out yet.
+"""
 from __future__ import annotations
 
+import argparse
+import html
 import json
 import os
+import re
 import smtplib
-import subprocess
-from datetime import date, timedelta
+from collections import Counter
+from datetime import date, datetime, timedelta
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
-from typing import List, Dict
+from zoneinfo import ZoneInfo
 
-from framework.config import load_config
+import yaml
 
-SUBSCRIBERS_FILE = Path("state/subscribers.json")
+STATE = Path("state")
+ZONE = ZoneInfo("America/New_York")
+OUTLETS = {"wordpress": "WordPress", "bluesky": "Bluesky", "tumblr": "Tumblr",
+           "mastodon": "Mastodon", "telegram": "Telegram"}
+FIRST_DAY = date(2026, 4, 17)
+RUN_LOG_DAYS = 30        # state/run_log keeps this many days
+
+_COMMON = set("""the and with from into over under through that this they them their there then than what when where
+while your you our his her its for are was were has have had not but all one two each every more like upon beneath
+above still now here day night time""".split())
 
 
-# ── Subscribers ───────────────────────────────────────────────────────────────
+# ── Reading ───────────────────────────────────────────────────────────────────
 
-def load_subscribers() -> list[str]:
-    if not SUBSCRIBERS_FILE.exists():
-        return []
+def _read(path: Path, default):
     try:
-        data = json.loads(SUBSCRIBERS_FILE.read_text(encoding="utf-8"))
-        return sorted(data.get("subscribers", []))
-    except Exception:
-        return []
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return default
 
 
-def _git_file_at(path: str, ref: str) -> str | None:
-    """Return the contents of a file at a given git ref, or None if not found."""
-    try:
-        result = subprocess.run(
-            ["git", "show", f"{ref}:{path}"],
-            capture_output=True, text=True, check=True,
-        )
-        return result.stdout
-    except subprocess.CalledProcessError:
-        return None
+def reactions(platform: dict) -> dict:
+    """The same four numbers for every outlet, whatever it calls them."""
+    likes = platform.get("likes", platform.get("notes", platform.get("upvotes", 0))) or 0
+    shares = platform.get("boosts", platform.get("reposts", 0)) or 0
+    replies = platform.get("replies", platform.get("comments", 0)) or 0
+    return {"likes": likes, "shares": shares, "replies": replies, "total": likes + shares + replies}
 
 
-def subscriber_changes(start: date) -> tuple[list[str], list[str]]:
-    """Return (added, removed) since start date by diffing git history."""
-    # Find the oldest commit on or before the start date
-    result = subprocess.run(
-        ["git", "log", "--format=%H", f"--before={start.isoformat()}", "-1", "--", str(SUBSCRIBERS_FILE)],
-        capture_output=True, text=True,
-    )
-    old_ref = result.stdout.strip()
-
-    if not old_ref:
-        # No prior commit — everything current is "new"
-        current = set(load_subscribers())
-        return sorted(current), []
-
-    old_contents = _git_file_at(str(SUBSCRIBERS_FILE), old_ref)
-    if not old_contents:
-        return [], []
-
-    try:
-        old_subs = set(json.loads(old_contents).get("subscribers", []))
-    except Exception:
-        return [], []
-
-    current_subs = set(load_subscribers())
-    added = sorted(current_subs - old_subs)
-    removed = sorted(old_subs - current_subs)
-    return added, removed
+def kind(theme: str) -> str:
+    if theme.lower().startswith("birthday"):
+        return "Birthdays"
+    if re.search(r"\b(moon|meteor|equinox|solstice|season|eclipse|zodiac|enters|retrograde|shower)\b", theme, re.I):
+        return "Night sky"
+    return "Holidays"
 
 
-# ── Data ──────────────────────────────────────────────────────────────────────
-
-def collect_week(engagement: dict, start: date, end: date) -> List[Dict]:
-    records = []
-
-    for date_str, day_data in engagement.items():
-        try:
-            d = date.fromisoformat(date_str)
-        except ValueError:
-            continue
-
-        if not (start <= d < end):
-            continue
-
-        for tag, entry in day_data.items():
-            records.append({
-                "date": date_str,
-                "tag": tag,
-                "theme": entry.get("theme", tag),
-                "haiku": entry.get("haiku", ""),
-                "platforms": entry.get("platforms", {}),
-                "total_score": entry.get("total_score", 0),
-            })
-
-    return sorted(records, key=lambda r: r["total_score"], reverse=True)
-
-
-def platform_leader(records, platform):
-    candidates = [
-        r for r in records
-        if platform in r.get("platforms", {})
-    ]
-    if not candidates:
-        return None
-    return max(candidates, key=lambda r: r["platforms"][platform].get("score", 0))
+def load_day(day: date) -> dict:
+    """Everything recorded about one day."""
+    name = f"{day}.json"
+    engagement = _read(STATE / "engagement" / name, {})
+    runs = _read(STATE / "run_log" / name, [])
+    ids = _read(STATE / "post_ids" / name, {})
+    haikus = []
+    for h in _read(STATE / "haiku_log" / name, []):
+        entry = engagement.get(h.get("tag", ""), {})
+        by = {p: reactions(v) for p, v in entry.get("platforms", {}).items()}
+        haikus.append({
+            "day": day, "theme": h.get("theme", ""), "poem": h.get("haiku", "").split("\n")[:3], "by": by,
+            "total": sum(r["total"] for r in by.values()),
+            "links": {p: v.get("url") for p, v in ids.get(h.get("tag", ""), {}).items() if v.get("url")},
+        })
+    blog = engagement.get("_wp_daily", {}).get("platforms", {}).get("wordpress", {})
+    first = min((r["timestamp"] for r in runs if r.get("timestamp")), default=None)
+    return {
+        "day": day, "haikus": haikus, "blog": {**reactions(blog), "views": blog.get("views", 0), "url": blog.get("url")},
+        "posts": Counter(p for tag in ids.values() for p in tag),
+        "failed": [(a, str(e)) for r in runs for a, e in r.get("adapters_failed", [])],
+        "blocked": [w.get("theme", "") for r in runs for w in r.get("writers_block", [])],
+        "finished": datetime.fromisoformat(first).astimezone(ZONE) if first else None,
+    }
 
 
-# ── Styling ───────────────────────────────────────────────────────────────────
-
-_PALETTE = {
-    "green": "#2c6e49",
-    "light_bg": "#fdfaf5",
-    "border": "#e0d9cc",
-    "text": "#333",
-    "muted": "#666",
-}
-
-_MEDAL = ["🥇", "🥈", "🥉", "4.", "5."]
-
-
-# ── HTML blocks ───────────────────────────────────────────────────────────────
-
-def haiku_card(r, i):
-    medal = _MEDAL[i] if i < len(_MEDAL) else f"{i+1}."
-
-    lines = r["haiku"].split("\n")
-    poem = "<br>".join(lines[:3])
-
-    return f"""
-<div style="margin:1rem 0;padding:1rem;background:{_PALETTE['light_bg']};
-border-left:4px solid {_PALETTE['green']};">
-
-<b>{medal} {r['theme']}</b>
-<span style="float:right;">⭐ {r['total_score']}</span>
-
-<div style="margin-top:0.5rem;font-family:serif;line-height:1.6;">
-{poem}
-</div>
-
-<div style="font-size:0.8rem;color:{_PALETTE['muted']};">
-{r['date']}
-</div>
-
-</div>
-"""
+def summarize(days: list[dict]) -> dict:
+    out = {p: Counter() for p in OUTLETS}
+    for d in days:
+        for p, n in d["posts"].items():
+            if p in out:
+                out[p]["posts"] += n
+        out["wordpress"].update({k: d["blog"][k] for k in ("likes", "shares", "replies", "total", "views")})
+        for h in d["haikus"]:
+            for p, r in h["by"].items():
+                if p in out and p != "wordpress":
+                    out[p].update(r)
+    haikus = [h for d in days for h in d["haikus"]]
+    return {"outlets": out, "haikus": haikus, "total": sum(c["total"] for c in out.values()),
+            "views": out["wordpress"]["views"], "missed": [d["day"] for d in days if not d["haikus"]]}
 
 
-def section(title, body):
-    return f"""
-<h2 style="color:{_PALETTE['green']};border-bottom:1px solid {_PALETTE['border']};">
-{title}
-</h2>
-{body}
-"""
+def audience(end: date) -> dict:
+    """{outlet: (followers now, change or None)}. The change is against about a week before."""
+    counts = _read(STATE / "engagement" / "audience.json", {})
+    result = {}
+    for p in OUTLETS:
+        dated = sorted((d, v[p]) for d, v in counts.items() if v.get(p) is not None)
+        if dated:
+            before = [n for d, n in dated if d <= str(end - timedelta(days=6))]
+            result[p] = (dated[-1][1], dated[-1][1] - before[-1] if before else None)
+    return result
 
 
-def subscribers_section_html(subscribers: list[str], added: list[str], removed: list[str]) -> str:
-    total = len(subscribers)
+# ── Writing ───────────────────────────────────────────────────────────────────
 
-    rows = "".join(f"<li>{s}</li>" for s in subscribers) if subscribers else "<li><em>None</em></li>"
-
-    changes = ""
-    if added:
-        changes += "<p>➕ <b>Added:</b> " + ", ".join(added) + "</p>"
-    if removed:
-        changes += "<p>➖ <b>Removed:</b> " + ", ".join(removed) + "</p>"
-    if not added and not removed:
-        changes = "<p><em>No changes this week.</em></p>"
-
-    return section("Email Subscribers", f"""
-<p><b>Total:</b> {total}</p>
-{changes}
-<ul style="font-size:0.9rem;color:{_PALETTE['muted']};">{rows}</ul>
-""")
+SEA, SAND, RED, INK, QUIET, LINE = "#1d5658", "#f3dcb0", "#a3201b", "#2b2118", "#5f564b", "#d9d2c5"
+e = html.escape
 
 
-# ── Report builder ────────────────────────────────────────────────────────────
+def plural(n: int, word: str) -> str:
+    return f"{n:,} {word}" + ("" if n == 1 else "s")
 
-def build_html_report(week_records, week_start, week_end, prior_total, site_url, title="Weekly Report",
-                      subscribers=None, added=None, removed=None):
 
-    total_posts = len(week_records)
-    total_score = sum(r["total_score"] for r in week_records)
-    active_plats = set(p for r in week_records for p in r.get("platforms", {}))
+def short(d: date) -> str:
+    return f"{d:%a}, {d:%b} {d.day}"
 
-    if prior_total:
-        pct = ((total_score - prior_total) / prior_total) * 100
-        trend = f"{'↑' if pct >= 0 else '↓'} {abs(pct):.0f}% vs prior week"
+
+def change(now: int, before: int | None) -> str:
+    if before is None:
+        return ""
+    diff = now - before
+    return "same" if diff == 0 else f"{'up' if diff > 0 else 'down'} {abs(diff):,}"
+
+
+def heading(text: str) -> str:
+    return f'<h2 style="font:bold 20px Georgia,serif;color:{SEA};margin:34px 0 10px;">{e(text)}</h2>'
+
+
+def para(text: str, color: str = INK) -> str:
+    return f'<p style="margin:0 0 10px;color:{color};">{text}</p>'
+
+
+def table(head: list[str], rows: list[list], left: int = 1) -> str:
+    """The first `left` columns are text, the rest are numbers."""
+    side = lambda i: "left" if i < left else "right"
+    top = "".join(f'<th style="text-align:{side(i)};padding:6px 8px;border-bottom:2px solid {SEA};font-size:14px;">'
+                  f'{e(h)}</th>' for i, h in enumerate(head))
+    body = "".join(
+        "<tr>" + "".join(f'<td style="text-align:{side(i)};padding:6px 8px;border-bottom:1px solid {LINE};'
+                         f'vertical-align:top;">{c}</td>' for i, c in enumerate(row)) + "</tr>" for row in rows)
+    return f'<table style="width:100%;border-collapse:collapse;font-size:15px;"><tr>{top}</tr>{body}</table>'
+
+
+def poem_block(h: dict) -> str:
+    where = ", ".join(f"{OUTLETS.get(p, p)} {r['total']}" for p, r in h["by"].items() if r["total"])
+    link = h["links"].get("mastodon")
+    title = f'<a style="color:{RED};" href="{e(link)}">{e(h["theme"])}</a>' if link else e(h["theme"])
+    return (f'<div style="margin:0 0 18px;padding-left:14px;border-left:4px solid {SAND};">'
+            f'<b style="color:{RED};">{title}</b> <span style="color:{QUIET};">{short(h["day"])}</span><br>'
+            f'<span style="font:18px/1.5 Georgia,serif;">{"<br>".join(e(x) for x in h["poem"])}</span><br>'
+            f'<span style="color:{QUIET};font-size:14px;">{plural(h["total"], "reaction")}'
+            f'{": " + e(where) if where else ""}</span></div>')
+
+
+def problems(days: list[dict], end: date) -> list[str]:
+    found = []
+    recent = [d for d in days if d["day"] > end - timedelta(days=RUN_LOG_DAYS)]
+    missed = [d for d in days if not d["haikus"]]
+    if missed:
+        names = ", ".join(short(d["day"]) for d in missed[:12]) + (" and more" if len(missed) > 12 else "")
+        found.append(f"<b>No haikus on {plural(len(missed), 'day')}:</b> {names}.")
+    for d in recent:
+        for outlet, error in d["failed"]:
+            code = re.search(r"\b([45]\d\d) (?:Client|Server) Error: ([A-Za-z ]+?)(?: for|$)", error)
+            why = f"{code[2]} ({code[1]})" if code else "the connection was dropped" if "onnection" in error else error[:80]
+            sent, wanted = d["posts"].get(outlet, 0), len(d["haikus"])
+            part = f" {sent} of {wanted} got out." if outlet not in ("wordpress", "github_pages", "email_list") else ""
+            found.append(f"<b>{OUTLETS.get(outlet, outlet)} failed on {short(d['day'])}:</b> {e(why)}.{part}")
+        if d["blocked"]:
+            found.append(f"<b>A subject was skipped on {short(d['day'])}:</b> {e(', '.join(d['blocked']))}. No haiku passed the check.")
+    return found
+
+
+def suggestion(now: dict, issues: list[str], people: dict) -> str:
+    """One thing worth doing, from the numbers. The first that applies."""
+    if any("failed on" in i for i in issues):
+        return "Make the bot retry an outlet that fails. Today a failed post is lost for good."
+    if now["missed"]:
+        return "Find out why days are being missed. An outside check later in the day would catch it."
+    silent = [OUTLETS[p] for p, c in now["outlets"].items() if c["posts"] and not c["total"] and p != "telegram"]
+    if silent:
+        return (f"{' and '.join(silent)} had no reactions at all. Try haikus on pictures there, or put the effort "
+                "where people do respond.")
+    return "Look at the best haikus above and add more subjects like them."
+
+
+def build(days: list[dict], before: list[dict] | None, history: list[dict], title: str) -> tuple[str, str]:
+    """(html, one line for the subject)"""
+    start, end = days[0]["day"], days[-1]["day"]
+    now, old = summarize(days), summarize(before) if before else None
+    people, issues = audience(end), problems(days, end)
+    posted = len(days) - len(now["missed"])
+    total, was = now["total"], old["total"] if old else None
+
+    out = []
+    lead = (f"Santa wrote <b>{plural(len(now['haikus']), 'haiku')}</b> on {posted} of {plural(len(days), 'day')}. "
+            f"People reacted <b>{total:,} times</b>")
+    lead += f", {change(total, was)} from {was:,} in the period before" if was is not None and total != was else \
+            ", the same as the period before" if was is not None else ""
+    lead += f". The WordPress posts were viewed {plural(now['views'], 'time')}."
+    out.append(f'<div style="font-size:18px;line-height:1.5;">{para(lead)}</div>')
+
+    out.append(heading("What went wrong"))
+    if issues:
+        out.append('<ul style="margin:0;padding-left:20px;">' +
+                   "".join(f'<li style="margin-bottom:6px;">{i}</li>' for i in issues) + "</ul>")
     else:
-        trend = "First week" if total_posts else "No data"
+        out.append(para("Nothing. Every day went out and every outlet worked."))
+    if len(days) > RUN_LOG_DAYS:
+        out.append(para(f"Failures are only kept for {RUN_LOG_DAYS} days, so older ones aren't here.", QUIET))
 
-    date_range = f"{week_start} → {week_end}"
+    out.append(heading("Where people respond"))
+    rows = []
+    for p, c in sorted(now["outlets"].items(), key=lambda kv: -kv[1]["total"]):
+        if p == "telegram":
+            cells = ["not shared", "", "", ""]
+        else:
+            cells = [c["likes"], c["shares"] if p not in ("wordpress", "tumblr") else "",
+                     c["replies"] if p != "tumblr" else "", f"<b>{c['total']}</b>"]
+        followers = ""
+        if p in people:
+            n, diff = people[p]
+            followers = f"{n:,}" + (f" ({diff:+d})" if diff else "")
+        row = [OUTLETS[p], c["posts"], *cells]
+        if old:
+            row.append("" if p == "telegram" else old["outlets"][p]["total"])
+        rows.append(row + [followers])
+    out.append(table(["Outlet", "Posts", "Likes", "Shares", "Replies", "All"] + (["Before"] if old else []) +
+                     ["Followers"], rows))
+    out.append(para("Tumblr only gives one combined number. Telegram doesn't tell bots about reactions. "
+                    "Reactions are counted for about three days after each post.", QUIET))
 
-    top5 = "".join(haiku_card(r, i) for i, r in enumerate(week_records[:5]))
+    best = sorted((h for h in now["haikus"] if h["total"]), key=lambda h: (-h["total"], h["day"]))[:5]
+    out.append(heading("The haikus people liked"))
+    out.append("".join(map(poem_block, best)) if best else
+               para("No single haiku got a reaction. WordPress reactions are for the whole day's post, so they are in "
+                    "the next table."))
 
-    leaders = ""
-    for plat in ["mastodon", "bluesky", "tumblr"]:
-        lead = platform_leader(week_records, plat)
-        if lead:
-            plat_data = lead["platforms"].get(plat, {})
-            score = plat_data.get("score", 0)
-            leaders += f"<div><b>{plat.title()}</b>: {lead['theme']} — ⭐ {score}</div>"
+    if len(days) <= 40:
+        out.append(heading("Day by day"))
+        out.append(table(["Day", "Subjects", "Out at", "Views", "Reactions"], [[
+            short(d["day"]).replace(" ", "&nbsp;"), e(", ".join(h["theme"] for h in d["haikus"])) or "<i>nothing written</i>",
+            f"{d['finished']:%I:%M&nbsp;%p}".lstrip("0") if d["finished"] else "", d["blog"]["views"],
+            d["blog"]["total"] + sum(h["total"] - h["by"].get("wordpress", {}).get("total", 0) for h in d["haikus"]),
+        ] for d in reversed(days)], left=2))
+        times = [d["finished"] for d in days if d["finished"]]
+        if times:
+            hours = sorted(t.hour * 60 + t.minute for t in times)
+            show = lambda m: f"{(m // 60 - 1) % 12 + 1}:{m % 60:02d} {'AM' if m < 720 else 'PM'}"
+            out.append(para(f"Posting finished between {show(hours[0])} and {show(hours[-1])} Eastern. It is set to "
+                            "start at 9:00 UTC, which is 4:00 AM Eastern in winter and 5:00 AM in summer.", QUIET))
 
-    # WordPress is one aggregate post per day — show its best week day by views
-    wp_records = [r for r in week_records if r.get("tag") == "_wp_daily" or "_wp_daily" in str(r.get("tag",""))]
-    if not wp_records:
-        # fall back: any record that has a wordpress platform entry
-        wp_records = [r for r in week_records if "wordpress" in r.get("platforms", {})]
-    if wp_records:
-        best_wp = max(wp_records, key=lambda r: r.get("platforms", {}).get("wordpress", {}).get("views", 0))
-        wp = best_wp.get("platforms", {}).get("wordpress", {})
-        views = wp.get("views", 0)
-        likes = wp.get("likes", 0)
-        leaders += f"<div><b>WordPress</b>: {best_wp['date']} — {views} views, {likes} likes</div>"
+    kinds = {}
+    for h in now["haikus"]:
+        kinds.setdefault(kind(h["theme"]), []).append(h["total"])
+    words = Counter(w for h in now["haikus"] for w in set(re.findall(r"[a-z]{4,}", " ".join(h["poem"]).lower()))
+                    if w not in _COMMON)
+    out.append(heading("The writing"))
+    out.append(table(["Kind of subject", "Haikus", "Reactions each"],
+                     [[k, len(v), f"{sum(v) / len(v):.2f}"] for k, v in sorted(kinds.items(), key=lambda x: -len(x[1]))]))
+    if words and now["haikus"]:
+        top = ", ".join(f"{w} ({100 * n // len(now['haikus'])}%)" for w, n in words.most_common(10))
+        out.append(f'<div style="margin-top:12px;">{para("<b>Most used words,</b> and the share of haikus they are in: " + e(top) + ".")}</div>')
 
-    table = ""
-    for i, r in enumerate(week_records):
-        table += f"<tr><td>{i+1}</td><td>{r['date']}</td><td>{r['theme']}</td><td>{r['total_score']}</td></tr>"
+    whole = summarize(history)
+    months = {}
+    for d in history:
+        months.setdefault(f"{d['day']:%B %Y}", []).append(d)
+    rows = []
+    for name, ds in reversed(months.items()):
+        s = summarize(ds)
+        rows.append([name, f"{len(ds) - len(s['missed'])} of {len(ds)}", len(s["haikus"]), s["views"], s["total"]])
+    out.append(heading("Since the beginning"))
+    out.append(para(f"{plural(len(whole['haikus']), 'haiku')} since {FIRST_DAY:%B} {FIRST_DAY.day}, {FIRST_DAY.year}, with "
+                    f"{plural(whole['total'], 'reaction')} and {plural(whole['views'], 'WordPress view')}."))
+    out.append(table(["Month", "Days", "Haikus", "Views", "Reactions"], rows))
+    record = max(whole["haikus"], key=lambda h: h["total"], default=None)
+    if record and record["total"] and len(days) < len(history):
+        out.append(f'<div style="margin-top:20px;">{para("<b>The most liked haiku so far</b>")}{poem_block(record)}</div>')
 
-    stats_section = section("Stats", f"""
-<p>Date range: {date_range}</p>
-<p>Posts: {total_posts}</p>
-<p>Score: {total_score}</p>
-<p>Platforms: {len(active_plats)}</p>
-<p>{trend}</p>
-""")
+    out.append(heading("Worth trying next"))
+    out.append(para(suggestion(now, issues, people)))
 
-    top5_section = section("Top 5", top5)
-    leaders_section = section("Leaders", leaders)
-    all_section = section("All", f"<table>{table}</table>")
-    subs_section = subscribers_section_html(subscribers or [], added or [], removed or [])
+    span = f"{start:%B} {start.day} to {end:%B} {end.day}, {end.year}"
+    page = f"""<!doctype html>
+<html><body style="margin:0;background:#ffffff;">
+<div style="max-width:680px;margin:0 auto;font:16px/1.5 Arial,Helvetica,sans-serif;color:{INK};">
+<div style="background:{SEA};color:#ffffff;padding:22px 24px;">
+<div style="font:bold 28px Georgia,serif;">Clam Bake Santa</div>
+<div>{e(title)}: {span}</div>
+</div>
+<div style="padding:22px 24px 30px;">
+{"".join(out)}
+<p style="margin:34px 0 0;color:{QUIET};font-size:14px;"><a style="color:{RED};" href="https://soylentaquamarine.github.io/ClamBakeSanta/">Website</a> and
+<a style="color:{RED};" href="https://github.com/SoylentAquamarine/ClamBakeSanta">project</a></p>
+</div></div></body></html>"""
+    trouble = f", {plural(len(issues), 'problem')}" if issues else ""
+    return page, f"{plural(len(now['haikus']), 'haiku')}, {plural(total, 'reaction')}{trouble}"
 
-    return f"""
-<html>
-<body style="font-family:system-ui;max-width:700px;margin:auto;">
 
-<h1>{title}</h1>
+# ── Sending ───────────────────────────────────────────────────────────────────
 
-{stats_section}
-
-{subs_section}
-
-{top5_section}
-
-{leaders_section}
-
-{all_section}
-
-<hr>
-<p><a href="{site_url}">Site</a></p>
-
-</body>
-</html>
-"""
-
-# ── Email ─────────────────────────────────────────────────────────────────────
-
-def send_email(subject, html):
-    gmail = os.environ.get("GMAIL_ADDRESS")
-    pw = os.environ.get("GMAIL_APP_PASSWORD")
-    to = os.environ.get("REPORT_EMAIL")
-
+def send_email(subject: str, page: str) -> None:
+    gmail, pw, to = (os.environ.get(k) for k in ("GMAIL_ADDRESS", "GMAIL_APP_PASSWORD", "REPORT_EMAIL"))
     if not gmail or not pw or not to:
-        raise ValueError("Missing email environment variables")
-
+        raise SystemExit("GMAIL_ADDRESS, GMAIL_APP_PASSWORD and REPORT_EMAIL are all needed to send the report.")
     msg = MIMEMultipart("alternative")
-    msg["Subject"] = subject
-    msg["From"] = gmail
-    msg["To"] = to
-    msg.attach(MIMEText(html, "html"))
-
-    with smtplib.SMTP("smtp.gmail.com", 587) as s:
-        s.starttls()
-        s.login(gmail, pw)
-        s.sendmail(gmail, to, msg.as_string())
+    msg["Subject"], msg["From"], msg["To"] = subject, f"Clam Bake Santa <{gmail}>", to
+    msg.attach(MIMEText(page, "html", "utf-8"))
+    with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as smtp:
+        smtp.starttls()
+        smtp.login(gmail, pw)
+        smtp.sendmail(gmail, to, msg.as_string())
 
 
-# ── Main ──────────────────────────────────────────────────────────────────────
-
-def main():
-    import argparse
-
-    parser = argparse.ArgumentParser(description="Generate and email haiku engagement report")
-    parser.add_argument(
-        "--all-time", action="store_true",
-        help="Report on all available data instead of just the last 7 days",
-    )
-    parser.add_argument(
-        "--days", type=int, default=7,
-        help="Number of days to include (default: 7, ignored if --all-time)",
-    )
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0].strip())
+    parser.add_argument("--all-time", action="store_true")
+    parser.add_argument("--days", type=int, default=7)
+    parser.add_argument("--save", help="write the report here and don't email it")
     args = parser.parse_args()
 
-    config = load_config()
+    global STATE
+    config = yaml.safe_load(Path("config.yml").read_text(encoding="utf-8"))
+    STATE = Path(config.get("state_dir", "state"))
 
-    today = date.today()
-
+    end = datetime.now(ZONE).date() - timedelta(days=1)
+    history = [load_day(FIRST_DAY + timedelta(days=i)) for i in range((end - FIRST_DAY).days + 1)]
     if args.all_time:
-        from framework.engagement_store import load_range
-        # Use a far-past start date to catch all available day files
-        start = date(2020, 1, 1)
-        engagement = load_range(config, start, today + timedelta(days=1))
-        title   = f"All-Time Report (through {today})"
-        subject = f"ClamBakeSanta All-Time Report — {today}"
+        days, before, title = history, None, "All-time report"
     else:
-        from framework.engagement_store import load_summary
-        start = today - timedelta(days=args.days)
-        engagement = load_summary(config, days=args.days)
-        title   = f"{args.days}-Day Report ({start} → {today})"
-        subject = f"ClamBakeSanta {args.days}-Day Report — {today}"
-
-    records = collect_week(engagement, start, today + timedelta(days=1))
-
-    subscribers = load_subscribers()
-    added, removed = subscriber_changes(start)
-
-    html = build_html_report(
-        records,
-        start,
-        today,
-        0,
-        config.get("site_base_url", ""),
-        title=title,
-        subscribers=subscribers,
-        added=added,
-        removed=removed,
-    )
-
-    send_email(subject, html)
+        n = max(1, min(args.days, len(history)))
+        days = history[-n:]
+        before = history[-2 * n:-n] if len(history) >= 2 * n else None
+        title = "Weekly report" if n == 7 else f"{n}-day report"
+    page, line = build(days, before, history, title)
+    if args.save:
+        Path(args.save).write_text(page, encoding="utf-8")
+        print(f"Saved. Subject would be: {line}")
+    else:
+        send_email(f"Clam Bake Santa {title.lower()}: {line}", page)
+        print("Sent.")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

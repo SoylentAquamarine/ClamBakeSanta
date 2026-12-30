@@ -44,6 +44,8 @@ jobs:
           TUMBLR_OAUTH_SECRET:    ${{ secrets.TUMBLR_OAUTH_SECRET }}
           WORDPRESS_TOKEN:        ${{ secrets.WORDPRESS_TOKEN }}
           WORDPRESS_BLOG_ID:      ${{ secrets.WORDPRESS_BLOG_ID }}
+          TELEGRAM_BOT_TOKEN:     ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL:       ${{ secrets.TELEGRAM_CHANNEL }}
         run: |
           DAYS="${{ github.event.inputs.days || '3' }}"
           python check_engagement.py --days "$DAYS"

@@ -68,6 +68,7 @@ Then it is safe to run several times a day. A late, dropped or half-finished run
 - [ ] Confirm or correct the table above
 - [ ] Compare the suggestion with simpler choices, such as keeping one job but saving after each outlet
 - [ ] Decide where it should run: GitHub at a quieter minute and several times a day, Cloudflare, or a machine at home
+- [x] An honest weekly report that says what failed (30 December 2026)
 - [ ] A practice mode that shows what would be posted, with no way to post
 - [ ] Tests for theme picking, syllable counting and "never post twice"
 
