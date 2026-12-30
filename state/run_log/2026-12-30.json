@@ -1,0 +1,73 @@
+[
+  {
+    "timestamp": "2026-12-30T17:30:34.952574+00:00",
+    "date": "2026-12-30",
+    "themes_found": [
+      "National Bicarbonate of Soda Day",
+      "Festival of Enormous Changes at the Last Minute",
+      "Birthday Tiger Woods",
+      "Birthday Rudyard Kipling",
+      "Last Quarter Moon"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "National Bicarbonate of Soda Day",
+        "tag": "NationalBicarbonateOfSodaDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Tiger Woods",
+        "tag": "HappyBirthdayTigerWoods",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday Rudyard Kipling",
+        "tag": "HappyBirthdayRudyardKipling",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Last Quarter Moon",
+        "tag": "LastQuarterMoon",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [
+      {
+        "theme": "Festival of Enormous Changes at the Last Minute",
+        "tag": "FestivalOfEnormousChangesAtTheLastMinute",
+        "attempts": 17
+      }
+    ],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]
