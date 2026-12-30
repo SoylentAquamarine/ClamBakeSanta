@@ -1,0 +1,24 @@
+name: Rehearsal (posts nothing)
+on:
+  push:
+    branches: [test/rehearsal]
+    paths: ['.github/workflows/rehearsal.yml']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11', cache: pip}
+      - run: pip install -q -r requirements.txt
+      - run: python -m unittest discover tests 2>&1 | tail -3
+      - env: {CBS_SAVE: '1', CBS_AI_KEY: '${{ secrets.GROQ_API_KEY }}'}
+        run: |
+          python run.py --engine-only
+          echo "=== second run ==="
+          python run.py --engine-only
+          python scripts/check_day.py
