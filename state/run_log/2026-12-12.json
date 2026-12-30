@@ -62,7 +62,7 @@
     "adapters_failed": [
       [
         "telegram",
-        "429 Client Error: Too Many Requests for url: https://api.telegram.org/bot8671938306:AAGl9vqy7G25JrnOtyqbefeJNXT41nf--Ek/sendMessage"
+        "429 Client Error: Too Many Requests for url: https://api.telegram.org/bot[removed]/sendMessage"
       ]
     ],
     "skipped": false

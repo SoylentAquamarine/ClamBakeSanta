@@ -29,6 +29,8 @@ import json
 import pathlib
 from datetime import date, datetime, timedelta, timezone
 
+from .redact import redact_all
+
 _DEFAULT_KEEP_DAYS = 30
 
 
@@ -69,7 +71,7 @@ def append(config: dict, record: dict, keep_days: int = _DEFAULT_KEEP_DAYS) -> N
     date_str = record.get("date", date.today().isoformat())
     path = _day_file(config, date_str)
     entries = _read(path, [])
-    entries.append(record)
+    entries.append(redact_all(record))  # This file is public
     path.write_text(json.dumps(entries, indent=2, ensure_ascii=False), encoding="utf-8")
     _cleanup_old(config, keep_days)
 
