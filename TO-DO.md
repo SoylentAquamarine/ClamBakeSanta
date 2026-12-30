@@ -82,3 +82,7 @@ zodiac
 
 
 
+
+\*\*8
+
+Review of how it all works, the code, email, files, website and new outlets: see docs/PROJECT-REVIEW.md (29 December 2026)
