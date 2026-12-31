@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "haikus": [
     {
-      "theme": "National Bicarbonate of Soda Day",
-      "haiku": "Bubbles rise, soft snow\nSteam paints bright laughter in air\nJoyful fizz sings low\nHappy #NationalBicarbonateOfSodaDay from @Clam",
-      "tag": "NationalBicarbonateOfSodaDay",
+      "theme": "New Year's Eve",
+      "haiku": "Clock chimes, night glows soft\nFireworks bloom over city\nNew hopes rise like dawn\nHappy #NewYearSEve from @ClamBakeSanta",
+      "tag": "NewYearSEve",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Tiger Woods",
-      "haiku": "Sunlit swing echoes\nBirds cheer, green fairways glow bright\nJoy rides summer air\n#HappyBirthdayTigerWoods from @ClamBakeSanta",
-      "tag": "HappyBirthdayTigerWoods",
+      "theme": "National Champagne Day",
+      "haiku": "Bubbles rise like dawn\nGold ribbons kiss soft the air\nCheers echo bright joy\nHappy #NationalChampagneDay from @ClamBakeSanta",
+      "tag": "NationalChampagneDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Rudyard Kipling",
-      "haiku": "Candles flicker bright\nPages turn with warm soft wind\nStories rise like glow\n#HappyBirthdayRudyardKipling from @ClamBakeSanta",
-      "tag": "HappyBirthdayRudyardKipling",
+      "theme": "Birthday Henri Matisse",
+      "haiku": "Bright paint drifts light soft\nCanvas blooms with bold colors\nJoyful brush sings bright\n#HappyBirthdayHenriMatisse from @ClamBakeSanta",
+      "tag": "HappyBirthdayHenriMatisse",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Last Quarter Moon",
-      "haiku": "Pale white slice of light,\nCool crisp air feels fresh and clean,\nNight is calm and clear.\nHappy #LastQuarterMoon from @ClamBakeSanta",
-      "tag": "LastQuarterMoon",
+      "theme": "Birthday Elizabeth Arden",
+      "haiku": "Soft glow of candles\nSugar mist rises, sweet light\nJoyful hearts sing bright\n#HappyBirthdayElizabethArden from @ClamBakeSanta",
+      "tag": "HappyBirthdayElizabethArden",
       "syllable_counts": [
         5,
         7,
@@ -47,12 +47,11 @@
     }
   ],
   "themes": [
-    "National Bicarbonate of Soda Day",
-    "Festival of Enormous Changes at the Last Minute",
-    "Birthday Tiger Woods",
-    "Birthday Rudyard Kipling",
-    "Last Quarter Moon"
+    "New Year's Eve",
+    "National Champagne Day",
+    "Birthday Henri Matisse",
+    "Birthday Elizabeth Arden"
   ],
-  "content": "Bubbles rise, soft snow\nSteam paints bright laughter in air\nJoyful fizz sings low\nHappy #NationalBicarbonateOfSodaDay from @Clam\n\nSunlit swing echoes\nBirds cheer, green fairways glow bright\nJoy rides summer air\n#HappyBirthdayTigerWoods from @ClamBakeSanta\n\nCandles flicker bright\nPages turn with warm soft wind\nStories rise like glow\n#HappyBirthdayRudyardKipling from @ClamBakeSanta\n\nPale white slice of light,\nCool crisp air feels fresh and clean,\nNight is calm and clear.\nHappy #LastQuarterMoon from @ClamBakeSanta",
-  "saved_at": "2026-12-30T17:18:04.349405+00:00"
+  "content": "Clock chimes, night glows soft\nFireworks bloom over city\nNew hopes rise like dawn\nHappy #NewYearSEve from @ClamBakeSanta\n\nBubbles rise like dawn\nGold ribbons kiss soft the air\nCheers echo bright joy\nHappy #NationalChampagneDay from @ClamBakeSanta\n\nBright paint drifts light soft\nCanvas blooms with bold colors\nJoyful brush sings bright\n#HappyBirthdayHenriMatisse from @ClamBakeSanta\n\nSoft glow of candles\nSugar mist rises, sweet light\nJoyful hearts sing bright\n#HappyBirthdayElizabethArden from @ClamBakeSanta",
+  "saved_at": "2026-12-31T17:12:54.693198+00:00"
 }

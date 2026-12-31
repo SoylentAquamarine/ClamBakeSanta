@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "theme": "National Pfeffernusse Day",
-    "haiku": "Spiced crumbs rise bright warm\nCinnamon scent curls in air\nTaste of joy drifts near\nHappy #NationalPfeffernusseDay from @ClamBakeSanta",
-    "tag": "NationalPfeffernusseDay",
-    "logged_at": "2026-12-23T16:22:26.921126+00:00"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "National Roots Day",
-    "haiku": "Roots stir deep in soil\nSun warms earth, bright seedlings rise\nLeaves applaud the day\nHappy #NationalRootsDay from @ClamBakeSanta",
-    "tag": "NationalRootsDay",
-    "logged_at": "2026-12-23T16:22:26.921126+00:00"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "Birthday Chet Baker",
-    "haiku": "Jazz notes bloom bright soft\nMoonlight hums through cool night air\nCake smiles in warm glow\n#HappyBirthdayChetBaker from @ClamBakeSanta",
-    "tag": "HappyBirthdayChetBaker",
-    "logged_at": "2026-12-23T16:22:26.921126+00:00"
-  },
-  {
     "date": "2026-12-24",
     "theme": "Christmas Eve",
     "haiku": "Silent night, soft glow\nTree lights hum, snow sighs, bright soft\nWarm cocoa sparks joy\nHappy #ChristmasEve from @ClamBakeSanta",
@@ -187,5 +166,33 @@
     "haiku": "Velvet dawn whispers\nCandlelight drifts soft on silk\nJoy blooms in gild glass\n#HappyBirthdayMadamedePompadour from @ClamBakeSanta",
     "tag": "HappyBirthdayMadamedePompadour",
     "logged_at": "2026-12-29T16:59:50.449197+00:00"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "National Bicarbonate of Soda Day",
+    "haiku": "Bubbles rise, soft snow\nSteam paints bright laughter in air\nJoyful fizz sings low\nHappy #NationalBicarbonateOfSodaDay from @Clam",
+    "tag": "NationalBicarbonateOfSodaDay",
+    "logged_at": "2026-12-30T17:18:04.350002+00:00"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "Birthday Tiger Woods",
+    "haiku": "Sunlit swing echoes\nBirds cheer, green fairways glow bright\nJoy rides summer air\n#HappyBirthdayTigerWoods from @ClamBakeSanta",
+    "tag": "HappyBirthdayTigerWoods",
+    "logged_at": "2026-12-30T17:18:04.350002+00:00"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "Birthday Rudyard Kipling",
+    "haiku": "Candles flicker bright\nPages turn with warm soft wind\nStories rise like glow\n#HappyBirthdayRudyardKipling from @ClamBakeSanta",
+    "tag": "HappyBirthdayRudyardKipling",
+    "logged_at": "2026-12-30T17:18:04.350002+00:00"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "Last Quarter Moon",
+    "haiku": "Pale white slice of light,\nCool crisp air feels fresh and clean,\nNight is calm and clear.\nHappy #LastQuarterMoon from @ClamBakeSanta",
+    "tag": "LastQuarterMoon",
+    "logged_at": "2026-12-30T17:18:04.350002+00:00"
   }
 ]
