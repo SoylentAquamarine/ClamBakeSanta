@@ -258,7 +258,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "runs": [
     {
@@ -3317,6 +3318,18 @@
         "Last Quarter Moon"
       ],
       "content_preview": "Bubbles rise, soft snow Steam paints bright laughter in air Joyful fizz sings low Happy #NationalBicarbonateOfSodaDay fr"
+    },
+    {
+      "date": "2026-12-31",
+      "engine": "clambakesanta",
+      "timestamp": "2026-12-31T17:25:43.840366+00:00",
+      "themes": [
+        "New Year's Eve",
+        "National Champagne Day",
+        "Birthday Henri Matisse",
+        "Birthday Elizabeth Arden"
+      ],
+      "content_preview": "Clock chimes, night glows soft Fireworks bloom over city New hopes rise like dawn Happy #NewYearSEve from @ClamBakeSanta"
     }
   ]
 }
