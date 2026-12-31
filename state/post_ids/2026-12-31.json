@@ -11,6 +11,10 @@
     "tumblr": {
       "id": "837537044546846720",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "863",
+      "channel": "@clambakesanta"
     }
   },
   "NationalChampagneDay": {
@@ -25,6 +29,10 @@
     "tumblr": {
       "id": "837537107864092672",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "864",
+      "channel": "@clambakesanta"
     }
   },
   "HappyBirthdayHenriMatisse": {
@@ -39,6 +47,10 @@
     "tumblr": {
       "id": "837537171166642176",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "865",
+      "channel": "@clambakesanta"
     }
   },
   "HappyBirthdayElizabethArden": {
@@ -53,6 +65,10 @@
     "tumblr": {
       "id": "837537234344460288",
       "blog_name": "clambakesanta"
+    },
+    "telegram": {
+      "id": "866",
+      "channel": "@clambakesanta"
     }
   }
 }
