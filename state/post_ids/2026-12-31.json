@@ -7,6 +7,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5y6rip7kw26",
       "cid": "bafyreibxo7ffyqncqj5tcvbbmohscv3q4vehabz5h7brdykgvajbrqccdm"
+    },
+    "tumblr": {
+      "id": "837537044546846720",
+      "blog_name": "clambakesanta"
     }
   },
   "NationalChampagneDay": {
@@ -17,6 +21,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5y6tccamv2z",
       "cid": "bafyreibj2jbujoyzylsppc4qwuszijdkraqp4x65le4q5fl4li4px6ytra"
+    },
+    "tumblr": {
+      "id": "837537107864092672",
+      "blog_name": "clambakesanta"
     }
   },
   "HappyBirthdayHenriMatisse": {
@@ -27,6 +35,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5y6v43mvh2n",
       "cid": "bafyreibncnmxjraadd7zhysdmmekoal4bl23moszg475gqd5lu65jj7nru"
+    },
+    "tumblr": {
+      "id": "837537171166642176",
+      "blog_name": "clambakesanta"
     }
   },
   "HappyBirthdayElizabethArden": {
@@ -37,6 +49,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n5y6wvioe52k",
       "cid": "bafyreiblptjr6y35kh2u5kk62v4je4oztjigpvzmjrxkdzfpejwyylq4yq"
+    },
+    "tumblr": {
+      "id": "837537234344460288",
+      "blog_name": "clambakesanta"
     }
   }
 }
