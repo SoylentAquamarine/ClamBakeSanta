@@ -3,24 +3,40 @@
     "mastodon": {
       "id": "117887751873237257",
       "url": "https://mastodon.social/@ClamBakeSanta/117887751873237257"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62pwjr6fr2w",
+      "cid": "bafyreidg473hva4hxyrkd77vx2wyzcmunwq253idj52vrnhppmyswipyru"
     }
   },
   "PolarBearPlungeDay": {
     "mastodon": {
       "id": "117887755847738164",
       "url": "https://mastodon.social/@ClamBakeSanta/117887755847738164"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62pyd6iqe2z",
+      "cid": "bafyreiexdmwokum2bz7v5slarorltsx47ogcieezpz47szoev5yd5wrwuq"
     }
   },
   "FirstDayOfTheYear": {
     "mastodon": {
       "id": "117887760040695656",
       "url": "https://mastodon.social/@ClamBakeSanta/117887760040695656"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62q24lyik2k",
+      "cid": "bafyreiehscuzdna32d7u7647r7kei2ndvm73aogoaeu2wm4stzikdkjp5e"
     }
   },
   "HappyBirthdayJDSalinger": {
     "mastodon": {
       "id": "117887764065405035",
       "url": "https://mastodon.social/@ClamBakeSanta/117887764065405035"
+    },
+    "bluesky": {
+      "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62q3vzcv32o",
+      "cid": "bafyreieeq4unwxyebmspo7hnjqthgyph3isgkqjb2ftkzdjhxor4bguzjq"
     }
   }
 }
