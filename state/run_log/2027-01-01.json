@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2027-01-01T17:38:05.315479+00:00",
+    "date": "2027-01-01",
+    "themes_found": [
+      "New Year's Day",
+      "Polar Bear Plunge Day",
+      "First Day of the Year",
+      "Birthday J.D. Salinger"
+    ],
+    "haikus_posted": [
+      {
+        "theme": "New Year's Day",
+        "tag": "NewYearSDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Polar Bear Plunge Day",
+        "tag": "PolarBearPlungeDay",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "First Day of the Year",
+        "tag": "FirstDayOfTheYear",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "theme": "Birthday J.D. Salinger",
+        "tag": "HappyBirthdayJDSalinger",
+        "valid_syllables": true,
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    ],
+    "writers_block": [],
+    "adapters_ok": [
+      "mastodon",
+      "bluesky",
+      "tumblr",
+      "telegram",
+      "email_list",
+      "wordpress",
+      "github_pages"
+    ],
+    "adapters_failed": [],
+    "skipped": false
+  }
+]

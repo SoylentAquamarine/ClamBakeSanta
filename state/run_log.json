@@ -259,7 +259,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "runs": [
     {
@@ -3330,6 +3331,18 @@
         "Birthday Elizabeth Arden"
       ],
       "content_preview": "Clock chimes, night glows soft Fireworks bloom over city New hopes rise like dawn Happy #NewYearSEve from @ClamBakeSanta"
+    },
+    {
+      "date": "2027-01-01",
+      "engine": "clambakesanta",
+      "timestamp": "2027-01-01T17:38:05.313638+00:00",
+      "themes": [
+        "New Year's Day",
+        "Polar Bear Plunge Day",
+        "First Day of the Year",
+        "Birthday J.D. Salinger"
+      ],
+      "content_preview": "Morning sun climbs high New day breathes warm light in streets Joy rings through bright streets Happy #NewYearSDay from "
     }
   ]
 }
