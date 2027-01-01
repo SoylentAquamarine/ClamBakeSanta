@@ -12,6 +12,10 @@
       "tumblr": {
         "id": "837628418663317504",
         "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "867",
+        "channel": "@clambakesanta"
       }
     },
     "PolarBearPlungeDay": {
@@ -26,6 +30,10 @@
       "tumblr": {
         "id": "837628482013003776",
         "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "868",
+        "channel": "@clambakesanta"
       }
     },
     "FirstDayOfTheYear": {
@@ -40,6 +48,10 @@
       "tumblr": {
         "id": "837628545305116672",
         "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "869",
+        "channel": "@clambakesanta"
       }
     },
     "HappyBirthdayJDSalinger": {
@@ -54,6 +66,10 @@
       "tumblr": {
         "id": "837628608589758464",
         "blog_name": "clambakesanta"
+      },
+      "telegram": {
+        "id": "870",
+        "channel": "@clambakesanta"
       }
     }
   },
