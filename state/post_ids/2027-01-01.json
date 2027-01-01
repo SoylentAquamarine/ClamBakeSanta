@@ -7,6 +7,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62pwjr6fr2w",
       "cid": "bafyreidg473hva4hxyrkd77vx2wyzcmunwq253idj52vrnhppmyswipyru"
+    },
+    "tumblr": {
+      "id": "837628418663317504",
+      "blog_name": "clambakesanta"
     }
   },
   "PolarBearPlungeDay": {
@@ -17,6 +21,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62pyd6iqe2z",
       "cid": "bafyreiexdmwokum2bz7v5slarorltsx47ogcieezpz47szoev5yd5wrwuq"
+    },
+    "tumblr": {
+      "id": "837628482013003776",
+      "blog_name": "clambakesanta"
     }
   },
   "FirstDayOfTheYear": {
@@ -27,6 +35,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62q24lyik2k",
       "cid": "bafyreiehscuzdna32d7u7647r7kei2ndvm73aogoaeu2wm4stzikdkjp5e"
+    },
+    "tumblr": {
+      "id": "837628545305116672",
+      "blog_name": "clambakesanta"
     }
   },
   "HappyBirthdayJDSalinger": {
@@ -37,6 +49,10 @@
     "bluesky": {
       "uri": "at://did:plc:yerdasftfzpxambm3u7ieuq7/app.bsky.feed.post/3n62q3vzcv32o",
       "cid": "bafyreieeq4unwxyebmspo7hnjqthgyph3isgkqjb2ftkzdjhxor4bguzjq"
+    },
+    "tumblr": {
+      "id": "837628608589758464",
+      "blog_name": "clambakesanta"
     }
   }
 }
