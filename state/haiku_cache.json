@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "haikus": [
     {
-      "theme": "New Year's Eve",
-      "haiku": "Clock chimes, night glows soft\nFireworks bloom over city\nNew hopes rise like dawn\nHappy #NewYearSEve from @ClamBakeSanta",
-      "tag": "NewYearSEve",
+      "theme": "New Year's Day",
+      "haiku": "Morning sun climbs high\nNew day breathes warm light in streets\nJoy rings through bright streets\nHappy #NewYearSDay from @ClamBakeSanta",
+      "tag": "NewYearSDay",
       "syllable_counts": [
         5,
         7,
@@ -13,9 +13,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "National Champagne Day",
-      "haiku": "Bubbles rise like dawn\nGold ribbons kiss soft the air\nCheers echo bright joy\nHappy #NationalChampagneDay from @ClamBakeSanta",
-      "tag": "NationalChampagneDay",
+      "theme": "Polar Bear Plunge Day",
+      "haiku": "Cold waves greet bright paws\nSplash of snow, soft laughter rings\nWarm hearts bright crisp air\nHappy #PolarBearPlungeDay from",
+      "tag": "PolarBearPlungeDay",
       "syllable_counts": [
         5,
         7,
@@ -24,9 +24,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Henri Matisse",
-      "haiku": "Bright paint drifts light soft\nCanvas blooms with bold colors\nJoyful brush sings bright\n#HappyBirthdayHenriMatisse from @ClamBakeSanta",
-      "tag": "HappyBirthdayHenriMatisse",
+      "theme": "First Day of the Year",
+      "haiku": "New dawn spreads soft light\nBirds chirp, trees sway, joy rises\nWarmth hugs quiet town\nHappy #FirstDayOfTheYear from @ClamBakeSanta",
+      "tag": "FirstDayOfTheYear",
       "syllable_counts": [
         5,
         7,
@@ -35,9 +35,9 @@
       "valid_syllables": true
     },
     {
-      "theme": "Birthday Elizabeth Arden",
-      "haiku": "Soft glow of candles\nSugar mist rises, sweet light\nJoyful hearts sing bright\n#HappyBirthdayElizabethArden from @ClamBakeSanta",
-      "tag": "HappyBirthdayElizabethArden",
+      "theme": "Birthday J.D. Salinger",
+      "haiku": "Morning light spills bright\nPages turn like soft snow slow\nInk glows warm inside\n#",
+      "tag": "HappyBirthdayJDSalinger",
       "syllable_counts": [
         5,
         7,
@@ -47,11 +47,11 @@
     }
   ],
   "themes": [
-    "New Year's Eve",
-    "National Champagne Day",
-    "Birthday Henri Matisse",
-    "Birthday Elizabeth Arden"
+    "New Year's Day",
+    "Polar Bear Plunge Day",
+    "First Day of the Year",
+    "Birthday J.D. Salinger"
   ],
-  "content": "Clock chimes, night glows soft\nFireworks bloom over city\nNew hopes rise like dawn\nHappy #NewYearSEve from @ClamBakeSanta\n\nBubbles rise like dawn\nGold ribbons kiss soft the air\nCheers echo bright joy\nHappy #NationalChampagneDay from @ClamBakeSanta\n\nBright paint drifts light soft\nCanvas blooms with bold colors\nJoyful brush sings bright\n#HappyBirthdayHenriMatisse from @ClamBakeSanta\n\nSoft glow of candles\nSugar mist rises, sweet light\nJoyful hearts sing bright\n#HappyBirthdayElizabethArden from @ClamBakeSanta",
-  "saved_at": "2026-12-31T17:12:54.693198+00:00"
+  "content": "Morning sun climbs high\nNew day breathes warm light in streets\nJoy rings through bright streets\nHappy #NewYearSDay from @ClamBakeSanta\n\nCold waves greet bright paws\nSplash of snow, soft laughter rings\nWarm hearts bright crisp air\nHappy #PolarBearPlungeDay from\n\nNew dawn spreads soft light\nBirds chirp, trees sway, joy rises\nWarmth hugs quiet town\nHappy #FirstDayOfTheYear from @ClamBakeSanta\n\nMorning light spills bright\nPages turn like soft snow slow\nInk glows warm inside\n#",
+  "saved_at": "2027-01-01T17:25:37.490663+00:00"
 }
