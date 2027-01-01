@@ -12,5 +12,12 @@
   "tumblr": 5,
   "telegram": 2,
   "wordpress": 3
+ },
+ "2027-01-01": {
+  "mastodon": 0,
+  "bluesky": 9,
+  "tumblr": 5,
+  "telegram": 2,
+  "wordpress": 3
  }
 }
